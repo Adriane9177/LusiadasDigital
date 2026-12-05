@@ -142,7 +142,9 @@ class Command(BaseCommand):
         if not Tarefa.objects.filter(situacao=Tarefa.Situacao.FEITA).exists():
             return None
         conta = exportar(pasta)
-        registros = [f"{DICIONARIO}/correcoes_citacoes.csv", f"{DICIONARIO}/correcoes_homografos.csv"]
+        registros = [f"{DICIONARIO}/{nome}" for nome in
+                     ("correcoes_citacoes.csv", "correcoes_homografos.csv", "correcoes_verbetes.csv")
+                     if (pasta / nome).exists()]
         if not git("status", "--porcelain", "--", *registros).stdout.strip():
             return None  # tudo já estava na base
         for script in ("correcoes.py", "vincular.py"):

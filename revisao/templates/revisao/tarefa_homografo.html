@@ -15,14 +15,16 @@
   {% for k, v in filtros.items %}<input type="hidden" name="{{ k }}" value="{{ v }}">{% endfor %}
   <fieldset class="opcoes">
     <legend>Qual verbete corresponde a “{{ d.forma }}” neste verso?</legend>
+    <ul class="lista-opcoes">
     {% for o in d.opcoes %}
-    <label class="opcao">
+    <li><label class="opcao">
       <input type="radio" name="valor" value="{{ o.id }}" data-tecla="{{ forloop.counter }}"{% if valor == o.id %} checked{% endif %}>
       <span><kbd>{{ forloop.counter }}</kbd> <strong>{{ o.entrada }}</strong>{% if o.cita_esta_estrofe %} <span class="etiqueta pista" title="O próprio dicionário cita esta estrofe neste verbete">cita esta estrofe</span>{% endif %}
-        <span class="definicao">{{ o.definicao }}</span>
-        {% if o.exemplo %}<span class="exemplo">“{{ o.exemplo }}”</span>{% endif %}</span>
-    </label>
+        <br><span class="definicao">{{ o.definicao }}</span>
+        {% if o.exemplo %}<br><span class="exemplo">“{{ o.exemplo }}”</span>{% endif %}</span>
+    </label></li>
     {% endfor %}
+    </ul>
   </fieldset>
   <label for="comentario">Comentário (obrigatório em “Nenhum destes” e em caso de dúvida)</label>
   <textarea id="comentario" name="comentario" rows="1">{{ comentario }}</textarea>

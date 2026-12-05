@@ -230,15 +230,27 @@ def exportar(pasta_dicionario):
     feitas = Tarefa.objects.filter(situacao=S.FEITA)
 
     citacoes = c.ler_citacoes(pasta / "correcoes_citacoes.csv")
+    fundidos = getattr(c, "VERBETES_FUNDIDOS", None)
+    separacoes = c.ler_separacoes(pasta / "correcoes_verbetes.csv") if fundidos else {}
     n_cit = 0
     for t in feitas.filter(tipo=T.CITACAO):
         d = t.dados
+        if t.decisao == fundidos:
+            # a citação fica certa quando o verbete é separado
+            separacoes[(d["verbete"], c._normal(t.valor).strip())] = {
+                "verbete": d["verbete"], "entrada_fundida": t.valor, "comentario": t.comentario}
+            n_cit += 1
+            continue
+        if fundidos is None and t.decisao == "verbetes fundidos":
+            continue  # a base ainda não sabe separar verbetes: fica para o próximo envio
         k = c.chave(d["verbete"], d["estrofe_citada"], d["abonacao"])
         citacoes[k] = {"verbete": d["verbete"], "estrofe_citada": d["estrofe_citada"],
                        "abonacao": d["abonacao"], "decisao": t.decisao,
                        "estrofe_correta": t.valor, "comentario": t.comentario}
         n_cit += 1
     c.gravar_citacoes(citacoes, pasta / "correcoes_citacoes.csv")
+    if fundidos:
+        c.gravar_separacoes(separacoes, pasta / "correcoes_verbetes.csv")
 
     homografos = c.ler_homografos(pasta / "correcoes_homografos.csv")
     n_hom = 0
@@ -268,6 +280,16 @@ def validar_decisao(tarefa, decisao, valor, comentario):
                 return decisao, "", "Diga no comentário por que nenhuma acepção serve (e qual seria, se souber)."
             return decisao, "", ""
         return decisao, valor, "Escolha uma das opções."
+    if decisao == c.VERBETES_FUNDIDOS:
+        entrada = " ".join(valor.split())
+        if not entrada or not any(ch.isalpha() for ch in entrada) or len(entrada) > 60:
+            return decisao, valor, "Escreva a entrada do verbete que ficou junto com este (ex.: Acusar)."
+        definicao = tarefa.dados.get("definicao", "")
+        # a definição guardada na tarefa é cortada em 400 caracteres: só confere se estiver inteira
+        if len(definicao) < 400 and not c.acha_entrada(definicao, entrada):
+            return decisao, valor, (f"Não achei “{entrada}” na definição do verbete. Escreva a palavra "
+                                    "como ela aparece no texto do OCR acima (ex.: Acusar).")
+        return decisao, entrada, ""
     if decisao not in c.DECISOES or decisao == "aceitar sugestão":
         return decisao, valor, "Escolha uma das opções."
     if decisao == "corrigir estrofe":

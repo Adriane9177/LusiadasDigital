@@ -255,6 +255,8 @@ def tarefa(request, pk):
     if request.method == "POST":
         decisao = request.POST.get("decisao", "")
         valor = request.POST.get("valor", "").strip()
+        if decisao == "verbetes fundidos":  # tem campo próprio na tela de citação
+            valor = request.POST.get("entrada_fundida", "").strip()
         comentario = request.POST.get("comentario", "").strip()
         edicao = request.POST.get("edicao", "")
         erro = _decidir_tarefa(request, t, decisao, valor, comentario)

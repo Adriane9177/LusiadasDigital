@@ -69,6 +69,10 @@ A pontuação fica em `pc`.
   as decisões da planilha em `correcoes_citacoes.csv`. O `extrair_verbetes.py`
   reaplica esse arquivo a cada execução, então as correções não se perdem
   quando o dicionário é regenerado.
+- `correcoes_verbetes.csv` lista os verbetes que o OCR juntou num só
+  (decisão "Dois ou mais verbetes lidos como um só" do site de revisão).
+  `correcoes.py` e `extrair_verbetes.py` separam esses verbetes antes de
+  aplicar as correções das citações.
 - `marcar_os_lusiadas10.py` marca entidades no texto corrido de `l`. Ele
   ainda não foi adaptado ao texto tokenizado em `w`.
 - Valide o dicionário com o esquema geral TEI P5 (`tei_all.rng`), como
