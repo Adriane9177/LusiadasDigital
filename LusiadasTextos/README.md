@@ -27,3 +27,42 @@ As ocorrências em `LusiadasModernizado.xml` usam, por exemplo,
   TEI separado, organizado em `standOff`, e pode ser validado com o esquema
   geral TEI P5 (`tei_all.rng`). Confira também se cada fragmento depois
   de `autoridades.xml#` corresponde a um `xml:id` no catálogo.
+
+## Dicionário de Peixoto e Pinto
+
+`dicionarioPeixotoPinto.xml` é a transcrição em TEI do *Dicionario d'Os
+Lusiadas* de Afrânio Peixoto e Pedro A. Pinto (Rio de Janeiro, Francisco Alves,
+1924), pp. 61-616, feita a partir do OCR do Internet Archive
+(`dicionariodoslus00peix`). Cada verbete é um `entry` com `xml:id` (`abalar`,
+`olhar-2`). As abonações ficam em `cit/quote`. Cada referência ao poema é um
+`ref` com `@cRef="canto.estrofe"`. Os homógrafos seguidos ficam agrupados em
+`superEntry` (`hom-que`). O `@cert` de cada verbete indica a confiança do OCR.
+
+Na edição modernizada, cada palavra é um `w` com `xml:id`
+(`w{canto}.{estrofe}.{verso}.{n}`), `@lemma` e `@pos` (spaCy) e `@lemmaRef`,
+que aponta para o verbete, como em
+`lemmaRef="dicionarioPeixotoPinto.xml#abalar"`. Quando o sentido entre
+homógrafos ainda não foi escolhido, `@lemmaRef` aponta para o `superEntry`.
+A pontuação fica em `pc`.
+
+- O `@cert` de um `w` indica um vínculo automático: `high` (achado pela
+  citação do próprio dicionário), `medium` ou `low`. Ao revisar um vínculo,
+  corrija o `@lemmaRef` se precisar e apague o `@cert`. O `vincular.py`
+  preserva os vínculos sem `@cert`.
+- Os scripts ficam em `dicionario/`. Rode-os na raiz do repositório:
+  - `python -I LusiadasTextos/dicionario/extrair_verbetes.py` gera o
+    dicionário a partir do OCR. Ele reescreve `dicionarioPeixotoPinto.xml`,
+    então as correções manuais devem ir para o XML só depois que a
+    extração estiver estável.
+  - `python -I LusiadasTextos/dicionario/lematizar.py` tokeniza e lematiza a
+    edição modernizada. Rode-o uma única vez, porque recusa um arquivo já
+    tokenizado.
+  - `python -I LusiadasTextos/dicionario/vincular.py` refaz os vínculos
+    automáticos. Pode ser rodado de novo depois de corrigir o dicionário.
+  - `python -I LusiadasTextos/dicionario/baixar_imagens.py` baixa as páginas
+    do dicionário para `imagens/dicionarioPeixotoPinto/` (fora do git).
+- Os relatórios de revisão ficam em `dicionario/revisao_*.csv`.
+- `marcar_os_lusiadas10.py` marca entidades no texto corrido de `l`. Ele
+  ainda não foi adaptado ao texto tokenizado em `w`.
+- Valide o dicionário com o esquema geral TEI P5 (`tei_all.rng`), como
+  `autoridades.xml`.
