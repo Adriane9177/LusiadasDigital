@@ -61,7 +61,14 @@ A pontuação fica em `pc`.
     automáticos. Pode ser rodado de novo depois de corrigir o dicionário.
   - `python -I LusiadasTextos/dicionario/baixar_imagens.py` baixa as páginas
     do dicionário para `imagens/dicionarioPeixotoPinto/` (fora do git).
-- Os relatórios de revisão ficam em `dicionario/revisao_*.csv`.
+- Os relatórios de revisão ficam em `dicionario/revisao_*.csv`. A lista
+  completa das revisões pendentes está em `TAREFAS.md`, na raiz.
+- `python -I LusiadasTextos/dicionario/planilha_citacoes.py gerar` cria a
+  planilha de revisão das citações (`revisao_citacoes.xlsx`).
+- `python -I LusiadasTextos/dicionario/planilha_citacoes.py registrar` grava
+  as decisões da planilha em `correcoes_citacoes.csv`. O `extrair_verbetes.py`
+  reaplica esse arquivo a cada execução, então as correções não se perdem
+  quando o dicionário é regenerado.
 - `marcar_os_lusiadas10.py` marca entidades no texto corrido de `l`. Ele
   ainda não foi adaptado ao texto tokenizado em `w`.
 - Valide o dicionário com o esquema geral TEI P5 (`tei_all.rng`), como

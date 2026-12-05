@@ -570,6 +570,12 @@ def main():
                                " | ".join(v.problemas)])
 
     agrupar_homografos(body)
+    from correcoes import aplicar_citacoes  # decisões da revisão humana
+    aplicadas, perdidas = aplicar_citacoes(raiz)
+    if aplicadas or perdidas:
+        print(f"correções de citações: {aplicadas} aplicadas; {len(perdidas)} não encontradas no XML")
+        for r in perdidas[:20]:
+            print("   não aplicada:", r["verbete"], r["estrofe_citada"], r["decisao"], r["estrofe_correta"])
     etree.indent(raiz, space="  ")
     saida = AQUI.parent / "dicionarioPeixotoPinto.xml"
     corpo = etree.tostring(raiz, encoding="unicode")

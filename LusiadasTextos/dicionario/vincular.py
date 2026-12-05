@@ -112,9 +112,9 @@ def ler_dicionario():
         for cit in e.iterfind(".//t:cit", N):
             q = cit.findtext("t:quote", namespaces=N)
             for r in cit.iterfind("t:ref", N):
-                citacoes.append((r.get("cRef"), q))
+                citacoes.append((r.get("cRef"), q, r.get("subtype")))
         for r in e.iterfind(".//t:xr/t:ref", N):
-            citacoes.append((r.get("cRef"), None))
+            citacoes.append((r.get("cRef"), None, r.get("subtype")))
         entradas[e.get(XML_ID)] = (orth, citacoes)
     grupo = {e.get(XML_ID): s.get(XML_ID)
              for s in raiz_d.iterfind(".//t:superEntry", N) for e in s.iterfind("t:entry", N)}
@@ -166,7 +166,7 @@ def main():
         en, er = norm(base), raiz(norm(base))
         if not en:
             continue
-        for cref, quote in citacoes:
+        for cref, quote, subtipo in citacoes:
             versos = estrofes.get(cref)
             if not versos:
                 continue
@@ -196,7 +196,9 @@ def main():
                             candidatos += [(pontuar(w, en, er) + 0.05, w) for w in ws if pontuar(w, en, er) > 0]
             if sugerida == cref:
                 sugerida = ""
-            if not candidatos or sugerida:
+            if subtipo in ("conferida", "variante", "sem-palavra"):
+                pass  # já decidida na revisão: não volta para a lista
+            elif not candidatos or sugerida:
                 nao_achadas.append([eid, orth, cref, quote or "", sugerida])
             if not candidatos:
                 continue
