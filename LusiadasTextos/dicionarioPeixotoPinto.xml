@@ -96,7 +96,7 @@
               <def>Outras, elidido:</def>
               <cit type="abonacao">
                 <quote>Vem arneses e peitos reluzentes Malhas finas e laminas seguras, Hiscudos de pinturas diferentes, Pilouros, espingardas de aço puras, Arcos e sagitiferas aljavas Partasanas agudas, chuças bravas</quote>
-                <ref type="estrofe" cRef="1.67">(1.67)</ref>
+                <ref type="estrofe" cRef="1.67" subtype="sem-palavra">(1.67)</ref>
               </cit>
             </sense>
             <sense>
@@ -142,7 +142,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>De Assírios, Persas, Gregos e Romanos</quote>
-                <ref type="estrofe" cRef="1.24">(1.24)</ref>
+                <ref type="estrofe" cRef="1.24" subtype="sem-palavra">(1.24)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Se porventura vinham de Turquia</quote>
@@ -713,7 +713,7 @@
             <def>sobras:</def>
             <cit type="abonacao">
               <quote>Comercio consentir das abundancias</quote>
-              <ref type="estrofe" cRef="7.62">(7.62)</ref>
+              <ref type="estrofe" cRef="7.62" subtype="variante">(7.62)</ref>
             </cit>
             <cit type="abonacao">
               <quote>V. Abondança</quote>
@@ -964,7 +964,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Nem tinha, como Faláris, achado Genero de tormentos</quote>
-              <ref type="estrofe" cRef="3.98">(3.98)</ref>
+              <ref type="estrofe" cRef="3.93" subtype="corrigida">(3.98)</ref>
             </cit>
             <note>ERC anitos (9) (20) CL (BOI (DI) (DO 156). (66), (69), (75), (78), (82); (6), (34), (65): (7), Gs (16), (27), (86); (8), (42), (60), (66), (68): 49), (13), Helo), (66); (10.66), (122).</note>
           </sense>
@@ -1267,7 +1267,7 @@
             <def>onde se deu a batalha entre Antonio e Augusto:</def>
             <cit type="abonacao">
               <quote>Nas civis Actias guerras animoso</quote>
-              <ref type="estrofe" cRef="2.53">(2.53)</ref>
+              <ref type="estrofe" cRef="2.53" subtype="conferida">(2.53)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Nadie: ir em socorro</quote>
@@ -1669,7 +1669,15 @@
             <orth>Adverso</orth>
           </form>
           <sense>
-            <def>adversario: | “...e de ti mesmo adversa: (7:8) Aerio, do. ar: : Rua E E | : seg + RA E ERR</def>
+            <def>adversario: | “...e de ti mesmo adversa: (7:8)</def>
+          </sense>
+        </entry>
+        <entry xml:id="aerio" cert="low">
+          <form type="lemma">
+            <orth>Aerio</orth>
+          </form>
+          <sense>
+            <def>do. ar: : Rua E E | : seg + RA E ERR</def>
             <pb n="72" facs="https://archive.org/details/dicionariodoslus00peix/page/n75/mode/1up"/>
             <cit type="abonacao">
               <quote>Nas rapinas aerias tém o) invento</quote>
@@ -1702,8 +1710,13 @@
             </cit>
             <note>v. cantos (6.66); (8.6); (10.180); e enfiei Ea</note>
           </sense>
+        </entry>
+        <entry xml:id="afamar" cert="low">
+          <form type="lemma">
+            <orth>Afamar</orth>
+          </form>
           <sense>
-            <def>Afamar, receber bôa fama: ;</def>
+            <def>receber bôa fama: ;</def>
             <cit type="abonacao">
               <quote>Aqui o imperio que se afama</quote>
               <ref type="estrofe" cRef="10.129">(10.129)</ref>
@@ -2214,7 +2227,7 @@
             <def>pontudo, aspero: op Do Pad a</def>
             <cit type="abonacao">
               <quote>Mas já as agudas proas apurtando”. «2. 67) At “Contra os rim de ares que assopravam</quote>
-              <ref type="estrofe" cRef="6.99">(6.99)</ref>
+              <ref type="estrofe" cRef="6.39" subtype="corrigida">(6.99)</ref>
             </cit>
             <cit type="abonacao">
               <quote>es Ade</quote>
@@ -2335,15 +2348,15 @@
               <ref type="estrofe" cRef="6.31">(6.31)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="7.40">(7.40)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="8.18">(8.18)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="10.4">(10.4)</ref>
             </cit>
             <cit type="abonacao">
@@ -2386,11 +2399,11 @@
               <ref type="estrofe" cRef="6.95">(6.95)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="8.36">(8.36)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="10.127">(10.127)</ref>
             </cit>
             <cit type="abonacao">
@@ -4365,7 +4378,7 @@
               <ref type="estrofe" cRef="5.2">(5.2)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="6.18">(6.18)</ref>
             </cit>
             <cit type="abonacao">
@@ -4373,7 +4386,7 @@
               <ref type="estrofe" cRef="1.11">(1.11)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="8.44">(8.44)</ref>
             </cit>
             <cit type="abonacao">
@@ -6194,7 +6207,7 @@
               <ref type="estrofe" cRef="9.64">(9.64)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="1.18">(1.18)</ref>
             </cit>
           </sense>
@@ -6305,7 +6318,7 @@
               <ref type="estrofe" cRef="6.58">(6.58)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="10.26">(10.26)</ref>
             </cit>
           </sense>
@@ -8206,7 +8219,7 @@
               <ref type="estrofe" cRef="1.59">(1.59)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="2.59">(2.59)</ref>
             </cit>
             <cit type="abonacao">
@@ -23171,7 +23184,7 @@
               <ref type="estrofe" cRef="7.37">(7.37)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="8.16">(8.16)</ref>
             </cit>
             <cit type="abonacao">
@@ -37797,7 +37810,7 @@
               <ref type="estrofe" cRef="3.136">(3.136)</ref>
             </cit>
             <cit type="abonacao">
-              <quote></quote>
+              <quote/>
               <ref type="estrofe" cRef="4.26">(4.26)</ref>
             </cit>
             <cit type="abonacao">
