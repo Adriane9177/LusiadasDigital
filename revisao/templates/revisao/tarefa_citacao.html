@@ -1,0 +1,65 @@
+{% extends "revisao/base.html" %}
+{% load static %}
+{% block conteudo %}
+<div class="cabecalho">
+  <h1>{{ d.entrada }}: citação ({{ d.estrofe_citada }})</h1>
+  <span class="etiqueta">{{ t.grupo }}</span>
+  <span class="etiqueta">{{ t.get_situacao_display }}{% if t.revisor %} ({{ t.revisor }}){% endif %}</span>
+  <span class="zoom"><button type="button" data-zoom="0.8" aria-label="Diminuir">−</button>
+  <button type="button" data-zoom="1.25" aria-label="Aumentar">+</button>
+  <button type="button" data-recentrar>Voltar ao verbete</button></span>
+</div>
+{% include "revisao/_tarefa_topo.html" %}
+<div class="lados">
+  <section class="lado">
+    <h2>Dicionário, p. {{ d.pagina|default:"?" }} {% if d.ia %}<a href="{{ d.ia }}" target="_blank" rel="noopener">(abrir no Internet Archive)</a>{% endif %}</h2>
+    <div class="visor" data-altura="{{ d.altura|stringformat:'.4f' }}" tabindex="0" aria-label="Página do dicionário">
+      {% if d.imagem %}<img src="{{ d.imagem }}" alt="Página {{ d.pagina }} do dicionário" draggable="false">{% endif %}
+      <p class="sem-imagem"{% if d.imagem %} hidden{% endif %}>Imagem não disponível.</p>
+    </div>
+    <p class="dica">Procure, no verbete <strong>{{ d.entrada }}</strong>, a referência ({{ d.estrofe_citada }}){% if d.abonacao %} depois da abonação{% else %} na lista “V. cantos”{% endif %}.</p>
+  </section>
+  <section class="lado">
+    <h2>{{ d.entrada }}</h2>
+    {% if d.definicao %}<p class="definicao">{{ d.definicao }}</p>{% endif %}
+    {% if d.abonacao %}<p>Abonação no dicionário (texto do OCR):</p>
+    <blockquote class="verso">{{ d.abonacao }} ({{ d.estrofe_citada }})</blockquote>{% endif %}
+    <p>Estrofe {{ d.estrofe_citada }} na edição modernizada{% if d.abonacao %} (em destaque, o verso mais parecido com a abonação){% endif %}:</p>
+    <div class="estrofe aberta">{% for v, atual in versos %}<p{% if atual %} class="atual"{% endif %}>{{ v }}</p>{% empty %}<p>Esta estrofe não existe.</p>{% endfor %}</div>
+  </section>
+</div>
+<form method="post" id="decisao">{% csrf_token %}
+  <input type="hidden" name="edicao" value="{{ edicao }}">
+  {% for k, v in filtros.items %}<input type="hidden" name="{{ k }}" value="{{ v }}">{% endfor %}
+  <fieldset class="opcoes">
+    <legend>O que aconteceu com esta citação?</legend>
+    <label class="opcao"><input type="radio" name="decisao" value="corrigir estrofe"{% if decisao == "corrigir estrofe" %} checked{% endif %}>
+      <span><strong>A estrofe está errada</strong>: o número foi mal lido no OCR (ou está errado no livro). Estrofe correta:
+      <input type="text" name="valor" value="{{ valor }}" size="7" placeholder="7.62" inputmode="decimal" aria-label="Estrofe correta (canto.estrofe)"></span></label>
+    <label class="opcao"><input type="radio" name="decisao" value="referência certa"{% if decisao == "referência certa" %} checked{% endif %}>
+      <span><strong>A referência está certa</strong>: a palavra está na estrofe, com outra grafia (ex.: “Dea” × “Deia”).</span></label>
+    <label class="opcao"><input type="radio" name="decisao" value="variante textual"{% if decisao == "variante textual" %} checked{% endif %}>
+      <span><strong>Variante textual</strong>: a estrofe é a certa, mas o dicionário segue outra leitura do verso (ex.: “abundancias” × “abastanças”).</span></label>
+    <label class="opcao"><input type="radio" name="decisao" value="palavra omitida"{% if decisao == "palavra omitida" %} checked{% endif %}>
+      <span><strong>Palavra omitida de propósito</strong>: a citação ilustra justamente a ausência da palavra (ex.: artigo elidido).</span></label>
+    <label class="opcao"><input type="radio" name="decisao" value="remover (erro de OCR)"{% if decisao == "remover (erro de OCR)" %} checked{% endif %}>
+      <span><strong>Não é uma referência</strong>: o OCR inventou o número (mancha, sujeira, outro texto).</span></label>
+    <label class="opcao"><input type="radio" name="decisao" value="dúvida"{% if decisao == "dúvida" %} checked{% endif %}>
+      <span><strong>Dúvida</strong> (explique no comentário).</span></label>
+  </fieldset>
+  <label for="comentario">Comentário</label>
+  <textarea id="comentario" name="comentario" rows="1">{{ comentario }}</textarea>
+  <div class="acoes">
+    <button class="principal">Salvar decisão</button>
+    <a href="{{ url_pular }}">Pular</a>
+  </div>
+</form>
+{% include "revisao/_tarefa_historico.html" %}
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/revisao.js' %}"></script>
+<script>
+// digitar a estrofe correta marca a opção "a estrofe está errada"
+document.querySelector('input[name=valor]').addEventListener("input", function () {
+  document.querySelector('input[value="corrigir estrofe"]').checked = true;
+});
+</script>{% endblock %}

@@ -123,3 +123,71 @@ class Decisao(models.Model):
         verbose_name = "decisão"
         verbose_name_plural = "decisões"
         ordering = ["-quando", "-pk"]
+
+
+class Tarefa(models.Model):
+    """Uma tarefa da revisão do Dicionário de Peixoto e Pinto.
+
+    As tarefas são carregadas dos arquivos do projeto (carregar_dicionario) e
+    as decisões voltam ao repositório como CSV (correcoes_*.csv em
+    LusiadasTextos/dicionario/), pelo comando enviar_correcoes. Os dados para
+    a tela ficam em `dados` (JSON), para não depender dos XMLs ao exibir.
+    """
+
+    class Tipo(models.TextChoices):
+        HOMOGRAFO = "homografo", "Homógrafo"
+        CITACAO = "citacao", "Citação"
+
+    class Situacao(models.TextChoices):
+        PENDENTE = "pendente", "Pendente"
+        FEITA = "feita", "Decidida"
+        DUVIDA = "duvida", "Dúvida"
+
+    tipo = models.CharField(max_length=10, choices=Tipo.choices)
+    chave = models.CharField(max_length=200, help_text="w_id (homógrafo) ou verbete|estrofe|abonação (citação).")
+    canto = models.PositiveSmallIntegerField(default=0)
+    grupo = models.CharField(max_length=60, blank=True, help_text="Forma da palavra ou grupo da citação.")
+    ordem = models.PositiveIntegerField(default=0, db_index=True)
+    dados = models.JSONField(default=dict)
+    ativa = models.BooleanField(default=True, help_text="Falso quando a tarefa deixou de existir nos arquivos.")
+
+    situacao = models.CharField(max_length=10, choices=Situacao.choices, default=Situacao.PENDENTE)
+    decisao = models.CharField(max_length=40, blank=True)
+    valor = models.CharField(max_length=100, blank=True, help_text="Verbete escolhido ou estrofe correta.")
+    comentario = models.TextField("comentário", blank=True)
+    revisor = models.ForeignKey(
+        settings.AUTH_USER_MODEL, null=True, blank=True, on_delete=models.SET_NULL, related_name="+")
+    revisado_em = models.DateTimeField(null=True, blank=True)
+    reservado_por = models.ForeignKey(
+        settings.AUTH_USER_MODEL, null=True, blank=True, on_delete=models.SET_NULL, related_name="+")
+    reservado_em = models.DateTimeField(null=True, blank=True)
+    edicao = models.PositiveIntegerField(default=0)
+
+    class Meta:
+        verbose_name = "tarefa do dicionário"
+        verbose_name_plural = "tarefas do dicionário"
+        ordering = ["tipo", "ordem"]
+        constraints = [models.UniqueConstraint(fields=["tipo", "chave"], name="tarefa_unica")]
+
+    def __str__(self):
+        d = self.dados
+        if self.tipo == self.Tipo.HOMOGRAFO:
+            return f"“{d.get('forma', '')}” em {d.get('local', '')}"
+        return f"{d.get('entrada', '')}, citação {d.get('estrofe_citada', '')}"
+
+
+class HistoricoTarefa(models.Model):
+    """Histórico das tarefas: uma linha por decisão, nunca apagada."""
+
+    tarefa = models.ForeignKey(Tarefa, on_delete=models.CASCADE, related_name="historico")
+    quem = models.ForeignKey(settings.AUTH_USER_MODEL, null=True, on_delete=models.SET_NULL, related_name="+")
+    quando = models.DateTimeField(auto_now_add=True)
+    situacao = models.CharField(max_length=10, choices=Tarefa.Situacao.choices)
+    decisao = models.CharField(max_length=40, blank=True)
+    valor = models.CharField(max_length=100, blank=True)
+    comentario = models.TextField(blank=True)
+
+    class Meta:
+        verbose_name = "decisão do dicionário"
+        verbose_name_plural = "decisões do dicionário"
+        ordering = ["-quando", "-pk"]

@@ -1,33 +1,51 @@
-"""Correções humanas do dicionário, guardadas fora do XML gerado.
+"""Correções humanas do dicionário e dos vínculos, guardadas fora dos XMLs gerados.
 
-extrair_verbetes.py reescreve dicionarioPeixotoPinto.xml a partir do OCR a
-cada execução; por isso as decisões da revisão ficam em CSV (versionados no
-git) e são reaplicadas ao final de cada extração.
+extrair_verbetes.py reescreve dicionarioPeixotoPinto.xml a partir do OCR, e
+vincular.py refaz os vínculos automáticos; por isso as decisões da revisão
+(planilha ou site de revisão) ficam em CSV versionados e são reaplicadas a
+cada execução. Sem nomes de revisores: o repositório é público (a autoria
+fica no histórico do site de revisão).
 
-correcoes_citacoes.csv — uma linha por citação revisada:
-    verbete, estrofe_citada, abonacao, decisao, estrofe_correta, comentario, revisor
+correcoes_citacoes.csv — uma linha por citação "(canto.estrofe)" revisada:
+    verbete, estrofe_citada, abonacao, decisao, estrofe_correta, comentario
 
-Como cada decisão aparece no TEI (o texto do ref continua como impresso/lido):
-    aceitar sugestão / corrigir estrofe -> ref/@cRef corrigido, @subtype="corrigida"
+    No TEI, o texto do <ref> continua como impresso/lido; muda o ponteiro:
+    aceitar sugestão / corrigir estrofe -> @cRef corrigido, @subtype="corrigida"
     referência certa                    -> @subtype="conferida"
     variante textual                    -> @subtype="variante"
     palavra omitida                     -> @subtype="sem-palavra"
     remover (erro de OCR)               -> sem @cRef, @subtype="removida"
     dúvida                              -> nada muda
+
+correcoes_homografos.csv — uma linha por palavra do poema revisada:
+    w_id, forma, decisao, verbete, comentario
+
+    escolhido     -> w/@lemmaRef = verbete, sem @cert (vínculo revisado)
+    nenhum destes -> w sem @lemmaRef, e vincular.py não volta a ligá-la
+    dúvida        -> nada muda
 """
 import csv
 import re
 from pathlib import Path
 
+from lxml import etree
+
 AQUI = Path(__file__).resolve().parent
 CITACOES = AQUI / "correcoes_citacoes.csv"
-CAMPOS = ["verbete", "estrofe_citada", "abonacao", "decisao", "estrofe_correta", "comentario", "revisor"]
+HOMOGRAFOS = AQUI / "correcoes_homografos.csv"
+CAMPOS = ["verbete", "estrofe_citada", "abonacao", "decisao", "estrofe_correta", "comentario"]
+CAMPOS_HOM = ["w_id", "forma", "decisao", "verbete", "comentario"]
 
 DECISOES = ["aceitar sugestão", "corrigir estrofe", "referência certa", "variante textual",
             "palavra omitida", "remover (erro de OCR)", "dúvida"]
 SUBTIPO = {"aceitar sugestão": "corrigida", "corrigir estrofe": "corrigida",
            "referência certa": "conferida", "variante textual": "variante",
            "palavra omitida": "sem-palavra", "remover (erro de OCR)": "removida"}
+DECISOES_HOM = ["escolhido", "nenhum destes", "dúvida"]
+
+# Palavras gramaticais cujos homógrafos não vão para revisão (decisão da
+# coordenação): continuam ligadas ao grupo de homógrafos (superEntry).
+IGNORAR_HOMOGRAFOS = {"o", "os", "a", "as", "em", "que"}
 
 TEI = "http://www.tei-c.org/ns/1.0"
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
@@ -38,19 +56,39 @@ def chave(verbete, estrofe, abonacao):
     return (verbete, estrofe, re.sub(r"\W", "", (abonacao or "").lower())[:40])
 
 
-def ler_citacoes():
-    if not CITACOES.exists():
+def _ler(caminho, campos, chave_de):
+    if not caminho.exists():
         return {}
-    with open(CITACOES, encoding="utf-8", newline="") as f:
-        return {chave(r["verbete"], r["estrofe_citada"], r["abonacao"]): r for r in csv.DictReader(f)}
+    with open(caminho, encoding="utf-8", newline="") as f:
+        return {chave_de(r): {k: r.get(k, "") for k in campos} for r in csv.DictReader(f)}
 
 
-def gravar_citacoes(registros):
-    with open(CITACOES, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=CAMPOS)
+def _gravar(caminho, campos, registros, ordem):
+    with open(caminho, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=campos, lineterminator="\n")
         w.writeheader()
-        for r in sorted(registros.values(), key=lambda r: (r["verbete"], r["estrofe_citada"])):
-            w.writerow({k: r.get(k, "") for k in CAMPOS})
+        for r in sorted(registros.values(), key=ordem):
+            w.writerow({k: r.get(k, "") for k in campos})
+
+
+def ler_citacoes(caminho=CITACOES):
+    return _ler(caminho, CAMPOS, lambda r: chave(r["verbete"], r["estrofe_citada"], r["abonacao"]))
+
+
+def gravar_citacoes(registros, caminho=CITACOES):
+    _gravar(caminho, CAMPOS, registros, lambda r: (r["verbete"], r["estrofe_citada"], r["abonacao"]))
+
+
+def _ordem_w(w_id):
+    return tuple(int(n) for n in re.findall(r"\d+", w_id))
+
+
+def ler_homografos(caminho=HOMOGRAFOS):
+    return _ler(caminho, CAMPOS_HOM, lambda r: r["w_id"])
+
+
+def gravar_homografos(registros, caminho=HOMOGRAFOS):
+    _gravar(caminho, CAMPOS_HOM, registros, lambda r: _ordem_w(r["w_id"]))
 
 
 def valida_estrofe(s):
@@ -58,9 +96,17 @@ def valida_estrofe(s):
     return f"{int(m.group(1))}.{int(m.group(2))}" if m else None
 
 
-def aplicar_citacoes(raiz):
-    """Aplica correcoes_citacoes.csv ao TEI do dicionário. Devolve (aplicadas, não achadas)."""
-    registros = ler_citacoes()
+def _impressa(ref):
+    """Estrofe como impressa no <ref> ("(8.62)" -> "8.62"), que não muda com a correção."""
+    return valida_estrofe((ref.text or "").strip("() ")) or ref.get("cRef")
+
+
+def aplicar_citacoes(raiz, caminho=CITACOES):
+    """Aplica as correções de citação ao TEI do dicionário (pode ser repetido).
+
+    Devolve (aplicadas, [registros não encontrados no XML]).
+    """
+    registros = ler_citacoes(caminho)
     if not registros:
         return 0, []
     t = lambda n: f"{{{TEI}}}{n}"  # noqa: E731
@@ -70,9 +116,9 @@ def aplicar_citacoes(raiz):
         for cit in entry.iter(t("cit")):
             q = cit.findtext(t("quote")) or ""
             for ref in cit.iterfind(t("ref")):
-                indice.setdefault(chave(eid, ref.get("cRef"), q), ref)
+                indice.setdefault(chave(eid, _impressa(ref), q), ref)
         for ref in entry.iterfind(f".//{t('xr')}/{t('ref')}"):
-            indice.setdefault(chave(eid, ref.get("cRef"), ""), ref)
+            indice.setdefault(chave(eid, _impressa(ref), ""), ref)
     aplicadas, perdidas = 0, []
     for k, r in registros.items():
         subtipo = SUBTIPO.get(r["decisao"])
@@ -90,6 +136,26 @@ def aplicar_citacoes(raiz):
             ref.set("cRef", nova)
         elif subtipo == "removida":
             ref.attrib.pop("cRef", None)
+        else:
+            ref.set("cRef", _impressa(ref))
         ref.set("subtype", subtipo)
         aplicadas += 1
     return aplicadas, perdidas
+
+
+def aplicar_citacoes_no_arquivo(dicionario, caminho=CITACOES):
+    """Aplica as correções direto no XML do dicionário, sem refazer a extração
+    (que exige o OCR). Usado pelo site de revisão ao enviar as decisões."""
+    arvore = etree.parse(str(dicionario))
+    resultado = aplicar_citacoes(arvore.getroot(), caminho)
+    cabeca = Path(dicionario).read_text(encoding="utf-8").split("<TEI", 1)[0]
+    corpo = etree.tostring(arvore.getroot(), encoding="unicode")
+    Path(dicionario).write_text(cabeca + corpo + "\n", encoding="utf-8")
+    return resultado
+
+
+if __name__ == "__main__":
+    # python -I LusiadasTextos/dicionario/correcoes.py
+    # aplica correcoes_citacoes.csv direto em dicionarioPeixotoPinto.xml
+    feitas, perdidas = aplicar_citacoes_no_arquivo(AQUI.parent / "dicionarioPeixotoPinto.xml")
+    print(f"correções de citações: {feitas} aplicadas; {len(perdidas)} não encontradas no XML")

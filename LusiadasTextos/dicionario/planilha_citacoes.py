@@ -9,7 +9,11 @@
         Lê as decisões preenchidas na planilha, grava-as em
         correcoes_citacoes.csv (versionado), refaz o dicionário
         (extrair_verbetes.py), os vínculos (vincular.py) e a planilha, que
-        passa a ter só o que falta decidir.
+        passa a ter só o que falta decidir. O nome do revisor fica só na
+        planilha: o CSV vai para o repositório público.
+
+    python -I LusiadasTextos/dicionario/planilha_citacoes.py aceitar-sugestoes
+        Aceita em bloco todas as estrofes sugeridas (grupo 1).
 
 Cada linha é uma citação "(canto.estrofe)" do dicionário em que a palavra
 do verbete não foi encontrada na estrofe citada da edição modernizada.
@@ -163,24 +167,58 @@ def registrar():
         registros[k] = {
             "verbete": r["verbete"], "estrofe_citada": r["estrofe citada"],
             "abonacao": r["abonação (no dicionário)"], "decisao": decisao, "estrofe_correta": correta,
-            "comentario": r.get("comentário", ""), "revisor": r.get("revisor", ""),
+            "comentario": r.get("comentário", ""),
         }
         novas += 1
     for e in erros:
         print("ATENÇÃO:", e)
     gravar_citacoes(registros)
     print(f"{novas} decisões lidas; {len(registros)} no total em correcoes_citacoes.csv")
+    refazer()
+
+
+def refazer():
     for script in ("extrair_verbetes.py", "vincular.py"):
         subprocess.run([sys.executable, "-I", str(AQUI / script)], check=True, cwd=RAIZ)
     gerar()
 
 
-if __name__ == "__main__":
+def aceitar_sugestoes():
+    """Aceita em bloco todas as estrofes sugeridas (grupo 1), conferidas por amostragem."""
+    with open(AQUI / "revisao_citacoes.csv", encoding="utf-8", newline="") as f:
+        sugeridas = [r for r in csv.DictReader(f) if r["estrofe_sugerida"]]
+    registros = ler_citacoes()
+    for r in sugeridas:
+        k = chave(r["verbete"], r["estrofe_citada"], r["abonacao"])
+        registros.setdefault(k, {
+            "verbete": r["verbete"], "estrofe_citada": r["estrofe_citada"], "abonacao": r["abonacao"],
+            "decisao": "aceitar sugestão", "estrofe_correta": r["estrofe_sugerida"],
+            "comentario": "sugestão automática aceita em bloco (conferida por amostragem)",
+        })
+    gravar_citacoes(registros)
+    print(f"{len(sugeridas)} sugestões aceitas; {len(registros)} decisões em correcoes_citacoes.csv")
+    refazer()
+
+
+def principal():
     sys.stdout.reconfigure(encoding="utf-8")
     comando = sys.argv[1] if len(sys.argv) > 1 else ""
+    try:
+        executar(comando)
+    except PermissionError:
+        sys.exit(f"Não foi possível abrir {PLANILHA.name}: feche-a no Excel e rode o comando de novo.")
+
+
+def executar(comando):
     if comando == "gerar":
         gerar()
     elif comando == "registrar":
         registrar()
+    elif comando == "aceitar-sugestoes":
+        aceitar_sugestoes()
     else:
         sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    principal()

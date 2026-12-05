@@ -1,3 +1,5 @@
+import difflib
+import re
 from datetime import timedelta
 from pathlib import PurePosixPath
 from urllib.parse import urlencode
@@ -11,7 +13,8 @@ from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import timezone
 
-from .models import Decisao, Diferenca
+from .dicionario import validar_decisao
+from .models import Decisao, Diferenca, HistoricoTarefa, Tarefa
 from .versos import de_edicao, para_edicao, realcar
 
 RESERVA = timedelta(minutes=30)
@@ -173,4 +176,138 @@ def _decidir(request, d, campo_a, campo_b, comentario):
         Decisao.objects.create(
             diferenca=d, quem=request.user, situacao=acao, xml_a=d.xml_a, xml_b=d.xml_b,
             correcao_a=correcao_a, correcao_b=correcao_b, comentario=comentario)
+    return ""
+
+
+# ---------------------------------------------------------------------------
+# Revisão do Dicionário de Peixoto e Pinto (homógrafos e citações)
+# ---------------------------------------------------------------------------
+
+TS = Tarefa.Situacao
+
+
+def _filtros_tarefa(dados):
+    filtros = {}
+    if dados.get("tipo") in Tarefa.Tipo.values:
+        filtros["tipo"] = dados["tipo"]
+    if dados.get("canto", "") in {str(n) for n in range(1, 11)}:
+        filtros["canto"] = dados["canto"]
+    if dados.get("grupo", "").strip():
+        filtros["grupo"] = dados["grupo"].strip().lower()
+    if dados.get("situacao") == TS.DUVIDA:
+        filtros["situacao"] = TS.DUVIDA
+    return filtros
+
+
+@login_required
+def dicionario(request):
+    contagens = dict(
+        total=Count("pk"),
+        feitas=Count("pk", filter=Q(situacao=TS.FEITA)),
+        duvidas=Count("pk", filter=Q(situacao=TS.DUVIDA)),
+    )
+    ativas = Tarefa.objects.filter(ativa=True)
+    tipos = []
+    for valor, rotulo in Tarefa.Tipo.choices:
+        do_tipo = ativas.filter(tipo=valor)
+        tipos.append({"valor": valor, "rotulo": rotulo, **do_tipo.aggregate(**contagens),
+                      "grupos": do_tipo.filter(situacao=TS.PENDENTE).values("grupo")
+                      .annotate(n=Count("pk")).order_by("-n")[:40]})
+    return render(request, "revisao/dicionario.html", {
+        "titulo": "Revisão do dicionário",
+        "tipos": tipos,
+        "numeros": range(1, 11),
+        "duvidas": ativas.filter(situacao=TS.DUVIDA).select_related("revisor")[:100],
+        "minhas": Tarefa.objects.filter(revisor=request.user).order_by("-revisado_em")[:15],
+    })
+
+
+@login_required
+def dicionario_proxima(request):
+    """Reserva a próxima tarefa livre (do tipo escolhido) e abre a tela dela."""
+    filtros = _filtros_tarefa(request.GET)
+    situacao = filtros.get("situacao", TS.PENDENTE)
+    fila = Tarefa.objects.filter(ativa=True, situacao=situacao,
+                                 **{k: v for k, v in filtros.items() if k != "situacao"})
+    depois = request.GET.get("depois", "")
+    atual = Tarefa.objects.filter(pk=depois).first() if depois.isdecimal() else None
+    grupos = [fila]
+    if atual:
+        seguintes = Q(tipo=atual.tipo, ordem__gt=atual.ordem) | Q(tipo__gt=atual.tipo)
+        grupos = [fila.filter(seguintes), fila.exclude(seguintes).exclude(pk=atual.pk)]
+        Tarefa.objects.filter(pk=atual.pk, reservado_por=request.user).update(
+            reservado_por=None, reservado_em=None)
+    for grupo in grupos:
+        for pk in grupo.filter(_livre(request.user)).values_list("pk", flat=True)[:20]:
+            if fila.filter(_livre(request.user), pk=pk).update(
+                    reservado_por=request.user, reservado_em=timezone.now()):
+                return redirect(_com_filtros(reverse("revisao:tarefa", args=[pk]), filtros))
+    messages.info(request, "Não há mais tarefas disponíveis com esse filtro.")
+    return redirect("revisao:dicionario")
+
+
+@login_required
+def tarefa(request, pk):
+    t = get_object_or_404(Tarefa.objects.select_related("revisor", "reservado_por"), pk=pk)
+    filtros = _filtros_tarefa(request.POST if request.method == "POST" else request.GET)
+    decisao, valor, comentario, erro = t.decisao, t.valor, t.comentario, ""
+    edicao = t.edicao
+    if request.method == "POST":
+        decisao = request.POST.get("decisao", "")
+        valor = request.POST.get("valor", "").strip()
+        comentario = request.POST.get("comentario", "").strip()
+        edicao = request.POST.get("edicao", "")
+        erro = _decidir_tarefa(request, t, decisao, valor, comentario)
+        if not erro:
+            messages.success(request, f"{t}: decisão registrada.")
+            return redirect(_com_filtros(reverse("revisao:dicionario_proxima"), filtros, depois=t.pk))
+
+    outra_pessoa = None
+    if (t.reservado_por and t.reservado_por != request.user and t.reservado_em
+            and t.reservado_em > timezone.now() - RESERVA):
+        outra_pessoa = t.reservado_por
+    contexto = {
+        "titulo": str(t), "t": t, "d": t.dados, "edicao": edicao, "erro": erro,
+        "decisao": decisao, "valor": valor, "comentario": comentario,
+        "outra_pessoa": outra_pessoa, "filtros": filtros,
+        "url_pular": _com_filtros(reverse("revisao:dicionario_proxima"), {"tipo": t.tipo, **filtros},
+                                  depois=t.pk),
+        "historico": t.historico.select_related("quem")[:10],
+    }
+    if t.tipo == Tarefa.Tipo.CITACAO:
+        # destaca o verso da estrofe mais parecido com a abonação
+        versos = t.dados.get("estrofe_texto", [])
+        alvo = _normal(t.dados.get("abonacao", ""))[:60]
+        parecido = -1
+        if alvo and versos:
+            notas = [difflib.SequenceMatcher(None, alvo, _normal(v)).ratio() for v in versos]
+            if max(notas) > 0.45:
+                parecido = notas.index(max(notas))
+        contexto["versos"] = [(v, i == parecido) for i, v in enumerate(versos)]
+        modelo = "revisao/tarefa_citacao.html"
+    else:
+        contexto["versos"] = [(v, i == t.dados.get("verso_n")) for i, v in enumerate(t.dados.get("estrofe_texto", []))]
+        modelo = "revisao/tarefa_homografo.html"
+    return render(request, modelo, contexto, status=400 if erro else 200)
+
+
+def _normal(texto):
+    return re.sub(r"\W", "", texto.lower())
+
+
+def _decidir_tarefa(request, t, decisao, valor, comentario):
+    decisao, valor, erro = validar_decisao(t, decisao, valor, comentario)
+    if erro:
+        return erro
+    situacao = TS.DUVIDA if decisao == "dúvida" else TS.FEITA
+    edicao = request.POST.get("edicao", "")
+    with transaction.atomic():
+        gravou = edicao.isdecimal() and Tarefa.objects.filter(pk=t.pk, edicao=int(edicao)).update(
+            situacao=situacao, decisao=decisao, valor=valor, comentario=comentario,
+            revisor=request.user, revisado_em=timezone.now(),
+            reservado_por=None, reservado_em=None, edicao=F("edicao") + 1)
+        if not gravou:
+            return "Esta tarefa foi alterada enquanto você a revisava. Abra-a de novo antes de decidir."
+        HistoricoTarefa.objects.create(tarefa=t, quem=request.user, situacao=situacao,
+                                       decisao=decisao, valor=valor, comentario=comentario)
     return ""

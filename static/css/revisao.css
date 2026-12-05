@@ -42,3 +42,21 @@ textarea.alterado { border-color: var(--cor-dif-linha); background: var(--cor-re
 .dica { font-size: .8rem; color: var(--cor-tinta-suave); }
 :focus-visible { outline: 2px solid var(--cor-accent); outline-offset: 2px; }
 @media (max-width: 760px) { .lados { grid-template-columns: 1fr; } .visor { height: 34vh; } }
+
+/* Revisão do dicionário */
+.secoes { display: flex; gap: 1.2rem; }
+.secoes a[aria-current] { text-decoration: underline; text-underline-offset: .3rem; }
+.opcoes { border: 1px solid var(--cor-borda); border-radius: 4px; padding: .5rem .8rem; margin: .8rem 0; }
+.opcoes legend { font-weight: bold; padding: 0 .3rem; }
+.opcao { display: flex; gap: .6rem; align-items: flex-start; padding: .45rem .3rem; border-bottom: 1px solid var(--cor-borda); font-size: .95rem; color: inherit; cursor: pointer; }
+.opcao:last-child { border-bottom: 0; }
+.opcao:has(input:checked) { background: var(--cor-realce); }
+.opcao input[type=radio] { margin-top: .3rem; }
+.opcao .definicao, .opcao .exemplo { display: block; }
+.opcao .exemplo { font-family: var(--fonte-leitura); font-style: italic; color: var(--cor-tinta-suave); }
+.etiqueta.pista { background: var(--cor-dif); }
+kbd { font-size: .75rem; border: 1px solid var(--cor-borda-forte); border-radius: 3px; padding: 0 .3rem; }
+.estrofe p { margin: .1rem 0; font-family: var(--fonte-leitura); }
+.estrofe p.atual { font-weight: bold; background: var(--cor-realce); }
+details.estrofe { margin-bottom: .5rem; }
+blockquote.verso { margin: .3rem 0 .8rem 1rem; }

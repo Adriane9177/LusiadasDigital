@@ -1,0 +1,30 @@
+{% extends "revisao/base.html" %}
+{% block conteudo %}
+<p class="dica">Revisão dos vínculos entre a edição modernizada e o <em>Dicionario d'Os Lusiadas</em> de Afrânio Peixoto e Pedro A. Pinto (1924).</p>
+{% for tipo in tipos %}
+<section>
+  <h1>{% if tipo.valor == "homografo" %}Homógrafos{% else %}Citações do dicionário{% endif %}: {{ tipo.feitas }} de {{ tipo.total }} decididas</h1>
+  <progress value="{{ tipo.feitas }}" max="{{ tipo.total|default:1 }}"></progress>
+  <p>{{ tipo.duvidas }} dúvida(s).
+  {% if tipo.valor == "homografo" %}Para cada palavra, escolha o verbete (a acepção) que corresponde ao sentido no verso.
+  {% else %}O dicionário remete a palavra a uma estrofe em que ela não foi encontrada: confira na página do dicionário e decida.{% endif %}</p>
+  <form action="{% url 'revisao:dicionario_proxima' %}" class="filtro">
+    <input type="hidden" name="tipo" value="{{ tipo.valor }}">
+    <label>Canto <select name="canto"><option value="">todos</option>
+      {% for n in numeros %}<option>{{ n }}</option>{% endfor %}</select></label>
+    <label>{% if tipo.valor == "homografo" %}Palavra{% else %}Tipo{% endif %}
+      <input name="grupo" list="grupos-{{ tipo.valor }}" size="12" placeholder="todas"></label>
+    <datalist id="grupos-{{ tipo.valor }}">{% for g in tipo.grupos %}<option value="{{ g.grupo }}">{{ g.n }} pendente(s)</option>{% endfor %}</datalist>
+    <button class="principal">Começar a revisar</button>
+  </form>
+  {% if tipo.grupos %}<p class="dica">Pendentes:
+    {% for g in tipo.grupos|slice:":25" %}<a href="{% url 'revisao:dicionario_proxima' %}?tipo={{ tipo.valor }}&amp;grupo={{ g.grupo|urlencode }}">{{ g.grupo }}</a> ({{ g.n }}){% if not forloop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+</section>
+{% endfor %}
+{% if duvidas %}<section><h2>Dúvidas em aberto</h2><ul>
+  {% for t in duvidas %}<li><a href="{% url 'revisao:tarefa' t.pk %}?situacao=duvida&amp;tipo={{ t.tipo }}">{{ t }}</a>: {{ t.comentario }} <small>({{ t.revisor|default:"?" }})</small></li>{% endfor %}
+</ul></section>{% endif %}
+{% if minhas %}<section><h2>Minhas últimas decisões</h2><ul>
+  {% for t in minhas %}<li><a href="{% url 'revisao:tarefa' t.pk %}">{{ t }}</a>: {{ t.decisao }}{% if t.valor %} ({{ t.valor }}){% endif %}</li>{% endfor %}
+</ul></section>{% endif %}
+{% endblock %}

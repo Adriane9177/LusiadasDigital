@@ -27,6 +27,7 @@ no poema) e revisao_vinculos.csv (formas sem vínculo ou ambíguas).
 import csv
 import difflib
 import re
+import sys
 import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -34,6 +35,7 @@ from pathlib import Path
 from lxml import etree
 
 AQUI = Path(__file__).resolve().parent
+sys.path.insert(0, str(AQUI))
 TEXTOS = AQUI.parent
 POEMA = TEXTOS / "LusiadasModernizado.xml"
 DICIONARIO = TEXTOS / "dicionarioPeixotoPinto.xml"
@@ -150,6 +152,30 @@ def main():
             w.attrib.pop("cert", None)
 
     entradas, grupo = ler_dicionario()
+
+    # decisões da revisão de homógrafos (planilha ou site): valem sobre tudo
+    from correcoes import ler_homografos
+    por_id = {w.get(XML_ID): w for w in todas}
+    decisoes_perdidas = []
+    for w_id, r in ler_homografos().items():
+        w = por_id.get(w_id)
+        if w is None or (r["forma"] and r["forma"] != w.text):
+            decisoes_perdidas.append(w_id)  # o texto mudou desde a decisão
+            continue
+        if r["decisao"] == "escolhido" and r["verbete"] in entradas:
+            w.set("lemmaRef", PREFIXO + r["verbete"])
+            w.attrib.pop("cert", None)
+            revisadas.add(w)
+        elif r["decisao"] == "nenhum destes":
+            w.attrib.pop("lemmaRef", None)
+            w.attrib.pop("cert", None)
+            revisadas.add(w)
+        elif r["decisao"] == "escolhido":
+            decisoes_perdidas.append(w_id)  # verbete não existe mais no dicionário
+    if decisoes_perdidas:
+        print(f"ATENÇÃO: {len(decisoes_perdidas)} decisões de homógrafos não aplicadas:",
+              " ".join(decisoes_perdidas[:20]))
+
     indice = defaultdict(set)  # raiz de 4 letras -> estrofes
     for cref, versos in estrofes.items():
         for _, ws in versos:
@@ -196,8 +222,11 @@ def main():
                             candidatos += [(pontuar(w, en, er) + 0.05, w) for w in ws if pontuar(w, en, er) > 0]
             if sugerida == cref:
                 sugerida = ""
-            if subtipo in ("conferida", "variante", "sem-palavra"):
-                pass  # já decidida na revisão: não volta para a lista
+            if subtipo in ("conferida", "variante", "sem-palavra", "corrigida"):
+                # já decidida na revisão: não volta para a lista (uma estrofe
+                # corrigida em que a palavra ainda falta é problema do verbete,
+                # p. ex. dois verbetes fundidos pelo OCR: revisao_verbetes.csv)
+                pass
             elif not candidatos or sugerida:
                 nao_achadas.append([eid, orth, cref, quote or "", sugerida])
             if not candidatos:

@@ -344,7 +344,7 @@
             <def>suficiencia, abundancia:</def>
             <cit type="abonacao">
               <quote>Porque creçam as rendas e abastanças</quote>
-              <ref type="estrofe" cRef="8.62">(8.62)</ref>
+              <ref type="estrofe" cRef="7.62" subtype="corrigida">(8.62)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Pondera das palavras a abastança</quote>
@@ -424,7 +424,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Os olhos contra seu querer abertos</quote>
-              <ref type="estrofe" cRef="6.89">(6.89)</ref>
+              <ref type="estrofe" cRef="6.39" subtype="corrigida">(6.89)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="6.80">(6.80)</ref>; <ref type="estrofe" cRef="10.58">(10.58)</ref>
             </xr>
@@ -557,7 +557,7 @@
             <def>geogr. Avranches na Normandia.</def>
             <cit type="abonacao">
               <quote>Que despois foi de Abranches nobre conde</quote>
-              <ref type="estrofe" cRef="6.25">(6.25)</ref>
+              <ref type="estrofe" cRef="4.25" subtype="corrigida">(6.25)</ref>
             </cit>
           </sense>
         </entry>
@@ -587,7 +587,7 @@
             <def>conter:</def>
             <cit type="abonacao">
               <quote>Que parte austral o mar abrange</quote>
-              <ref type="estrofe" cRef="8.17">(8.17)</ref>
+              <ref type="estrofe" cRef="7.17" subtype="corrigida">(8.17)</ref>
             </cit>
           </sense>
         </entry>
@@ -1188,7 +1188,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Açoute de soberbos castelhanos</quote>
-              <ref type="estrofe" cRef="4.94">(4.94)</ref>
+              <ref type="estrofe" cRef="4.24" subtype="corrigida">(4.94)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Açoute tão cruel da cristandade</quote>
@@ -1305,7 +1305,7 @@
             <def>reunir: a</def>
             <cit type="abonacao">
               <quote>Se acumulam os pratos de fulvo ouro</quote>
-              <ref type="estrofe" cRef="10.8">(10.8)</ref>
+              <ref type="estrofe" cRef="10.3" subtype="corrigida">(10.8)</ref>
             </cit>
           </sense>
           <sense>
@@ -1458,7 +1458,7 @@
             <def>contiguo:</def>
             <cit type="abonacao">
               <quote>Ganhando muitas terras adjacentes</quote>
-              <ref type="estrofe" cRef="3.20">(3.20)</ref>
+              <ref type="estrofe" cRef="3.26" subtype="corrigida">(3.20)</ref>
             </cit>
           </sense>
         </entry>
@@ -2053,7 +2053,7 @@
           <sense>
             <cit type="abonacao">
               <quote>Conduzir-nos já agora determina</quote>
-              <ref type="estrofe" cRef="2.81">(2.81)</ref>
+              <ref type="estrofe" cRef="2.32" subtype="corrigida">(2.81)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Passim</quote>
@@ -2481,7 +2481,7 @@
             <def>barulho:</def>
             <cit type="abonacao">
               <quote>Tevantam nisto os perros o alarido</quote>
-              <ref type="estrofe" cRef="2.48">(2.48)</ref>
+              <ref type="estrofe" cRef="3.48" subtype="corrigida">(2.48)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E' fumo, ferro, flamas e alarido</quote>
@@ -2497,11 +2497,11 @@
             <def>Geogr., nome latino do Elba:</def>
             <cit type="abonacao">
               <quote>ce o Danubio, Amasis e Albis rio</quote>
-              <ref type="estrofe" cRef="2.11">(2.11)</ref>
+              <ref type="estrofe" cRef="3.11" subtype="corrigida">(2.11)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Lá do germanico Albis e do Reno</quote>
-              <ref type="estrofe" cRef="2.58">(2.58)</ref>
+              <ref type="estrofe" cRef="3.58" subtype="corrigida">(2.58)</ref>
             </cit>
           </sense>
         </entry>
@@ -2521,7 +2521,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Em louvor do ilustrissimo Albuquerque</quote>
-              <ref type="estrofe" cRef="10.46">(10.46)</ref>
+              <ref type="estrofe" cRef="10.45" subtype="corrigida">(10.46)</ref>
             </cit>
           </sense>
         </entry>
@@ -2636,7 +2636,7 @@
             <def>de Alcione, ave iquitiófaga, talvez do genero Alcedo. especie Hispida, L.:</def>
             <cit type="abonacao">
               <quote>As alcioneas aves triste canto</quote>
-              <ref type="estrofe" cRef="4.77">(4.77)</ref>
+              <ref type="estrofe" cRef="6.77" subtype="corrigida">(4.77)</ref>
             </cit>
           </sense>
         </entry>
@@ -2765,7 +2765,7 @@
             <def>:</def>
             <cit type="abonacao">
               <quote>Passaram ainda ale m da Tapr oband</quote>
-              <ref type="estrofe" cRef="1.7">(1.7)</ref>
+              <ref type="estrofe" cRef="1.1" subtype="corrigida">(1.7)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Passim.. E</quote>
@@ -2881,7 +2881,7 @@
             <def>levantar, erguer:</def>
             <cit type="abonacao">
               <quote>Que outro valor mais alto se alevanta</quote>
-              <ref type="estrofe" cRef="1.8">(1.8)</ref>
+              <ref type="estrofe" cRef="1.3" subtype="corrigida">(1.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>quando alevantaram</quote>
@@ -3336,7 +3336,7 @@
             <def>de modo alto, muito:</def>
             <cit type="abonacao">
               <quote>Altamente lhe doe perder a gloria</quote>
-              <ref type="estrofe" cRef="1.3">(1.3)</ref>
+              <ref type="estrofe" cRef="1.31" subtype="corrigida">(1.3)</ref>
             </cit>
           </sense>
         </entry>
@@ -3439,7 +3439,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Fortalezas, cidades e altos muros</quote>
-                <ref type="estrofe" cRef="2.66">(2.66)</ref>
+                <ref type="estrofe" cRef="2.46" subtype="corrigida">(2.66)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>0º gente forte e de altos pensamentos...” (ID. 47)</quote>
@@ -4065,7 +4065,7 @@
             </cit>
             <cit type="abonacao">
               <quote>que o nome ilustre q um certo amor obriga</quote>
-              <ref type="estrofe" cRef="2.55">(2.55)</ref>
+              <ref type="estrofe" cRef="2.58" subtype="corrigida">(2.55)</ref>
             </cit>
             <note>Va “cantos (3.1), (24), (25), (31), (56), (105), (119), ED MS (129) CLS2), (135), (1393; (141), (142), Elas) (4.22), (2) (81), (88), (89), (99): (5.463; RE) dSo) (DS) (IN CH00)! (6,22) (24) (32); -(40) RED MS TO CSI, OL) SSD) (DI) (BAT AD): (28), (30), (34), (35), (36), (40), (41), (49), (50), atos, COB (ia) (SL) (82), (87) (10 .40)5 (49), (89).</note>
           </sense>
@@ -4230,7 +4230,7 @@
             </cit>
             <cit type="abonacao">
               <quote>com pactos de paz sempre ancoravam</quote>
-              <ref type="estrofe" cRef="1.98">(1.98)</ref>
+              <ref type="estrofe" cRef="1.78" subtype="corrigida">(1.98)</ref>
             </cit>
             <note>Vocantos ds djs (dd TALO</note>
           </sense>
@@ -4315,7 +4315,7 @@
             <def>de Anfião, que, segundo a mitologia, tocando lira, fez que se movessem as pedras, com as quais se constituiram os muros de Tébas:</def>
             <cit type="abonacao">
               <quote>Nas Anfioneas Tébas se cansaram</quote>
-              <ref type="estrofe" cRef="9.15">(9.15)</ref>
+              <ref type="estrofe" cRef="9.19" subtype="corrigida">(9.15)</ref>
             </cit>
             <pb n="91" facs="https://archive.org/details/dicionariodoslus00peix/page/n94/mode/1up"/>
           </sense>
@@ -4557,7 +4557,7 @@
             <def>antepassado:</def>
             <cit type="abonacao">
               <quote>Troncos nobres de seus antecessores</quote>
-              <ref type="estrofe" cRef="6.93">(6.93)</ref>
+              <ref type="estrofe" cRef="6.95" subtype="corrigida">(6.93)</ref>
             </cit>
           </sense>
         </entry>
@@ -4717,7 +4717,7 @@
             <def>velho:</def>
             <cit type="abonacao">
               <quote>Cesse tudo quento a musa antiga canta?</quote>
-              <ref type="estrofe" cRef="1.8">(1.8)</ref>
+              <ref type="estrofe" cRef="1.3" subtype="corrigida">(1.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Do Lusitana antiga liberdade</quote>
@@ -4997,7 +4997,7 @@
             <note>CAS inquietas ondas apartando .. Dag oi dl Nes ES a</note>
             <cit type="abonacao">
               <quote>Do capitão e gente se apartou</quote>
-              <ref type="estrofe" cRef="6.56">(6.56)</ref>
+              <ref type="estrofe" cRef="1.56" subtype="corrigida">(6.56)</ref>
             </cit>
             <note>! v. cantos (2:80): (5. 94), Cia tasas) (ari (BA), ia 495); RO) EGO Cr, ER (8.809,66),</note>
           </sense>
@@ -5309,7 +5309,7 @@
             <def>depois de:</def>
             <cit type="abonacao">
               <quote>Logo após ele se sublima</quote>
-              <ref type="estrofe" cRef="6.2">(6.2)</ref>
+              <ref type="estrofe" cRef="6.11" subtype="corrigida">(6.2)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Passim</quote>
@@ -5596,7 +5596,7 @@
             <def>Mit., lago ou rio do inferno, região da morte:</def>
             <cit type="abonacao">
               <quote>Mas no lago entraremos de Aqueronte</quote>
-              <ref type="estrofe" cRef="1.52">(1.52)</ref>
+              <ref type="estrofe" cRef="1.51" subtype="corrigida">(1.52)</ref>
             </cit>
           </sense>
         </entry>
@@ -5608,7 +5608,7 @@
             <def>neste logar:</def>
             <cit type="abonacao">
               <quote>Aqui em quanto as aguas não rejreas</quote>
-              <ref type="estrofe" cRef="2.110">(2.110)</ref>
+              <ref type="estrofe" cRef="3.10" subtype="corrigida">(2.110)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Passim</quote>
@@ -5967,7 +5967,7 @@
               <def>arcada, arcaria:</def>
               <cit type="abonacao">
                 <quote>Pelos arcos reais, que cento e cento</quote>
-                <ref type="estrofe" cRef="3.62">(3.62)</ref>
+                <ref type="estrofe" cRef="3.63" subtype="corrigida">(3.62)</ref>
               </cit>
             </sense>
           </entry>
@@ -6489,7 +6489,7 @@
             <def>modêlo, exemplar:</def>
             <cit type="abonacao">
               <quote>Qual em fim o arquetipo que o criou</quote>
-              <ref type="estrofe" cRef="10.59">(10.59)</ref>
+              <ref type="estrofe" cRef="10.79" subtype="corrigida">(10.59)</ref>
             </cit>
             <note>E' corrente a pronuncia arquétipo. Nos Lusiadas cai o acento na penultima silaba.</note>
           </sense>
@@ -6878,7 +6878,7 @@
             <def>cabo e monte que depois se chamaram “Finis terroe”:</def>
             <cit type="abonacao">
               <quote>Ouviu o monte Artabro e o Guadiana</quote>
-              <ref type="estrofe" cRef="7.70">(7.70)</ref>
+              <ref type="estrofe" cRef="4.28" subtype="corrigida">(7.70)</ref>
             </cit>
           </sense>
         </entry>
@@ -7255,7 +7255,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Deixando qa serra asperrima Leoa</quote>
-              <ref type="estrofe" cRef="6.12">(6.12)</ref>
+              <ref type="estrofe" cRef="5.12" subtype="corrigida">(6.12)</ref>
             </cit>
             <note>V:ccantos- (5.51); | (SERRO o</note>
           </sense>
@@ -7511,7 +7511,7 @@
             <def>sibilar:</def>
             <cit type="abonacao">
               <quote>Ferido 0.ar, retumba e assovia</quote>
-              <ref type="estrofe" cRef="1.99">(1.99)</ref>
+              <ref type="estrofe" cRef="1.89" subtype="corrigida">(1.99)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Pera o pelouro ardente que assovia</quote>
@@ -7613,7 +7613,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A terra de Guipuscua e das Asturias</quote>
-              <ref type="estrofe" cRef="4.41">(4.41)</ref>
+              <ref type="estrofe" cRef="4.11" subtype="corrigida">(4.41)</ref>
             </cit>
           </sense>
         </entry>
@@ -7761,11 +7761,11 @@
             <def>capital da Grecia:</def>
             <cit type="abonacao">
               <quote>Quanto. pode de Aténas desejar-se</quote>
-              <ref type="estrofe" cRef="3.78">(3.78)</ref>
+              <ref type="estrofe" cRef="3.97" subtype="corrigida">(3.78)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Atênas, Tos, Argo e Salamina</quote>
-              <ref type="estrofe" cRef="6.87">(6.87)</ref>
+              <ref type="estrofe" cRef="5.87" subtype="corrigida">(6.87)</ref>
             </cit>
           </sense>
         </entry>
@@ -8472,7 +8472,7 @@
             <def>com ventura, feliz:</def>
             <cit type="abonacao">
               <quote>Porque pudessem ser aventurados</quote>
-              <ref type="estrofe" cRef="4.7">(4.7)</ref>
+              <ref type="estrofe" cRef="2.7" subtype="corrigida">(4.7)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E pera que em Mombaça aventurado</quote>
@@ -8529,7 +8529,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>responde o ousado aventureiro</quote>
-                <ref type="estrofe" cRef="5.30">(5.30)</ref>
+                <ref type="estrofe" cRef="5.35" subtype="corrigida">(5.30)</ref>
               </cit>
             </sense>
             <sense>
@@ -8615,7 +8615,7 @@
             <def>aproximar-se, estar perto:</def>
             <cit type="abonacao">
               <quote>Com Asia se avizinha</quote>
-              <ref type="estrofe" cRef="9.5">(9.5)</ref>
+              <ref type="estrofe" cRef="3.7" subtype="corrigida">(9.5)</ref>
             </cit>
           </sense>
         </entry>
@@ -9040,7 +9040,7 @@
             <def>abalo, movimento de vai-vem. De balançar. Balança, do latim bilanx, bilancis, formado de bi, dois, e lanx, cis, o prato, a concha:</def>
             <cit type="abonacao">
               <quote>Os balanços que os mares temerosos</quote>
-              <ref type="estrofe" cRef="4.73">(4.73)</ref>
+              <ref type="estrofe" cRef="6.73" subtype="corrigida">(4.73)</ref>
             </cit>
           </sense>
         </entry>
@@ -9431,7 +9431,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Basiliscos medonhos e lides</quote>
-              <ref type="estrofe" cRef="10.68">(10.68)</ref>
+              <ref type="estrofe" cRef="10.69" subtype="corrigida">(10.68)</ref>
             </cit>
           </sense>
         </entry>
@@ -9461,7 +9461,7 @@
             <def>que basta, suficiente. Existe aqui o mesmo radical que se encontra em bastão, radical que signifca sustentar, apoiar:</def>
             <cit type="abonacao">
               <quote>Com lagrimas fermosas e bastantes</quote>
-              <ref type="estrofe" cRef="1.46">(1.46)</ref>
+              <ref type="estrofe" cRef="6.46" subtype="corrigida">(1.46)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Nenhum que use de seu poder bastante</quote>
@@ -9760,7 +9760,7 @@
             <def>oscular. Do latim bassio, are:</def>
             <cit type="abonacao">
               <quote>A lhe beijar as faces e os cabelos</quote>
-              <ref type="estrofe" cRef="5.5">(5.5)</ref>
+              <ref type="estrofe" cRef="5.55" subtype="corrigida">(5.5)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Beijar a mão à deusa dos amores</quote>
@@ -9998,7 +9998,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Que tanto bem não é para esconder-se</quote>
-                <ref type="estrofe" cRef="4.21">(4.21)</ref>
+                <ref type="estrofe" cRef="6.21" subtype="corrigida">(4.21)</ref>
               </cit>
               <note>v. cantos (8.74); (10.24), (29), (81), (92).</note>
             </sense>
@@ -10024,7 +10024,7 @@
             <def>feliz:</def>
             <cit type="abonacao">
               <quote>E só fica por bem-aventurado</quote>
-              <ref type="estrofe" cRef="6.52">(6.52)</ref>
+              <ref type="estrofe" cRef="6.51" subtype="corrigida">(6.52)</ref>
             </cit>
           </sense>
         </entry>
@@ -11496,7 +11496,7 @@
             <def>corrente:</def>
             <cit type="abonacao">
               <quote>Alguns ficam ligados em cadeas,,</quote>
-              <ref type="estrofe" cRef="9.39">(9.39)</ref>
+              <ref type="estrofe" cRef="9.33" subtype="corrigida">(9.39)</ref>
             </cit>
           </sense>
         </entry>
@@ -11910,7 +11910,7 @@
             <def>antigo reino que depois se chamou Guzarate, hoje parte da India inglesa: po</def>
             <cit type="abonacao">
               <quote>O Reino de Cambaia bdelicoso</quote>
-              <ref type="estrofe" cRef="6.25">(6.25)</ref>
+              <ref type="estrofe" cRef="7.21" subtype="corrigida">(6.25)</ref>
             </cit>
             <pb n="144" facs="https://archive.org/details/dicionariodoslus00peix/page/n147/mode/1up"/>
             <cit type="abonacao">
@@ -12052,7 +12052,7 @@
             <def>roupa leve, em regra de linho, que se veste sobre a .«.péle e vai, mais ou menos, do pescoço ao joelho:</def>
             <cit type="abonacao">
               <quote>Vestida uma camisa preciosa</quote>
-              <ref type="estrofe" cRef="5.21">(5.21)</ref>
+              <ref type="estrofe" cRef="6.21" subtype="corrigida">(5.21)</ref>
             </cit>
           </sense>
         </entry>
@@ -12256,7 +12256,7 @@
             <def>puro, alvo:</def>
             <cit type="abonacao">
               <quote>A candida pombinha debuxada</quote>
-              <ref type="estrofe" cRef="2.2">(2.2)</ref>
+              <ref type="estrofe" cRef="2.11" subtype="corrigida">(2.2)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="3.134">(3.134)</ref>; <ref type="estrofe" cRef="9.62">(9.62)</ref>
             </xr>
@@ -13113,7 +13113,7 @@
             <def>guizo:</def>
             <cit type="abonacao">
               <quote>Alguns soantes cascaveis pequenos</quote>
-              <ref type="estrofe" cRef="6.29">(6.29)</ref>
+              <ref type="estrofe" cRef="5.29" subtype="corrigida">(6.29)</ref>
             </cit>
           </sense>
         </entry>
@@ -13394,7 +13394,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A cativeiro eterno se convida</quote>
-              <ref type="estrofe" cRef="2.53">(2.53)</ref>
+              <ref type="estrofe" cRef="4.53" subtype="corrigida">(2.53)</ref>
             </cit>
           </sense>
         </entry>
@@ -13882,11 +13882,11 @@
             </cit>
             <cit type="abonacao">
               <quote>Ora fogem do centro</quote>
-              <ref type="estrofe" cRef="10.20">(10.20)</ref>
+              <ref type="estrofe" cRef="10.90" subtype="corrigida">(10.20)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E tem co mar a terra por seu centro</quote>
-              <ref type="estrofe" cRef="10.20">(10.20)</ref>
+              <ref type="estrofe" cRef="10.90" subtype="corrigida">(10.20)</ref>
             </cit>
             <cit type="abonacao">
               <quote>RINenLe centros SE -(1h,,*91)</quote>
@@ -14092,7 +14092,7 @@
             </cit>
             <cit type="abonacao">
               <quote>despois que levasse esta certezd</quote>
-              <ref type="estrofe" cRef="7.57">(7.57)</ref>
+              <ref type="estrofe" cRef="8.57" subtype="corrigida">(7.57)</ref>
             </cit>
           </sense>
         </entry>
@@ -14244,7 +14244,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Cos .cesareos triunfos</quote>
-              <ref type="estrofe" cRef="8.16">(8.16)</ref>
+              <ref type="estrofe" cRef="3.16" subtype="corrigida">(8.16)</ref>
             </cit>
           </sense>
         </entry>
@@ -14838,7 +14838,7 @@
             <def>Mitol., deusa que se apaixonou por Atis, pastor frígio:</def>
             <cit type="abonacao">
               <quote>De Cibele por outro amor vencidos</quote>
-              <ref type="estrofe" cRef="9.6">(9.6)</ref>
+              <ref type="estrofe" cRef="9.57" subtype="corrigida">(9.6)</ref>
             </cit>
           </sense>
         </entry>
@@ -14885,7 +14885,7 @@
           <sense>
             <cit type="abonacao">
               <quote>Uma cidade nela situada</quote>
-              <ref type="estrofe" cRef="1.101">(1.101)</ref>
+              <ref type="estrofe" cRef="1.103" subtype="corrigida">(1.101)</ref>
             </cit>
             <cit type="abonacao">
               <quote>porque notem a cidade e DOGer (o)</quote>
@@ -14978,14 +14978,14 @@
             </cit>
             <cit type="abonacao">
               <quote>Por cima da agua crespa</quote>
-              <ref type="estrofe" cRef="4.20">(4.20)</ref>
+              <ref type="estrofe" cRef="2.20" subtype="corrigida">(4.20)</ref>
             </cit>
           </sense>
           <sense>
             <def>De cima:</def>
             <cit type="abonacao">
               <quote>ntendem não sómente a lei de cima</quote>
-              <ref type="estrofe" cRef="10.152">(10.152)</ref>
+              <ref type="estrofe" cRef="10.151" subtype="corrigida">(10.152)</ref>
             </cit>
             <note>E - cantoss(o 2030 CS ADA asd Ea</note>
           </sense>
@@ -15145,7 +15145,7 @@
             <def>ciumento:</def>
             <cit type="abonacao">
               <quote>Qual o touro cioso</quote>
-              <ref type="estrofe" cRef="10.84">(10.84)</ref>
+              <ref type="estrofe" cRef="10.34" subtype="corrigida">(10.84)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Se o peito ou de cioso ou de modesto</quote>
@@ -15324,7 +15324,7 @@
             <def>Venus:</def>
             <cit type="abonacao">
               <quote>Estas causas moviam Citerea</quote>
-              <ref type="estrofe" cRef="1.84">(1.84)</ref>
+              <ref type="estrofe" cRef="1.34" subtype="corrigida">(1.84)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Mirtos de Citerea...!</quote>
@@ -15344,7 +15344,7 @@
             <def>zêlo amoroso:</def>
             <cit type="abonacao">
               <quote>Ciumes em Vulcano, amor em Marte</quote>
-              <ref type="estrofe" cRef="2.87">(2.87)</ref>
+              <ref type="estrofe" cRef="2.37" subtype="corrigida">(2.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>cos ciumes da vaca</quote>
@@ -15468,7 +15468,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Bem claro temos visto</quote>
-              <ref type="estrofe" cRef="2.81">(2.81)</ref>
+              <ref type="estrofe" cRef="2.31" subtype="corrigida">(2.81)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Dalem do claro Tejo</quote>
@@ -15537,7 +15537,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Eu não vim mais que achar o estranho clima</quote>
-              <ref type="estrofe" cRef="8.58">(8.58)</ref>
+              <ref type="estrofe" cRef="8.68" subtype="corrigida">(8.58)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Pois aqueles que a tão remoto clima</quote>
@@ -15641,7 +15641,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Quanto delas os olhos cobiçarem...i</quote>
-              <ref type="estrofe" cRef="9.4">(9.4)</ref>
+              <ref type="estrofe" cRef="9.41" subtype="corrigida">(9.4)</ref>
             </cit>
             <note>Tambem se encontram, na ed. fotografada, as fórmas cubiça e cubiçar.</note>
           </sense>
@@ -15670,7 +15670,7 @@
             <def>metal pesado, de côr vermelha; peça feita de cobre | combinado com outros metais: -</def>
             <cit type="abonacao">
               <quote>Que se injuria de usar fundido cobre</quote>
-              <ref type="estrofe" cRef="10.108">(10.108)</ref>
+              <ref type="estrofe" cRef="10.103" subtype="corrigida">(10.108)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que sai como trovão do cobre ardente</quote>
@@ -15771,7 +15771,7 @@
             </cit>
             <cit type="abonacao">
               <quote>O batel de Coelho foi depressa</quote>
-              <ref type="estrofe" cRef="5.82">(5.82)</ref>
+              <ref type="estrofe" cRef="5.32" subtype="corrigida">(5.82)</ref>
             </cit>
             <note>MERCAnTOsS: (O RO) se (LTS SB</note>
           </sense>
@@ -15869,7 +15869,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Pelo cólo que à neve escurecia</quote>
-              <ref type="estrofe" cRef="2.86">(2.86)</ref>
+              <ref type="estrofe" cRef="2.36" subtype="corrigida">(2.86)</ref>
             </cit>
             <cit type="abonacao">
               <quote>No cólo o toma</quote>
@@ -16111,7 +16111,7 @@
             <def>iniciativa:</def>
             <cit type="abonacao">
               <quote>Que os nossos começos aspirasse</quote>
-              <ref type="estrofe" cRef="6.86">(6.86)</ref>
+              <ref type="estrofe" cRef="4.86" subtype="corrigida">(6.86)</ref>
             </cit>
             <note>V. Aspirar.</note>
           </sense>
@@ -16136,7 +16136,7 @@
             <def>quem tem comenda, isto é, beneficio rendôso:</def>
             <cit type="abonacao">
               <quote>Comendadores vence e o gado apanha</quote>
-              <ref type="estrofe" cRef="8.83">(8.83)</ref>
+              <ref type="estrofe" cRef="8.33" subtype="corrigida">(8.83)</ref>
             </cit>
           </sense>
         </entry>
@@ -16197,7 +16197,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Por firmar o comercio que tratava</quote>
-              <ref type="estrofe" cRef="9.18">(9.18)</ref>
+              <ref type="estrofe" cRef="9.13" subtype="corrigida">(9.18)</ref>
             </cit>
           </sense>
         </entry>
@@ -16306,7 +16306,7 @@
             <def>do mesmo modo que:</def>
             <cit type="abonacao">
               <quote>Como merece a gente lusitana</quote>
-              <ref type="estrofe" cRef="2.2">(2.2)</ref>
+              <ref type="estrofe" cRef="3.2" subtype="corrigida">(2.2)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Passim</quote>
@@ -16648,7 +16648,7 @@
             <def>cavádo:</def>
             <cit type="abonacao">
               <quote>Das naus as velas concavas inchando</quote>
-              <ref type="estrofe" cRef="1.90">(1.90)</ref>
+              <ref type="estrofe" cRef="1.19" subtype="corrigida">(1.90)</ref>
             </cit>
             <pb n="175" facs="https://archive.org/details/dicionariodoslus00peix/page/n178/mode/1up"/>
             <cit type="abonacao">
@@ -16956,7 +16956,7 @@
               <pb n="177" facs="https://archive.org/details/dicionariodoslus00peix/page/n180/mode/1up"/>
               <cit type="abonacao">
                 <quote>De minha temeraria confiança</quote>
-                <ref type="estrofe" cRef="3.88">(3.88)</ref>
+                <ref type="estrofe" cRef="3.38" subtype="corrigida">(3.88)</ref>
               </cit>
               <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="8.31">(8.31)</ref>; <ref type="estrofe" cRef="8.64">(8.64)</ref>; <ref type="estrofe" cRef="8.66">(8.66)</ref>
               </xr>
@@ -16983,7 +16983,7 @@
             <def>depositar confiança:</def>
             <cit type="abonacao">
               <quote>em quem mui certo confiamos</quote>
-              <ref type="estrofe" cRef="2.81">(2.81)</ref>
+              <ref type="estrofe" cRef="2.82" subtype="corrigida">(2.81)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Em nenhuma outra causa confiado</quote>
@@ -17077,7 +17077,7 @@
             <def>gelado, frio:</def>
             <cit type="abonacao">
               <quote>Os que habitam o Arciuro congelado</quote>
-              <ref type="estrofe" cRef="2.28">(2.28)</ref>
+              <ref type="estrofe" cRef="1.21" subtype="corrigida">(2.28)</ref>
             </cit>
             <cit type="abonacao">
               <quote>o congelado inverno</quote>
@@ -17093,7 +17093,7 @@
             <def>mudar-se em gêlo:</def>
             <cit type="abonacao">
               <quote>O corrente Moluca se congela</quote>
-              <ref type="estrofe" cRef="10.105">(10.105)</ref>
+              <ref type="estrofe" cRef="3.105" subtype="corrigida">(10.105)</ref>
             </cit>
           </sense>
         </entry>
@@ -17143,7 +17143,7 @@
             </cit>
             <cit type="abonacao">
               <quote>De todo o Oriente conhecido</quote>
-              <ref type="estrofe" cRef="2.97">(2.97)</ref>
+              <ref type="estrofe" cRef="2.79" subtype="corrigida">(2.97)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="3.56">(3.56)</ref>; <ref type="estrofe" cRef="3.62">(3.62)</ref>; <ref type="estrofe" cRef="4.96">(4.96)</ref>; <ref type="estrofe" cRef="5.13">(5.13)</ref>; <ref type="estrofe" cRef="5.90">(5.90)</ref>
             </xr>
@@ -17187,11 +17187,11 @@
             <def>acto de conquistar, coisa conquistada:</def>
             <cit type="abonacao">
               <quote>Já tinha vindo Anrique da conquista</quote>
-              <ref type="estrofe" cRef="8.27">(8.27)</ref>
+              <ref type="estrofe" cRef="3.27" subtype="corrigida">(8.27)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Por que a conquista dele Ine tomara</quote>
-              <ref type="estrofe" cRef="8.70">(8.70)</ref>
+              <ref type="estrofe" cRef="3.70" subtype="corrigida">(8.70)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="4.66">(4.66)</ref>
             </xr>
@@ -17451,7 +17451,7 @@
               <def>companheiro na sórte:</def>
               <cit type="abonacao">
                 <quote>Qual a qual tem caido das consortes</quote>
-                <ref type="estrofe" cRef="4.50">(4.50)</ref>
+                <ref type="estrofe" cRef="6.50" subtype="corrigida">(4.50)</ref>
               </cit>
             </sense>
           </entry>
@@ -17668,7 +17668,7 @@
             <def>satisfazer:</def>
             <cit type="abonacao">
               <quote>Outra manha e ardil que te contente</quote>
-              <ref type="estrofe" cRef="1.86">(1.86)</ref>
+              <ref type="estrofe" cRef="1.81" subtype="corrigida">(1.86)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Não se contenta a gente portuguesa</quote>
@@ -17816,7 +17816,7 @@
             </cit>
             <cit type="abonacao">
               <quote>E como a seu contrairo natural</quote>
-              <ref type="estrofe" cRef="8.45">(8.45)</ref>
+              <ref type="estrofe" cRef="8.41" subtype="corrigida">(8.45)</ref>
             </cit>
           </sense>
           <sense>
@@ -18091,14 +18091,14 @@
             </cit>
             <cit type="abonacao">
               <quote>Que pôs nos corações um grande medo</quote>
-              <ref type="estrofe" cRef="4.38">(4.38)</ref>
+              <ref type="estrofe" cRef="5.38" subtype="corrigida">(4.38)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Quando indo o coração que espera e teme...” (Ib., T4)</quote>
             </cit>
             <cit type="abonacao">
               <quote>Louva o rei o sublime coração</quote>
-              <ref type="estrofe" cRef="4.90">(4.90)</ref>
+              <ref type="estrofe" cRef="5.90" subtype="corrigida">(4.90)</ref>
             </cit>
             <cit type="abonacao">
               <quote>com soberbo e altivo coração</quote>
@@ -18190,7 +18190,7 @@
             <def>corda, em regra, usada á cintura:</def>
             <cit type="abonacao">
               <quote>Ata o cordão, que traz por derradeiro</quote>
-              <ref type="estrofe" cRef="10.3">(10.3)</ref>
+              <ref type="estrofe" cRef="10.111" subtype="corrigida">(10.3)</ref>
             </cit>
           </sense>
         </entry>
@@ -18266,7 +18266,7 @@
             <def>cornifero, que tem chifres:</def>
             <cit type="abonacao">
               <quote>Com a fronte cornigera inclinada</quote>
-              <ref type="estrofe" cRef="1.86">(1.86)</ref>
+              <ref type="estrofe" cRef="1.88" subtype="corrigida">(1.86)</ref>
             </cit>
           </sense>
         </entry>
@@ -18316,7 +18316,7 @@
             <def>ornato da cabeça e simbolo de realeza:</def>
             <cit type="abonacao">
               <quote>Com uma coroa e septro rutilante</quote>
-              <ref type="estrofe" cRef="1.52">(1.52)</ref>
+              <ref type="estrofe" cRef="1.22" subtype="corrigida">(1.52)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Coroa verdadeira</quote>
@@ -18784,7 +18784,7 @@
             <def>com Cochim, Cangranor e Porcá, fórma a parte do Malabar, chamada Travancor:</def>
             <cit type="abonacao">
               <quote>A qual Coulão, a qual dá Cranganor</quote>
-              <ref type="estrofe" cRef="7.85">(7.85)</ref>
+              <ref type="estrofe" cRef="7.35" subtype="corrigida">(7.85)</ref>
             </cit>
           </sense>
         </entry>
@@ -19187,7 +19187,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Muito façais na santa cristandade</quote>
-              <ref type="estrofe" cRef="7.8">(7.8)</ref>
+              <ref type="estrofe" cRef="7.3" subtype="corrigida">(7.8)</ref>
             </cit>
             <note>NERCANTOS CT 25) (865</note>
           </sense>
@@ -19557,7 +19557,7 @@
             <def>falta, erro:</def>
             <cit type="abonacao">
               <quote>Da maldade dos pais, da culpa alheia</quote>
-              <ref type="estrofe" cRef="3.82">(3.82)</ref>
+              <ref type="estrofe" cRef="3.32" subtype="corrigida">(3.82)</ref>
             </cit>
             <cit type="abonacao">
               <quote>a culpa que não tinha</quote>
@@ -19929,7 +19929,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que castigando vai Dabul na costa” -</quote>
-              <ref type="estrofe" cRef="10.12">(10.12)</ref>
+              <ref type="estrofe" cRef="10.72" subtype="corrigida">(10.12)</ref>
             </cit>
           </sense>
         </entry>
@@ -20347,7 +20347,7 @@
             <def>fraco:</def>
             <cit type="abonacao">
               <quote>Trarás a gente devil e cansada</quote>
-              <ref type="estrofe" cRef="2.8">(2.8)</ref>
+              <ref type="estrofe" cRef="2.3" subtype="corrigida">(2.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que como fosse debil.e medroso</quote>
@@ -20501,7 +20501,7 @@
             </cit>
             <cit type="abonacao">
               <quote>E com justo decreto assi permites</quote>
-              <ref type="estrofe" cRef="4.27">(4.27)</ref>
+              <ref type="estrofe" cRef="6.27" subtype="corrigida">(4.27)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Védes que tem por uso e por decreto</quote>
@@ -20586,7 +20586,7 @@
             <def>protegido: |</def>
             <cit type="abonacao">
               <quote>e torne ao campo defendido</quote>
-              <ref type="estrofe" cRef="8.35">(8.35)</ref>
+              <ref type="estrofe" cRef="8.13" subtype="corrigida">(8.35)</ref>
             </cit>
           </sense>
         </entry>
@@ -21179,7 +21179,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Sois os dentes de Cadmo desparzidos</quote>
-              <ref type="estrofe" cRef="1.9">(1.9)</ref>
+              <ref type="estrofe" cRef="7.9" subtype="corrigida">(1.9)</ref>
             </cit>
           </sense>
         </entry>
@@ -21340,11 +21340,11 @@
             <def>á volta, em roda:</def>
             <cit type="abonacao">
               <quote>Uns trazem derredor de si, cingidos</quote>
-              <ref type="estrofe" cRef="1.43">(1.43)</ref>
+              <ref type="estrofe" cRef="1.47" subtype="corrigida">(1.43)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Outros em derredor levando-a estavam</quote>
-              <ref type="estrofe" cRef="2.32">(2.32)</ref>
+              <ref type="estrofe" cRef="2.22" subtype="corrigida">(2.32)</ref>
             </cit>
             <note>V.. cantos (8.35); (10.80).</note>
           </sense>
@@ -21357,7 +21357,7 @@
             <def>abater:</def>
             <cit type="abonacao">
               <quote>Derrida, fere e mata, e pôem por terra</quote>
-              <ref type="estrofe" cRef="1.83">(1.83)</ref>
+              <ref type="estrofe" cRef="1.88" subtype="corrigida">(1.83)</ref>
             </cit>
             <note>V. Pals. “denodado” (3.67), “encontrar” (4.30) e can- ROSE TA 6) AGOSTO), CA, (IIS QTD) BOIS (8.10), (20).</note>
           </sense>
@@ -21438,7 +21438,7 @@
             <def>sinistro, desgraça:</def>
             <cit type="abonacao">
               <quote>A que novos desastres determina</quote>
-              <ref type="estrofe" cRef="4.90">(4.90)</ref>
+              <ref type="estrofe" cRef="4.97" subtype="corrigida">(4.90)</ref>
             </cit>
           </sense>
         </entry>
@@ -21723,7 +21723,7 @@
             <def>triste:</def>
             <cit type="abonacao">
               <quote>Meneando tres vezes a cabeça descontente</quote>
-              <ref type="estrofe" cRef="4.44">(4.44)</ref>
+              <ref type="estrofe" cRef="4.94" subtype="corrigida">(4.44)</ref>
             </cit>
           </sense>
         </entry>
@@ -21800,7 +21800,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Sancho segundo, manso e descuidado</quote>
-              <ref type="estrofe" cRef="3.90">(3.90)</ref>
+              <ref type="estrofe" cRef="3.91" subtype="corrigida">(3.90)</ref>
             </cit>
             <note>MES CAMILOR DS O Tod</note>
           </sense>
@@ -22389,7 +22389,7 @@
             </cit>
             <cit type="abonacao">
               <quote>ao frio, ao ar, verão despidos</quote>
-              <ref type="estrofe" cRef="6.47">(6.47)</ref>
+              <ref type="estrofe" cRef="5.47" subtype="corrigida">(6.47)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="5.55">(5.55)</ref>
             </xr>
@@ -22729,7 +22729,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Buscam maneiras mil, buscam desvios</quote>
-              <ref type="estrofe" cRef="10.133">(10.133)</ref>
+              <ref type="estrofe" cRef="10.113" subtype="corrigida">(10.133)</ref>
             </cit>
           </sense>
         </entry>
@@ -22980,7 +22980,7 @@
             <def>infernal: €....0 diabolico instrumento.” (7.76) ;</def>
             <cit type="abonacao">
               <quote>Engano diabolico e estupendo</quote>
-              <ref type="estrofe" cRef="8.88">(8.88)</ref>
+              <ref type="estrofe" cRef="8.83" subtype="corrigida">(8.88)</ref>
             </cit>
           </sense>
         </entry>
@@ -23039,7 +23039,7 @@
             <def>cristal de carbono. S. f., substancia brilhante ou muito resistente:</def>
             <cit type="abonacao">
               <quote>De outra pedra mais clara que diamante!</quote>
-              <ref type="estrofe" cRef="1.24">(1.24)</ref>
+              <ref type="estrofe" cRef="1.22" subtype="corrigida">(1.24)</ref>
             </cit>
             <cit type="abonacao">
               <quote>O rubi fino, o rigido diamante</quote>
@@ -23065,7 +23065,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Das cores q jfermosa diferença</quote>
-              <ref type="estrofe" cRef="8.43">(8.43)</ref>
+              <ref type="estrofe" cRef="7.43" subtype="corrigida">(8.43)</ref>
             </cit>
           </sense>
         </entry>
@@ -23129,7 +23129,7 @@
             <def>dificil:</def>
             <cit type="abonacao">
               <quote>Esconde pera o sul dificultoso</quote>
-              <ref type="estrofe" cRef="10.84">(10.84)</ref>
+              <ref type="estrofe" cRef="10.134" subtype="corrigida">(10.84)</ref>
             </cit>
           </sense>
         </entry>
@@ -23204,7 +23204,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A lei da vida eterna dilatais</quote>
-              <ref type="estrofe" cRef="1.83">(1.83)</ref>
+              <ref type="estrofe" cRef="7.3" subtype="corrigida">(1.83)</ref>
             </cit>
           </sense>
           <sense>
@@ -23381,7 +23381,7 @@
             </cit>
             <cit type="abonacao">
               <quote>E Dione, que as rosas entre a neve</quote>
-              <ref type="estrofe" cRef="9.86">(9.86)</ref>
+              <ref type="estrofe" cRef="9.36" subtype="corrigida">(9.86)</ref>
             </cit>
           </sense>
         </entry>
@@ -23623,16 +23623,16 @@
             <def>feliz, venturoso: à E ) TR | a |</def>
             <cit type="abonacao">
               <quote>Esta é a ditosa patria minha amada</quote>
-              <ref type="estrofe" cRef="8.21">(8.21)</ref>
+              <ref type="estrofe" cRef="3.21" subtype="corrigida">(8.21)</ref>
             </cit>
             <pb n="219" facs="https://archive.org/details/dicionariodoslus00peix/page/n222/mode/1up"/>
             <cit type="abonacao">
               <quote>À et 8) lusitano exercito ditoso</quote>
-              <ref type="estrofe" cRef="8.42">(8.42)</ref>
+              <ref type="estrofe" cRef="3.42" subtype="corrigida">(8.42)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Não tarda muito o Principe ditoso</quote>
-              <ref type="estrofe" cRef="8.76">(8.76)</ref>
+              <ref type="estrofe" cRef="3.76" subtype="corrigida">(8.76)</ref>
             </cit>
             <note>VE caRntos (a DO) (DI) Aragao ATUAL EB vo): (10.54).</note>
           </sense>
@@ -24128,7 +24128,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Velhos, moços, donas e dongelas</quote>
-              <ref type="estrofe" cRef="3.49">(3.49)</ref>
+              <ref type="estrofe" cRef="7.49" subtype="corrigida">(3.49)</ref>
             </cit>
             <note>Emprega-se hoje o termo “donzela” para desig nar a mu-</note>
             <cit type="abonacao">
@@ -24446,7 +24446,7 @@
             <def>vacilar:</def>
             <cit type="abonacao">
               <quote>é da pressa não. duvida, &gt;</quote>
-              <ref type="estrofe" cRef="9.14">(9.14)</ref>
+              <ref type="estrofe" cRef="9.74" subtype="corrigida">(9.14)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que destruir o mundo não duvida</quote>
@@ -24586,7 +24586,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Nobres vilas de novo edificou</quote>
-              <ref type="estrofe" cRef="3.58">(3.58)</ref>
+              <ref type="estrofe" cRef="3.98" subtype="corrigida">(3.58)</ref>
             </cit>
             <cit type="abonacao">
               <quote>H cos irmãos que Roma edificaram</quote>
@@ -24869,7 +24869,7 @@
             <def>Mit. Egeon ou Briaréu, filho de Titan e da Terra:</def>
             <cit type="abonacao">
               <quote>Quando Encelado, Egeu e o Centimano</quote>
-              <ref type="estrofe" cRef="5.1">(5.1)</ref>
+              <ref type="estrofe" cRef="5.51" subtype="corrigida">(5.1)</ref>
             </cit>
           </sense>
         </entry>
@@ -24881,7 +24881,7 @@
             <def>do Egipto:</def>
             <cit type="abonacao">
               <quote>Preso da Egípcia linda e não pudica</quote>
-              <ref type="estrofe" cRef="1.53">(1.53)</ref>
+              <ref type="estrofe" cRef="2.53" subtype="corrigida">(1.53)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Cos que tinham então a egipcia terra</quote>
@@ -24893,7 +24893,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A quem não chega a egipcia antiga fama</quote>
-              <ref type="estrofe" cRef="10.8">(10.8)</ref>
+              <ref type="estrofe" cRef="10.3" subtype="corrigida">(10.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Será da egipcia Santa Caterina</quote>
@@ -25258,7 +25258,7 @@
             <def>estôrvo:</def>
             <cit type="abonacao">
               <quote>Interpondo. tardanças e embaraços</quote>
-              <ref type="estrofe" cRef="8.69">(8.69)</ref>
+              <ref type="estrofe" cRef="8.79" subtype="corrigida">(8.69)</ref>
             </cit>
           </sense>
         </entry>
@@ -25414,11 +25414,11 @@
             <def>estorvar:</def>
             <cit type="abonacao">
               <quote>Que sobre eles empecendo tambem caia</quote>
-              <ref type="estrofe" cRef="9.7">(9.7)</ref>
+              <ref type="estrofe" cRef="9.71" subtype="corrigida">(9.7)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Os maus enquanto podem, nos empecem</quote>
-              <ref type="estrofe" cRef="10.88">(10.88)</ref>
+              <ref type="estrofe" cRef="10.83" subtype="corrigida">(10.88)</ref>
             </cit>
           </sense>
         </entry>
@@ -25595,7 +25595,7 @@
             <def>inflamar:</def>
             <cit type="abonacao">
               <quote>Damor dos Lusitanos encendidos</quote>
-              <ref type="estrofe" cRef="9.40">(9.40)</ref>
+              <ref type="estrofe" cRef="1.94" subtype="corrigida">(9.40)</ref>
             </cit>
           </sense>
         </entry>
@@ -25611,7 +25611,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que entre as correntes indicas se encerra</quote>
-              <ref type="estrofe" cRef="8.1">(8.1)</ref>
+              <ref type="estrofe" cRef="7.1" subtype="corrigida">(8.1)</ref>
             </cit>
           </sense>
         </entry>
@@ -25753,7 +25753,7 @@
             <def>fundo:</def>
             <cit type="abonacao">
               <quote>Os olhos encovados e a postura</quote>
-              <ref type="estrofe" cRef="5.89">(5.89)</ref>
+              <ref type="estrofe" cRef="5.39" subtype="corrigida">(5.89)</ref>
             </cit>
           </sense>
         </entry>
@@ -25925,7 +25925,7 @@
             <def>fazer sem forças:</def>
             <cit type="abonacao">
               <quote>Que um baxo amor os fortes enfraquece</quote>
-              <ref type="estrofe" cRef="3.130">(3.130)</ref>
+              <ref type="estrofe" cRef="3.139" subtype="corrigida">(3.130)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E pois se os peitos fortes enfraquece</quote>
@@ -26503,7 +26503,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Não entra pera dentro obedecendo</quote>
-              <ref type="estrofe" cRef="1.5">(1.5)</ref>
+              <ref type="estrofe" cRef="2.5" subtype="corrigida">(1.5)</ref>
             </cit>
             <cit type="abonacao">
               <quote>pera que entrassem</quote>
@@ -26512,7 +26512,7 @@
             <pb n="237" facs="https://archive.org/details/dicionariodoslus00peix/page/n240/mode/1up"/>
             <cit type="abonacao">
               <quote>Era no tempo alegre quando entrava</quote>
-              <ref type="estrofe" cRef="1.72">(1.72)</ref>
+              <ref type="estrofe" cRef="2.72" subtype="corrigida">(1.72)</ref>
             </cit>
             <note>VE GAntos (3) (58.09), CS DI) tios) (108) (4), RANA OO (Do 2), (STD CO. Tu (LA BS) CTT; Eus as a (AO) CSA a Tra CIO CI</note>
           </sense>
@@ -26870,7 +26870,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Dos errados e miseros mortais</quote>
-              <ref type="estrofe" cRef="10.70">(10.70)</ref>
+              <ref type="estrofe" cRef="10.76" subtype="corrigida">(10.70)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Mas o velho rumor, não sei se errado</quote>
@@ -27088,14 +27088,14 @@
             <def>nobilitar:</def>
             <cit type="abonacao">
               <quote>se pera na guerra esclarecer-se</quote>
-              <ref type="estrofe" cRef="3.28">(3.28)</ref>
+              <ref type="estrofe" cRef="3.23" subtype="corrigida">(3.28)</ref>
             </cit>
             <cit type="abonacao">
               <quote>esse outro que esclarece toda a Ausonia...” (Ens)</quote>
             </cit>
             <cit type="abonacao">
               <quote>Desta arte se esclarece o entendimento</quote>
-              <ref type="estrofe" cRef="3.99">(3.99)</ref>
+              <ref type="estrofe" cRef="6.99" subtype="corrigida">(3.99)</ref>
             </cit>
           </sense>
         </entry>
@@ -27131,7 +27131,7 @@
             <def>eleger, preferir:</def>
             <cit type="abonacao">
               <quote>Aqueles que escolhidos por sentença</quote>
-              <ref type="estrofe" cRef="6.59">(6.59)</ref>
+              <ref type="estrofe" cRef="6.53" subtype="corrigida">(6.59)</ref>
             </cit>
           </sense>
         </entry>
@@ -27274,11 +27274,11 @@
             <def>gravar: :</def>
             <cit type="abonacao">
               <quote>A clara forma ali estava esculpida</quote>
-              <ref type="estrofe" cRef="8.12">(8.12)</ref>
+              <ref type="estrofe" cRef="6.12" subtype="corrigida">(8.12)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Noutra parte esculpida estava a guerra</quote>
-              <ref type="estrofe" cRef="8.13">(8.13)</ref>
+              <ref type="estrofe" cRef="6.13" subtype="corrigida">(8.13)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Esculpidos em pau</quote>
@@ -27420,7 +27420,7 @@
             <def>globo:</def>
             <cit type="abonacao">
               <quote>Já na terceira esfera recebida</quote>
-              <ref type="estrofe" cRef="2.93">(2.93)</ref>
+              <ref type="estrofe" cRef="2.33" subtype="corrigida">(2.93)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E tornava do fógo a esfera fria</quote>
@@ -27746,7 +27746,7 @@
             <def>espalhar:</def>
             <cit type="abonacao">
               <quote>E nectar sobre todos esparziu</quote>
-              <ref type="estrofe" cRef="1.4">(1.4)</ref>
+              <ref type="estrofe" cRef="1.41" subtype="corrigida">(1.4)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Os crespos fios de ouro se esparziam</quote>
@@ -27931,7 +27931,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Na fervida e implacabdil espessura</quote>
-              <ref type="estrofe" cRef="6.48">(6.48)</ref>
+              <ref type="estrofe" cRef="5.48" subtype="corrigida">(6.48)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Ds aspero mato e de espessura brava</quote>
@@ -27974,7 +27974,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Por vós, o Rei o espirito e carne é pronta</quote>
-              <ref type="estrofe" cRef="4.84">(4.84)</ref>
+              <ref type="estrofe" cRef="4.80" subtype="corrigida">(4.84)</ref>
             </cit>
             <note>V.- cantos (8.69) (9) (DE37).</note>
           </sense>
@@ -28024,7 +28024,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Outros a abrem na fera esquadra insana</quote>
-              <ref type="estrofe" cRef="10.7">(10.7)</ref>
+              <ref type="estrofe" cRef="10.71" subtype="corrigida">(10.7)</ref>
             </cit>
           </sense>
         </entry>
@@ -28040,7 +28040,7 @@
             </cit>
             <cit type="abonacao">
               <quote>No primeiro esquadrão, que se adianta</quote>
-              <ref type="estrofe" cRef="4.82">(4.82)</ref>
+              <ref type="estrofe" cRef="4.32" subtype="corrigida">(4.82)</ref>
             </cit>
           </sense>
           <sense>
@@ -28067,7 +28067,7 @@
             <def>perder a lembrança:</def>
             <cit type="abonacao">
               <quote>Nem deixarão meus versos esquecidos</quote>
-              <ref type="estrofe" cRef="1.13">(1.13)</ref>
+              <ref type="estrofe" cRef="1.14" subtype="corrigida">(1.13)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que esquecerão seus feitos no Oriente</quote>
@@ -28167,7 +28167,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Quando invoca a suma e trina Essencia</quote>
-              <ref type="estrofe" cRef="8.80">(8.80)</ref>
+              <ref type="estrofe" cRef="8.30" subtype="corrigida">(8.80)</ref>
             </cit>
           </sense>
         </entry>
@@ -28422,7 +28422,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Oujo poder a tanto se estendem</quote>
-              <ref type="estrofe" cRef="8.60">(8.60)</ref>
+              <ref type="estrofe" cRef="3.60" subtype="corrigida">(8.60)</ref>
             </cit>
             <note>MERCADOS (8), (G4 72): (5), (2.50), (5IBDS (7), faRsS): €3), (95.84); (9), (88), (55); (10:40), (80.151).</note>
           </sense>
@@ -28580,7 +28580,7 @@
             <def>raça, ascendencia:</def>
             <cit type="abonacao">
               <quote>Do bravo Afonso estirpe nobre e dina</quote>
-              <ref type="estrofe" cRef="3.95">(3.95)</ref>
+              <ref type="estrofe" cRef="3.96" subtype="corrigida">(3.95)</ref>
             </cit>
             <cit type="abonacao">
               <quote>quem na estirpe sua se chama</quote>
@@ -29101,7 +29101,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Eis vem o pai com animo estupendo</quote>
-              <ref type="estrofe" cRef="10.39">(10.39)</ref>
+              <ref type="estrofe" cRef="10.33" subtype="corrigida">(10.39)</ref>
             </cit>
           </sense>
         </entry>
@@ -29331,7 +29331,7 @@
             <def>patente:</def>
             <cit type="abonacao">
               <quote>O milagre clarissimo e evidente</quote>
-              <ref type="estrofe" cRef="2.80">(2.80)</ref>
+              <ref type="estrofe" cRef="2.30" subtype="corrigida">(2.80)</ref>
             </cit>
           </sense>
         </entry>
@@ -29792,7 +29792,7 @@
               <def>em extremo, extremamente, no maximo:</def>
               <cit type="abonacao">
                 <quote>E porque está extremo desejoso</quote>
-                <ref type="estrofe" cRef="4.3">(4.3)</ref>
+                <ref type="estrofe" cRef="2.3" subtype="corrigida">(4.3)</ref>
               </cit>
             </sense>
           </entry>
@@ -29848,7 +29848,7 @@
             </cit>
             <cit type="abonacao">
               <quote>De fabulas compostas</quote>
-              <ref type="estrofe" cRef="7.87">(7.87)</ref>
+              <ref type="estrofe" cRef="7.37" subtype="corrigida">(7.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>- “com fabulas sonhadas</quote>
@@ -30260,7 +30260,7 @@
             <def>nomeada, renome, mensageira de Jupiter:</def>
             <cit type="abonacao">
               <quote>A fama das victorias que tiveram</quote>
-              <ref type="estrofe" cRef="1.8">(1.8)</ref>
+              <ref type="estrofe" cRef="1.3" subtype="corrigida">(1.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que pera si de Eneas toma a famaç</quote>
@@ -30398,7 +30398,7 @@
             <def>antiga arma de guerra, ano terminava em iarpa:</def>
             <cit type="abonacao">
               <quote>Farpões, setas e varios tiros voam</quote>
-              <ref type="estrofe" cRef="4.51">(4.51)</ref>
+              <ref type="estrofe" cRef="4.31" subtype="corrigida">(4.51)</ref>
             </cit>
           </sense>
         </entry>
@@ -30718,7 +30718,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Quanto mais póde a fé que a força humana</quote>
-              <ref type="estrofe" cRef="3.3">(3.3)</ref>
+              <ref type="estrofe" cRef="3.111" subtype="corrigida">(3.3)</ref>
             </cit>
             <note>Vercantós (5. LI) ÃO SG) ps AS e AO RS</note>
           </sense>
@@ -30964,7 +30964,7 @@
             <def>perjuro:</def>
             <cit type="abonacao">
               <quote>Vendo Egas que ficava fementido</quote>
-              <ref type="estrofe" cRef="3.87">(3.87)</ref>
+              <ref type="estrofe" cRef="3.37" subtype="corrigida">(3.87)</ref>
             </cit>
           </sense>
         </entry>
@@ -31083,7 +31083,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Entre o povo ferido</quote>
-              <ref type="estrofe" cRef="5.34">(5.34)</ref>
+              <ref type="estrofe" cRef="9.34" subtype="corrigida">(5.34)</ref>
             </cit>
             <note>Vi-cantos (+ 48) (9.41), (48), (74).</note>
           </sense>
@@ -31368,7 +31368,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A mãi em ferros asperos atava</quote>
-              <ref type="estrofe" cRef="3.38">(3.38)</ref>
+              <ref type="estrofe" cRef="3.33" subtype="corrigida">(3.38)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que em ferros quebra as pernas, indo aceso</quote>
@@ -31448,7 +31448,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Se viu ferver Leucate, quando Augusto</quote>
-              <ref type="estrofe" cRef="1.53">(1.53)</ref>
+              <ref type="estrofe" cRef="2.53" subtype="corrigida">(1.53)</ref>
             </cit>
             <note>MEscarntos (2 54), 499):-(9-30), (48);57(10729).</note>
           </sense>
@@ -31676,7 +31676,7 @@
             <def>aspecto, imagem: . | * “Dos doze, tão torvados na figura...” (2. 1)</def>
             <cit type="abonacao">
               <quote>E propoem-lhe as figuras da visão</quote>
-              <ref type="estrofe" cRef="6.76">(6.76)</ref>
+              <ref type="estrofe" cRef="4.76" subtype="corrigida">(6.76)</ref>
             </cit>
             <cit type="abonacao">
               <quote>&amp; “Não acaba, quando uma figura</quote>
@@ -31809,7 +31809,7 @@
             </cit>
             <cit type="abonacao">
               <quote>O fim de seu desejo</quote>
-              <ref type="estrofe" cRef="2.68">(2.68)</ref>
+              <ref type="estrofe" cRef="3.68" subtype="corrigida">(2.68)</ref>
             </cit>
             <pb n="272" facs="https://archive.org/details/dicionariodoslus00peix/page/n275/mode/1up"/>
             <cit type="abonacao">
@@ -32161,7 +32161,7 @@
             <def>Mit., deusa das flôres e esposa de Zéfiro:</def>
             <cit type="abonacao">
               <quote>Hm Flora derramava o de Amaltéa</quote>
-              <ref type="estrofe" cRef="2.73">(2.73)</ref>
+              <ref type="estrofe" cRef="2.72" subtype="corrigida">(2.73)</ref>
             </cit>
             <cit type="abonacao">
               <quote>De dões de Flora e Zefiro onrada</quote>
@@ -32325,7 +32325,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Duas folhas de palma vem tecidas</quote>
-              <ref type="estrofe" cRef="1.40">(1.40)</ref>
+              <ref type="estrofe" cRef="1.46" subtype="corrigida">(1.40)</ref>
             </cit>
             <cit type="abonacao">
               <quote>a verde folha da erva ardente</quote>
@@ -32423,7 +32423,7 @@
               <def>poder, energia:</def>
               <cit type="abonacao">
                 <quote>Mais do que prometia a força humana</quote>
-                <ref type="estrofe" cRef="1.4">(1.4)</ref>
+                <ref type="estrofe" cRef="1.1" subtype="corrigida">(1.4)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>De Africo e Notoa força...” (Ib,, 27)</quote>
@@ -32501,7 +32501,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Nas fraguas imortais, onde forjavam</quote>
-              <ref type="estrofe" cRef="9.91">(9.91)</ref>
+              <ref type="estrofe" cRef="9.31" subtype="corrigida">(9.91)</ref>
             </cit>
           </sense>
         </entry>
@@ -32926,7 +32926,7 @@
             <def>enganoso:</def>
             <cit type="abonacao">
               <quote>0? fraudulento gosto, que se atiça</quote>
-              <ref type="estrofe" cRef="6.95">(6.95)</ref>
+              <ref type="estrofe" cRef="4.95" subtype="corrigida">(6.95)</ref>
             </cit>
             <cit type="abonacao">
               <quote>A lingua vã de Ulisses fraudulenta</quote>
@@ -33732,7 +33732,7 @@
             <def>cão:</def>
             <cit type="abonacao">
               <quote>Nunca os famintos galgos o matarão</quote>
-              <ref type="estrofe" cRef="2.23">(2.23)</ref>
+              <ref type="estrofe" cRef="2.35" subtype="corrigida">(2.23)</ref>
             </cit>
           </sense>
         </entry>
@@ -33911,7 +33911,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Ganges no qual seus habitadores</quote>
-              <ref type="estrofe" cRef="10.12">(10.12)</ref>
+              <ref type="estrofe" cRef="10.121" subtype="corrigida">(10.12)</ref>
             </cit>
           </sense>
         </entry>
@@ -34139,7 +34139,7 @@
             <def>nome antigo do Beluchistão:</def>
             <cit type="abonacao">
               <quote>Da India, da Carmania e Gedrosia</quote>
-              <ref type="estrofe" cRef="4.64">(4.64)</ref>
+              <ref type="estrofe" cRef="4.65" subtype="corrigida">(4.64)</ref>
             </cit>
             <note>No soneto intitulado “Ilustre e dino” Camões acentúa Gedrosia. A</note>
           </sense>
@@ -34439,7 +34439,7 @@
             <def>da Georgia, zona russa ao sul do Caucaso:</def>
             <cit type="abonacao">
               <quote>Gregos, Traces, Armenios, Georgianos</quote>
-              <ref type="estrofe" cRef="4.13">(4.13)</ref>
+              <ref type="estrofe" cRef="7.13" subtype="corrigida">(4.13)</ref>
             </cit>
           </sense>
         </entry>
@@ -34476,7 +34476,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Com festas e geral contentamento</quote>
-              <ref type="estrofe" cRef="6.66">(6.66)</ref>
+              <ref type="estrofe" cRef="7.66" subtype="corrigida">(6.66)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Não tem um ledo orgulho e geral gosto</quote>
@@ -34547,11 +34547,11 @@
             <def>da Germania:</def>
             <cit type="abonacao">
               <quote>Lá do Germanico Albis e do Reno</quote>
-              <ref type="estrofe" cRef="2.58">(2.58)</ref>
+              <ref type="estrofe" cRef="3.58" subtype="corrigida">(2.58)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Da Germanica armada que passava</quote>
-              <ref type="estrofe" cRef="2.86">(2.86)</ref>
+              <ref type="estrofe" cRef="3.86" subtype="corrigida">(2.86)</ref>
             </cit>
           </sense>
         </entry>
@@ -34713,7 +34713,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Giu Fernandez é de Elvas quem o estraga</quote>
-              <ref type="estrofe" cRef="8.84">(8.84)</ref>
+              <ref type="estrofe" cRef="8.34" subtype="corrigida">(8.84)</ref>
             </cit>
           </sense>
         </entry>
@@ -34852,7 +34852,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Não tinha em tanto os feitos gloriosos</quote>
-              <ref type="estrofe" cRef="5.92">(5.92)</ref>
+              <ref type="estrofe" cRef="5.93" subtype="corrigida">(5.92)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="6.24">(6.24)</ref>; <ref type="estrofe" cRef="7.54">(7.54)</ref>; <ref type="estrofe" cRef="9.89">(9.89)</ref>; <ref type="estrofe" cRef="10.42">(10.42)</ref>; <ref type="estrofe" cRef="10.51">(10.51)</ref>
             </xr>
@@ -35143,7 +35143,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Naquele Deus que o mundo governa</quote>
-              <ref type="estrofe" cRef="2.42">(2.42)</ref>
+              <ref type="estrofe" cRef="2.12" subtype="corrigida">(2.42)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="3.91">(3.91)</ref>; <ref type="estrofe" cRef="3.94">(3.94)</ref>; <ref type="estrofe" cRef="4.50">(4.50)</ref>; <ref type="estrofe" cRef="4.60">(4.60)</ref>; <ref type="estrofe" cRef="6.85">(6.85)</ref>; <ref type="estrofe" cRef="7.9">(7.9)</ref>
             </xr>
@@ -35279,7 +35279,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Levando o peso grande</quote>
-              <ref type="estrofe" cRef="2.22">(2.22)</ref>
+              <ref type="estrofe" cRef="2.23" subtype="corrigida">(2.22)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Passim</quote>
@@ -35306,7 +35306,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Um -lenho de grandeza desmedida</quote>
-              <ref type="estrofe" cRef="10.100">(10.100)</ref>
+              <ref type="estrofe" cRef="10.110" subtype="corrigida">(10.100)</ref>
             </cit>
           </sense>
         </entry>
@@ -35471,7 +35471,7 @@
             <def>da Grecia:</def>
             <cit type="abonacao">
               <quote>Cessem do sabio Grego e do Troiano</quote>
-              <ref type="estrofe" cRef="1.83">(1.83)</ref>
+              <ref type="estrofe" cRef="1.3" subtype="corrigida">(1.83)</ref>
             </cit>
             <cit type="abonacao">
               <quote>CDE Assirios, Persas: Gregos-e romanos</quote>
@@ -35613,7 +35613,7 @@
             <def>em tom baixo, grande:</def>
             <cit type="abonacao">
               <quote>Comecem a sentir o peso grosso</quote>
-              <ref type="estrofe" cRef="1.14">(1.14)</ref>
+              <ref type="estrofe" cRef="1.15" subtype="corrigida">(1.14)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Cum tom de voz nos fala horrendo e grosso</quote>
@@ -35657,7 +35657,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Do Douro e Guadiana o campo ujano</quote>
-              <ref type="estrofe" cRef="8.8">(8.8)</ref>
+              <ref type="estrofe" cRef="8.3" subtype="corrigida">(8.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que entre o Tartesso e o Guadiana habita...” (TD, 29)</quote>
@@ -35736,7 +35736,7 @@
             </cit>
             <cit type="abonacao">
               <quote>De quem sem ti não pode ser guardado</quote>
-              <ref type="estrofe" cRef="2.81">(2.81)</ref>
+              <ref type="estrofe" cRef="2.31" subtype="corrigida">(2.81)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Quero querer-lhe mal, será guardado...” (Ip., 40)</quote>
@@ -36137,7 +36137,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Se esta gente, que busca outro hemisferio.?</quote>
-              <ref type="estrofe" cRef="3.38">(3.38)</ref>
+              <ref type="estrofe" cRef="1.38" subtype="corrigida">(3.38)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Aquele que criou todo o hemisferio</quote>
@@ -36629,7 +36629,7 @@
             <def>Mit., o mesmo que ÉEolo, deus dos ventos:</def>
             <cit type="abonacao">
               <quote>Já lá o soberbo Hipotades soltava</quote>
-              <ref type="estrofe" cRef="6.97">(6.97)</ref>
+              <ref type="estrofe" cRef="6.37" subtype="corrigida">(6.97)</ref>
             </cit>
           </sense>
         </entry>
@@ -36818,7 +36818,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Nem me falta na vida honesto estudo</quote>
-              <ref type="estrofe" cRef="10.54">(10.54)</ref>
+              <ref type="estrofe" cRef="10.154" subtype="corrigida">(10.54)</ref>
             </cit>
           </sense>
         </entry>
@@ -36980,7 +36980,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Da tempestade horrifica e importuna</quote>
-              <ref type="estrofe" cRef="8.74">(8.74)</ref>
+              <ref type="estrofe" cRef="8.73" subtype="corrigida">(8.74)</ref>
             </cit>
           </sense>
         </entry>
@@ -37451,7 +37451,7 @@
             <def>figura que é objecto de culto:</def>
             <cit type="abonacao">
               <quote>Do culto antigo os idolos adora</quote>
-              <ref type="estrofe" cRef="7.82">(7.82)</ref>
+              <ref type="estrofe" cRef="7.32" subtype="corrigida">(7.82)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Os idolos antigos adora</quote>
@@ -37733,7 +37733,7 @@
             <def>pensar, supôr:</def>
             <cit type="abonacao">
               <quote>E na lingua, na qual quando imagina</quote>
-              <ref type="estrofe" cRef="1.88">(1.88)</ref>
+              <ref type="estrofe" cRef="1.33" subtype="corrigida">(1.88)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E em quanto isto só na alma inata di PEL Sa)</quote>
@@ -38112,7 +38112,7 @@
             <def>coisa impossivel:</def>
             <cit type="abonacao">
               <quote>Impossibilidades não façais</quote>
-              <ref type="estrofe" cRef="5.95">(5.95)</ref>
+              <ref type="estrofe" cRef="9.95" subtype="corrigida">(5.95)</ref>
             </cit>
           </sense>
         </entry>
@@ -38450,7 +38450,7 @@
             <def>excesso: ?</def>
             <cit type="abonacao">
               <quote>Uncontinencia má, cobiça feia</quote>
-              <ref type="estrofe" cRef="3.92">(3.92)</ref>
+              <ref type="estrofe" cRef="3.32" subtype="corrigida">(3.92)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Com quem sua incontinencia desonesta.,</quote>
@@ -38465,7 +38465,7 @@
           <sense>
             <cit type="abonacao">
               <quote>De uma tão bela como incontinente</quote>
-              <ref type="estrofe" cRef="7.59">(7.59)</ref>
+              <ref type="estrofe" cRef="7.53" subtype="corrigida">(7.59)</ref>
             </cit>
           </sense>
         </entry>
@@ -38643,7 +38643,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que Tetis indignada lhe bdradou</quote>
-              <ref type="estrofe" cRef="3.36">(3.36)</ref>
+              <ref type="estrofe" cRef="6.36" subtype="corrigida">(3.36)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <note type="ocr">V. cantos (6.719), (CLONE OA GS PUT E</note>
             </xr>
@@ -38795,7 +38795,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Podendo o temor mais, gelado, inerte</quote>
-              <ref type="estrofe" cRef="4.18">(4.18)</ref>
+              <ref type="estrofe" cRef="4.13" subtype="corrigida">(4.18)</ref>
             </cit>
           </sense>
         </entry>
@@ -39118,7 +39118,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que Venus com prazer inflamava</quote>
-              <ref type="estrofe" cRef="9.89">(9.89)</ref>
+              <ref type="estrofe" cRef="9.83" subtype="corrigida">(9.89)</ref>
             </cit>
           </sense>
         </entry>
@@ -39130,7 +39130,7 @@
             <def>influencia:</def>
             <cit type="abonacao">
               <quote>Que infiuição de sinos e de estrelas</quote>
-              <ref type="estrofe" cRef="5.29">(5.29)</ref>
+              <ref type="estrofe" cRef="5.23" subtype="corrigida">(5.29)</ref>
             </cit>
           </sense>
         </entry>
@@ -39509,7 +39509,7 @@
             <def>inofensivo, sem culpas:</def>
             <cit type="abonacao">
               <quote>Vês, aqui trago as vidas inocentes</quote>
-              <ref type="estrofe" cRef="3.29">(3.29)</ref>
+              <ref type="estrofe" cRef="3.39" subtype="corrigida">(3.29)</ref>
             </cit>
           </sense>
         </entry>
@@ -39638,7 +39638,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Olha Dofar insigne, porque manda</quote>
-              <ref type="estrofe" cRef="10.100">(10.100)</ref>
+              <ref type="estrofe" cRef="10.101" subtype="corrigida">(10.100)</ref>
             </cit>
           </sense>
         </entry>
@@ -39659,7 +39659,7 @@
             <pb n="325" facs="https://archive.org/details/dicionariodoslus00peix/page/n328/mode/1up"/>
             <cit type="abonacao">
               <quote>Um ramo por insignia na direita</quote>
-              <ref type="estrofe" cRef="7.47">(7.47)</ref>
+              <ref type="estrofe" cRef="7.77" subtype="corrigida">(7.47)</ref>
             </cit>
           </sense>
         </entry>
@@ -39953,11 +39953,11 @@
             <def>integro, são, completo:</def>
             <cit type="abonacao">
               <quote>E que os que tem juizos mais inteiros</quote>
-              <ref type="estrofe" cRef="6.17">(6.17)</ref>
+              <ref type="estrofe" cRef="5.17" subtype="corrigida">(6.17)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Agora meio rosto, agora inteiro</quote>
-              <ref type="estrofe" cRef="6.24">(6.24)</ref>
+              <ref type="estrofe" cRef="5.24" subtype="corrigida">(6.24)</ref>
             </cit>
             <note>V.- cantos (BD. LT), CLA) DD (TR CORVO CE TB OS us DD ADS</note>
           </sense>
@@ -40019,7 +40019,7 @@
             <def>interior, intimo:</def>
             <cit type="abonacao">
               <quote>No mais interno fundo das profundas</quote>
-              <ref type="estrofe" cRef="5.8">(5.8)</ref>
+              <ref type="estrofe" cRef="6.8" subtype="corrigida">(5.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Orespas espumas erguem,. que no interno coração</quote>
@@ -40119,7 +40119,7 @@
             <def>denominar:</def>
             <cit type="abonacao">
               <quote>Samorim se intitula o senhor dela</quote>
-              <ref type="estrofe" cRef="1.22">(1.22)</ref>
+              <ref type="estrofe" cRef="7.22" subtype="corrigida">(1.22)</ref>
             </cit>
           </sense>
         </entry>
@@ -40942,7 +40942,7 @@
             </cit>
             <cit type="abonacao">
               <quote>João, filho de Pedro, moderava</quote>
-              <ref type="estrofe" cRef="6.49">(6.49)</ref>
+              <ref type="estrofe" cRef="6.43" subtype="corrigida">(6.49)</ref>
             </cit>
           </sense>
         </entry>
@@ -41073,7 +41073,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Um mancedo de Assíria, um de Judéa</quote>
-              <ref type="estrofe" cRef="9.84">(9.84)</ref>
+              <ref type="estrofe" cRef="9.34" subtype="corrigida">(9.84)</ref>
             </cit>
           </sense>
         </entry>
@@ -41151,7 +41151,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Julga qualquer juizo sossegado</quote>
-              <ref type="estrofe" cRef="3.48">(3.48)</ref>
+              <ref type="estrofe" cRef="3.43" subtype="corrigida">(3.48)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="4.102">(4.102)</ref>; <ref type="estrofe" cRef="4.25">(4.25)</ref>; <ref type="estrofe" cRef="4.44">(4.44)</ref>
               <note type="ocr">V. cantos (4.102): 45.17), (25), (44) o (7 th) GS,</note>
@@ -41382,7 +41382,7 @@
             </cit>
             <cit type="abonacao">
               <quote>BH lá bem junto d'onde nasce o dia</quote>
-              <ref type="estrofe" cRef="4.29">(4.29)</ref>
+              <ref type="estrofe" cRef="4.69" subtype="corrigida">(4.29)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Hm se mais mundo houvera lá chegara</quote>
@@ -41602,7 +41602,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que os soluços e as lágrimas aumenta</quote>
-              <ref type="estrofe" cRef="2.48">(2.48)</ref>
+              <ref type="estrofe" cRef="2.43" subtype="corrigida">(2.48)</ref>
             </cit>
             <note>Vlcantos (3.84), (102), (119); (125), (135): (4.99): BRAS) (O. 94), (45), (49) (9,31), (699:</note>
           </sense>
@@ -41638,7 +41638,7 @@
             <def>uma das irmãs de Faeton, fulminado por Júpiter por ter mal guiado o carro de Apólo:</def>
             <cit type="abonacao">
               <quote>Que o irmão de Lampecia mal guiou</quote>
-              <ref type="estrofe" cRef="5.9">(5.9)</ref>
+              <ref type="estrofe" cRef="5.91" subtype="corrigida">(5.9)</ref>
             </cit>
           </sense>
         </entry>
@@ -41670,7 +41670,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Da liberdade está na vossa lança</quote>
-              <ref type="estrofe" cRef="4.87">(4.87)</ref>
+              <ref type="estrofe" cRef="4.37" subtype="corrigida">(4.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E sopesando a lança quatro vezes</quote>
@@ -41895,7 +41895,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Chamando-te senhor, com larga cópia</quote>
-              <ref type="estrofe" cRef="4.10">(4.10)</ref>
+              <ref type="estrofe" cRef="4.101" subtype="corrigida">(4.10)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Per'ele os largos passos inclinando</quote>
@@ -42299,7 +42299,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A lei da vida eterna dilatais</quote>
-              <ref type="estrofe" cRef="7.13">(7.13)</ref>
+              <ref type="estrofe" cRef="7.3" subtype="corrigida">(7.13)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="1.28">(1.28)</ref>; <ref type="estrofe" cRef="1.45">(1.45)</ref>; <ref type="estrofe" cRef="1.53">(1.53)</ref>; <ref type="estrofe" cRef="1.3">(1.3)</ref>
             </xr>
@@ -43027,7 +43027,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Com que co'a alma o corpo se liara</quote>
-              <ref type="estrofe" cRef="10.81">(10.81)</ref>
+              <ref type="estrofe" cRef="10.31" subtype="corrigida">(10.81)</ref>
             </cit>
           </sense>
         </entry>
@@ -43530,7 +43530,7 @@
               <def>linguagem:</def>
               <cit type="abonacao">
                 <quote>E na lingua na qual quando imagina</quote>
-                <ref type="estrofe" cRef="1.82">(1.82)</ref>
+                <ref type="estrofe" cRef="1.33" subtype="corrigida">(1.82)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Pela arábica lingua: donde vinham?</quote>
@@ -43542,7 +43542,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Ouvindo a clara lingua de Castela</quote>
-                <ref type="estrofe" cRef="7.20">(7.20)</ref>
+                <ref type="estrofe" cRef="7.29" subtype="corrigida">(7.20)</ref>
               </cit>
               <note>RR Cantos La Li) (BOI DS (TED)</note>
             </sense>
@@ -43630,7 +43630,7 @@
             <def>o que flue ou corre, tem consistencia fluida; relativo ao mar:</def>
             <cit type="abonacao">
               <quote>Rompendo a força do liquido elemento</quote>
-              <ref type="estrofe" cRef="8.78">(8.78)</ref>
+              <ref type="estrofe" cRef="8.73" subtype="corrigida">(8.78)</ref>
             </cit>
             <cit type="abonacao">
               <quote>No reino de cristal, liquido e manso</quote>
@@ -43821,7 +43821,7 @@
             <def>liberto, livre de prisão ou constrangimento:</def>
             <cit type="abonacao">
               <quote>4) fiel Egas amo, foi livrado</quote>
-              <ref type="estrofe" cRef="3.95">(3.95)</ref>
+              <ref type="estrofe" cRef="3.35" subtype="corrigida">(3.95)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Mas via-se livrado tão asinha</quote>
@@ -45071,7 +45071,7 @@
             <def>relativo a magia; extraordinario, misterioso:</def>
             <cit type="abonacao">
               <quote>O Progne crua! ó mágica Medéa!</quote>
-              <ref type="estrofe" cRef="3.82">(3.82)</ref>
+              <ref type="estrofe" cRef="3.32" subtype="corrigida">(3.82)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E diz-lhe mais a mágica sciência</quote>
@@ -45096,7 +45096,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A's vezes leis magnanimas quebranta</quote>
-              <ref type="estrofe" cRef="7.87">(7.87)</ref>
+              <ref type="estrofe" cRef="8.7" subtype="corrigida">(7.87)</ref>
             </cit>
           </sense>
         </entry>
@@ -45231,7 +45231,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Por nos não magoarmos ou mudarmos</quote>
-              <ref type="estrofe" cRef="4.92">(4.92)</ref>
+              <ref type="estrofe" cRef="4.93" subtype="corrigida">(4.92)</ref>
             </cit>
             <cit type="abonacao">
               <quote>A quem se aparta ou fica, mais magoa</quote>
@@ -45448,7 +45448,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Que outro valor mais alto se alevanta</quote>
-                <ref type="estrofe" cRef="1.8">(1.8)</ref>
+                <ref type="estrofe" cRef="1.3" subtype="corrigida">(1.8)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>De ua arvore de Cristo mais amada</quote>
@@ -46576,7 +46576,7 @@
             </cit>
             <cit type="abonacao">
               <quote>- “Vês aqui a grande maquina do mundo</quote>
-              <ref type="estrofe" cRef="10.89">(10.89)</ref>
+              <ref type="estrofe" cRef="10.80" subtype="corrigida">(10.89)</ref>
             </cit>
           </sense>
         </entry>
@@ -46667,7 +46667,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que dás ao mundo novas maravilhas</quote>
-              <ref type="estrofe" cRef="8.52">(8.52)</ref>
+              <ref type="estrofe" cRef="10.52" subtype="corrigida">(8.52)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="5.8">(5.8)</ref>; <ref type="estrofe" cRef="5.28">(5.28)</ref>; <ref type="estrofe" cRef="8.73">(8.73)</ref>; <ref type="estrofe" cRef="9.89">(9.89)</ref>
               <note type="ocr">V. cantos (5.8), (28); (8.73); (9.89); (10.185).</note>
@@ -47421,7 +47421,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>O Mawritano sabio lhe interpreta</quote>
-                <ref type="estrofe" cRef="7.80">(7.80)</ref>
+                <ref type="estrofe" cRef="8.1" subtype="corrigida">(7.80)</ref>
               </cit>
             </sense>
           </entry>
@@ -47567,7 +47567,7 @@
             <def>rio de Indo-China, em cuja foz naufragou Camões, que vinha de Macau para Gôa, salvando-se, e “a” “Os Lusiadas”:</def>
             <cit type="abonacao">
               <quote>Vês, passa por Camboja Mecon rio</quote>
-              <ref type="estrofe" cRef="10.14">(10.14)</ref>
+              <ref type="estrofe" cRef="10.127" subtype="corrigida">(10.14)</ref>
             </cit>
           </sense>
         </entry>
@@ -48010,7 +48010,7 @@
             <def>sucessão de sons agradaveis, canto ou musica suave:</def>
             <cit type="abonacao">
               <quote>Melodia sonora e concertada</quote>
-              <ref type="estrofe" cRef="6.30">(6.30)</ref>
+              <ref type="estrofe" cRef="9.30" subtype="corrigida">(6.30)</ref>
             </cit>
           </sense>
         </entry>
@@ -48792,7 +48792,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Acharão estas ninfas e estas mêsas</quote>
-              <ref type="estrofe" cRef="10.74">(10.74)</ref>
+              <ref type="estrofe" cRef="10.73" subtype="corrigida">(10.74)</ref>
             </cit>
           </sense>
         </entry>
@@ -48943,7 +48943,7 @@
             <def>porção de um todo dividido em duas partes iguaes:</def>
             <cit type="abonacao">
               <quote>Por metade das aguas Eritreas</quote>
-              <ref type="estrofe" cRef="6.8">(6.8)</ref>
+              <ref type="estrofe" cRef="6.81" subtype="corrigida">(6.8)</ref>
             </cit>
           </sense>
         </entry>
@@ -49119,7 +49119,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que não menos milagre foi salvar-se</quote>
-              <ref type="estrofe" cRef="7.8">(7.8)</ref>
+              <ref type="estrofe" cRef="7.80" subtype="corrigida">(7.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Por eles mostra deus milagre visto</quote>
@@ -49684,7 +49684,7 @@
             <def>pôr moderação, abrandar, acalmar:</def>
             <cit type="abonacao">
               <quote>João, filho de Pedro, moderava</quote>
-              <ref type="estrofe" cRef="6.48">(6.48)</ref>
+              <ref type="estrofe" cRef="6.43" subtype="corrigida">(6.48)</ref>
             </cit>
           </sense>
         </entry>
@@ -49997,7 +49997,7 @@
             </cit>
             <cit type="abonacao">
               <quote>O que o ledo Monçaide lhe oferece</quote>
-              <ref type="estrofe" cRef="1.28">(1.28)</ref>
+              <ref type="estrofe" cRef="7.28" subtype="corrigida">(1.28)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Monçaide recebeu benignamente</quote>
@@ -50159,7 +50159,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que mór cousa parece que tormenta</quote>
-              <ref type="estrofe" cRef="5.88">(5.88)</ref>
+              <ref type="estrofe" cRef="5.38" subtype="corrigida">(5.88)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Famas, mores que nunca, determinam</quote>
@@ -50580,7 +50580,7 @@
             <def>antiga cidade de Portugal:</def>
             <cit type="abonacao">
               <quote>Que Elvas e Moura e Serpa conhecidas</quote>
-              <ref type="estrofe" cRef="3.6">(3.6)</ref>
+              <ref type="estrofe" cRef="3.62" subtype="corrigida">(3.6)</ref>
             </cit>
           </sense>
         </entry>
@@ -50794,7 +50794,7 @@
             <def>apocope de muito:</def>
             <cit type="abonacao">
               <quote>Alevantando um pouco, mui seguro</quote>
-              <ref type="estrofe" cRef="1.87">(1.87)</ref>
+              <ref type="estrofe" cRef="1.37" subtype="corrigida">(1.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>q “Mui veloces estreitos e compridos</quote>
@@ -50918,7 +50918,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que em multidão, com ellas se igualavam</quote>
-              <ref type="estrofe" cRef="4.99">(4.99)</ref>
+              <ref type="estrofe" cRef="4.92" subtype="corrigida">(4.99)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Mui grande multidão de assiria gente</quote>
@@ -50978,11 +50978,11 @@
               </cit>
               <cit type="abonacao">
                 <quote>Ameaçando a terra, o mar e o mundo</quote>
-                <ref type="estrofe" cRef="4.4">(4.4)</ref>
+                <ref type="estrofe" cRef="4.14" subtype="corrigida">(4.4)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>E se mais mundo houvera lá chegara</quote>
-                <ref type="estrofe" cRef="9.14">(9.14)</ref>
+                <ref type="estrofe" cRef="7.14" subtype="corrigida">(9.14)</ref>
               </cit>
               <note>NES SOARROS. (LO LO) (LE) (4) (53), (DO) (2.12), Rats) (O u2): (SP CO) (a) tos) Cas) (BT); Co (115), (123) (4.6), (41) (44) 4(85):, ete.; etc;</note>
             </sense>
@@ -51129,7 +51129,7 @@
             <def>ou Musas, filhas de Jupiter e de Memoria, inspiradoras dos artistas e sábios; a Poesia, a Inspiração:</def>
             <cit type="abonacao">
               <quote>Cesse tudo o que a Musa antiga canta</quote>
-              <ref type="estrofe" cRef="1.8">(1.8)</ref>
+              <ref type="estrofe" cRef="1.3" subtype="corrigida">(1.8)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Apolo e as Musas que me acompanharam</quote>
@@ -51307,7 +51307,7 @@
               <def>nascido, originário:</def>
               <cit type="abonacao">
                 <quote>Foram buscar um rei, de pouco nado</quote>
-                <ref type="estrofe" cRef="5.6">(5.6)</ref>
+                <ref type="estrofe" cRef="5.68" subtype="corrigida">(5.6)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Nós Húngaros o fazemos, porem nado</quote>
@@ -51336,7 +51336,7 @@
             <def>pôvo indiano:</def>
             <cit type="abonacao">
               <quote>Naires chamados são; e u menos dina</quote>
-              <ref type="estrofe" cRef="7.87">(7.87)</ref>
+              <ref type="estrofe" cRef="7.37" subtype="corrigida">(7.87)</ref>
             </cit>
             <pb n="398" facs="https://archive.org/details/dicionariodoslus00peix/page/n401/mode/1up"/>
             <cit type="abonacao">
@@ -51578,7 +51578,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que da paternal coxa foi nascido</quote>
-              <ref type="estrofe" cRef="1.72">(1.72)</ref>
+              <ref type="estrofe" cRef="1.73" subtype="corrigida">(1.72)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Em tanto amor gerados e nascidos</quote>
@@ -51623,7 +51623,7 @@
             </cit>
             <cit type="abonacao">
               <quote>As partes, que a cubrir natura ensina</quote>
-              <ref type="estrofe" cRef="7.87">(7.87)</ref>
+              <ref type="estrofe" cRef="7.37" subtype="corrigida">(7.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Onde a natura pôs teu reino antigo</quote>
@@ -51661,7 +51661,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>De quem vergonha é natural reparo</quote>
-                <ref type="estrofe" cRef="2.87">(2.87)</ref>
+                <ref type="estrofe" cRef="2.37" subtype="corrigida">(2.87)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Que à propria e natural fidelidade</quote>
@@ -51796,7 +51796,7 @@
             <def>relativo a nau, ou navegação:</def>
             <cit type="abonacao">
               <quote>Com a nautica grita costumada</quote>
-              <ref type="estrofe" cRef="1.18">(1.18)</ref>
+              <ref type="estrofe" cRef="2.18" subtype="corrigida">(1.18)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Determinam o nautico aparelho</quote>
@@ -51865,7 +51865,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Os mares nunca doutrem navegados</quote>
-              <ref type="estrofe" cRef="5.87">(5.87)</ref>
+              <ref type="estrofe" cRef="5.37" subtype="corrigida">(5.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Da terra imensa e mar não navegado</quote>
@@ -51964,7 +51964,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Ver-te e do necessario reformar</quote>
-                <ref type="estrofe" cRef="6.29">(6.29)</ref>
+                <ref type="estrofe" cRef="2.2" subtype="corrigida">(6.29)</ref>
               </cit>
             </sense>
           </entry>
@@ -52037,7 +52037,7 @@
             <def>execravel, torpe, perverso:</def>
             <cit type="abonacao">
               <quote>A” gente portuguesa o fim nefando</quote>
-              <ref type="estrofe" cRef="1.23">(1.23)</ref>
+              <ref type="estrofe" cRef="2.23" subtype="corrigida">(1.23)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Co sangue Mauro barbaro e nefando</quote>
@@ -52156,7 +52156,7 @@
               <def>homem negro, ou de côr escura:</def>
               <cit type="abonacao">
                 <quote>Aquele monte, os negros de quem falo</quote>
-                <ref type="estrofe" cRef="5.86">(5.86)</ref>
+                <ref type="estrofe" cRef="5.36" subtype="corrigida">(5.86)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Concertam-se, que o negro mande dar</quote>
@@ -52230,11 +52230,11 @@
             </cit>
             <cit type="abonacao">
               <quote>Sem achar resistencia nem defesa</quote>
-              <ref type="estrofe" cRef="1.98">(1.98)</ref>
+              <ref type="estrofe" cRef="1.93" subtype="corrigida">(1.98)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Nem a mãi, nem a esposa, neste estado</quote>
-              <ref type="estrofe" cRef="4.98">(4.98)</ref>
+              <ref type="estrofe" cRef="4.93" subtype="corrigida">(4.98)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Tomou logar, e nem por quente, ou frio</quote>
@@ -52674,11 +52674,11 @@
             </cit>
             <cit type="abonacao">
               <quote>Dos olhos onde faz seu filho o ninho</quote>
-              <ref type="estrofe" cRef="2.84">(2.84)</ref>
+              <ref type="estrofe" cRef="2.34" subtype="corrigida">(2.84)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que os filhos que no ninho sós estão</quote>
-              <ref type="estrofe" cRef="4.86">(4.86)</ref>
+              <ref type="estrofe" cRef="4.36" subtype="corrigida">(4.86)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Parece vindo ter ao ninho hispano</quote>
@@ -53969,7 +53969,7 @@
             <def>coisa ou ser que impressiona os sentidos, coisa mateterial, sensivel:</def>
             <cit type="abonacao">
               <quote>Lhe poem diante aquele objecto raro</quote>
-              <ref type="estrofe" cRef="1.37">(1.37)</ref>
+              <ref type="estrofe" cRef="2.37" subtype="corrigida">(1.37)</ref>
             </cit>
           </sense>
         </entry>
@@ -53993,7 +53993,7 @@
             </cit>
             <cit type="abonacao">
               <quote>As obras com que Amor matou de amores</quote>
-              <ref type="estrofe" cRef="3.32">(3.32)</ref>
+              <ref type="estrofe" cRef="3.132" subtype="corrigida">(3.32)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="2.63">(2.63)</ref>; <ref type="estrofe" cRef="2.86">(2.86)</ref>; <ref type="estrofe" cRef="2.95">(2.95)</ref>; <ref type="estrofe" cRef="2.104">(2.104)</ref>; <ref type="estrofe" cRef="3.24">(3.24)</ref>; <ref type="estrofe" cRef="3.84">(3.84)</ref>; <ref type="estrofe" cRef="3.132">(3.132)</ref>; <ref type="estrofe" cRef="6.86">(6.86)</ref>
             </xr>
@@ -54161,7 +54161,7 @@
               <def>mar; o conjunto db mares, mar alto, mar grande:</def>
               <cit type="abonacao">
                 <quote>Já no largo Oceano navegavam</quote>
-                <ref type="estrofe" cRef="1.90">(1.90)</ref>
+                <ref type="estrofe" cRef="1.19" subtype="corrigida">(1.90)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Sereno o tempo tens e o oceano</quote>
@@ -54346,7 +54346,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Co ódio que ocupado os peitos tinha</quote>
-              <ref type="estrofe" cRef="10.4">(10.4)</ref>
+              <ref type="estrofe" cRef="4.4" subtype="corrigida">(10.4)</ref>
             </cit>
           </sense>
         </entry>
@@ -55010,7 +55010,7 @@
             <def>numero cardinal, entre dez e doze:</def>
             <cit type="abonacao">
               <quote>Mas dos onze a ilustrissima companhia</quote>
-              <ref type="estrofe" cRef="6.51">(6.51)</ref>
+              <ref type="estrofe" cRef="6.57" subtype="corrigida">(6.51)</ref>
             </cit>
             <cit type="abonacao">
               <quote>No campo contra os onze Portugueses</quote>
@@ -55109,7 +55109,7 @@
             <def>perseguido, violentado:</def>
             <cit type="abonacao">
               <quote>Eram os Castelhanos oprimidos</quote>
-              <ref type="estrofe" cRef="9.1">(9.1)</ref>
+              <ref type="estrofe" cRef="4.47" subtype="corrigida">(9.1)</ref>
             </cit>
           </sense>
         </entry>
@@ -55251,7 +55251,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Mas, porque nisto a ordem leve e siga</quote>
-                <ref type="estrofe" cRef="3.65">(3.65)</ref>
+                <ref type="estrofe" cRef="3.5" subtype="corrigida">(3.65)</ref>
               </cit>
             </sense>
           </entry>
@@ -55890,7 +55890,7 @@
             </cit>
             <cit type="abonacao">
               <quote>De ver outrem triunfar do seu desejo</quote>
-              <ref type="estrofe" cRef="4.48">(4.48)</ref>
+              <ref type="estrofe" cRef="4.43" subtype="corrigida">(4.48)</ref>
             </cit>
             <cit type="abonacao">
               <quote>| 7</quote>
@@ -56175,7 +56175,7 @@
             <def>suportar, sofrer, aturar:</def>
             <cit type="abonacao">
               <quote>Não queres que padeçam vitupério</quote>
-              <ref type="estrofe" cRef="1.88">(1.88)</ref>
+              <ref type="estrofe" cRef="1.38" subtype="corrigida">(1.88)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que padeceu deshonra e vitupério</quote>
@@ -56433,7 +56433,7 @@
             <def>descorado, desmaiado:</def>
             <cit type="abonacao">
               <quote>Palida a cor, o gesto amortecido</quote>
-              <ref type="estrofe" cRef="3.54">(3.54)</ref>
+              <ref type="estrofe" cRef="3.52" subtype="corrigida">(3.54)</ref>
             </cit>
             <cit type="abonacao">
               <quote>A palida doença lhe tocava</quote>
@@ -56543,7 +56543,7 @@
             <def>que palpita, que estremece, revelando ainda vida:</def>
             <cit type="abonacao">
               <quote>Vivas entranhas inda palpitantes</quote>
-              <ref type="estrofe" cRef="9.81">(9.81)</ref>
+              <ref type="estrofe" cRef="9.31" subtype="corrigida">(9.81)</ref>
             </cit>
           </sense>
         </entry>
@@ -56680,7 +56680,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Tustram os panos de tecida seda</quote>
-              <ref type="estrofe" cRef="1.93">(1.93)</ref>
+              <ref type="estrofe" cRef="2.93" subtype="corrigida">(1.93)</ref>
             </cit>
             <pb n="432" facs="https://archive.org/details/dicionariodoslus00peix/page/n435/mode/1up"/>
             <cit type="abonacao">
@@ -57475,7 +57475,7 @@
               <pb n="437" facs="https://archive.org/details/dicionariodoslus00peix/page/n440/mode/1up"/>
               <cit type="abonacao">
                 <quote>Nas aguas tem passado o duro inverno</quote>
-                <ref type="estrofe" cRef="1.27">(1.27)</ref>
+                <ref type="estrofe" cRef="1.28" subtype="corrigida">(1.27)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>EH por que como vistes tem passados</quote>
@@ -57849,7 +57849,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Ditosa pátria, que tal filho teve!</quote>
-              <ref type="estrofe" cRef="8.82">(8.82)</ref>
+              <ref type="estrofe" cRef="8.32" subtype="corrigida">(8.82)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="3.12">(3.12)</ref>; <ref type="estrofe" cRef="3.15">(3.15)</ref>; <ref type="estrofe" cRef="3.21">(3.21)</ref>; <ref type="estrofe" cRef="3.24">(3.24)</ref>; <ref type="estrofe" cRef="4.52">(4.52)</ref>; <ref type="estrofe" cRef="4.53">(4.53)</ref>; <ref type="estrofe" cRef="4.65">(4.65)</ref>; <ref type="estrofe" cRef="5.99">(5.99)</ref>; <ref type="estrofe" cRef="8.28">(8.28)</ref>; <ref type="estrofe" cRef="8.68">(8.68)</ref>; <ref type="estrofe" cRef="9.5">(9.5)</ref>; <ref type="estrofe" cRef="9.17">(9.17)</ref>; <ref type="estrofe" cRef="9.51">(9.51)</ref>; <ref type="estrofe" cRef="9.58">(9.58)</ref>
             </xr>
@@ -58037,7 +58037,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Mando mostrar-lhe peças mais somenos</quote>
-              <ref type="estrofe" cRef="3.29">(3.29)</ref>
+              <ref type="estrofe" cRef="5.29" subtype="corrigida">(3.29)</ref>
             </cit>
             <cit type="abonacao">
               <quote>As peças vem buscar que est'outro leva</quote>
@@ -58193,7 +58193,7 @@
             <def>arremesso de pedra, pancada de pedra arremessada:</def>
             <cit type="abonacao">
               <quote>Da espessa nuvem setas e pedradas</quote>
-              <ref type="estrofe" cRef="5.38">(5.38)</ref>
+              <ref type="estrofe" cRef="5.33" subtype="corrigida">(5.38)</ref>
             </cit>
           </sense>
         </entry>
@@ -58272,7 +58272,7 @@
               <def>o Infante D. Pedro, filho de D. João 1:</def>
               <cit type="abonacao">
                 <quote>Olha cá dous infantes, Pedro e Henrique</quote>
-                <ref type="estrofe" cRef="8.87">(8.87)</ref>
+                <ref type="estrofe" cRef="8.37" subtype="corrigida">(8.87)</ref>
               </cit>
             </sense>
           </entry>
@@ -58582,7 +58582,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>A naufragios, a peixes, ao profundo</quote>
-                <ref type="estrofe" cRef="10.14">(10.14)</ref>
+                <ref type="estrofe" cRef="10.147" subtype="corrigida">(10.14)</ref>
               </cit>
             </sense>
           </entry>
@@ -58937,11 +58937,11 @@
             <def>que penetra ou capaz de penetrar; que punge, in-. timamente:</def>
             <cit type="abonacao">
               <quote>E dando ua pancada penetrante</quote>
-              <ref type="estrofe" cRef="1.87">(1.87)</ref>
+              <ref type="estrofe" cRef="1.37" subtype="corrigida">(1.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E dando ua pancada penetrante</quote>
-              <ref type="estrofe" cRef="1.39">(1.39)</ref>
+              <ref type="estrofe" cRef="1.37" subtype="corrigida">(1.39)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Do penetrante medo que tomastes</quote>
@@ -58949,7 +58949,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Pera as setas as pontas penetrantes</quote>
-              <ref type="estrofe" cRef="9.81">(9.81)</ref>
+              <ref type="estrofe" cRef="9.31" subtype="corrigida">(9.81)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Já murmurando a fama penetrante</quote>
@@ -59005,7 +59005,7 @@
             <def>Cartaginês; aqui Anibal, o valente inimigo dos Ro-. manos: é das</def>
             <cit type="abonacao">
               <quote>Tu tambem Peno prospero, o sentiste</quote>
-              <ref type="estrofe" cRef="3.14">(3.14)</ref>
+              <ref type="estrofe" cRef="3.141" subtype="corrigida">(3.14)</ref>
             </cit>
             <cit type="abonacao">
               <quote>é “Nem o Peno, asperissimo contrario</quote>
@@ -59313,7 +59313,7 @@
             <def>acabar, findar, morrer:</def>
             <cit type="abonacao">
               <quote>Pinge co sangue alheio; ali perecem</quote>
-              <ref type="estrofe" cRef="4.85">(4.85)</ref>
+              <ref type="estrofe" cRef="4.35" subtype="corrigida">(4.85)</ref>
             </cit>
             <cit type="abonacao">
               <quote>A multidão de gente que perece</quote>
@@ -60137,7 +60137,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Um colar ao pescoço, de ouro fino</quote>
-              <ref type="estrofe" cRef="1.95">(1.95)</ref>
+              <ref type="estrofe" cRef="2.95" subtype="corrigida">(1.95)</ref>
             </cit>
           </sense>
         </entry>
@@ -61009,7 +61009,7 @@
               <def>homem ou pessôõa necessitada:</def>
               <cit type="abonacao">
                 <quote>Ricos de pobres, livres de sojeitos</quote>
-                <ref type="estrofe" cRef="1.34">(1.34)</ref>
+                <ref type="estrofe" cRef="7.34" subtype="corrigida">(1.34)</ref>
               </cit>
             </sense>
           </entry>
@@ -61190,7 +61190,7 @@
             <def>pariá, homem plebeu, de raça inferior, na India:</def>
             <cit type="abonacao">
               <quote>Poleás tem por nome, a quem obriga</quote>
-              <ref type="estrofe" cRef="7.87">(7.87)</ref>
+              <ref type="estrofe" cRef="7.37" subtype="corrigida">(7.87)</ref>
             </cit>
           </sense>
         </entry>
@@ -61749,7 +61749,7 @@
             <def>contenda, disputa, discussão:</def>
             <cit type="abonacao">
               <quote>Entre todas as partes em porfia</quote>
-              <ref type="estrofe" cRef="1.86">(1.86)</ref>
+              <ref type="estrofe" cRef="1.36" subtype="corrigida">(1.86)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Co mar um tempo andamos em porfia</quote>
@@ -61913,7 +61913,7 @@
             <def>que se porta ou leva facilmente; transportavel:</def>
             <cit type="abonacao">
               <quote>E num portatil leito ua rica cama</quote>
-              <ref type="estrofe" cRef="1.44">(1.44)</ref>
+              <ref type="estrofe" cRef="7.44" subtype="corrigida">(1.44)</ref>
             </cit>
           </sense>
         </entry>
@@ -61946,7 +61946,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Nalgum porto seguro de verdade</quote>
-              <ref type="estrofe" cRef="2.92">(2.92)</ref>
+              <ref type="estrofe" cRef="2.32" subtype="corrigida">(2.92)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Esperança de porto e salvamento</quote>
@@ -62032,7 +62032,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Aº gente Portuguesa o fim nefando</quote>
-                <ref type="estrofe" cRef="2.28">(2.28)</ref>
+                <ref type="estrofe" cRef="2.23" subtype="corrigida">(2.28)</ref>
               </cit>
               <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="1.74">(1.74)</ref>
               </xr>
@@ -62338,7 +62338,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Tm pouco q luz perdeu, como infiado</quote>
-              <ref type="estrofe" cRef="1.87">(1.87)</ref>
+              <ref type="estrofe" cRef="1.37" subtype="corrigida">(1.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Entre gentes tão poucas e medrosas</quote>
@@ -62734,7 +62734,7 @@
             <def>ir, ou estar adiante de:</def>
             <cit type="abonacao">
               <quote>Precedem os antigos mais honrados</quote>
-              <ref type="estrofe" cRef="1.25">(1.25)</ref>
+              <ref type="estrofe" cRef="1.23" subtype="corrigida">(1.25)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Tanto que a nova luz, que ao sol precede</quote>
@@ -62878,7 +62878,7 @@
             <def>pronunciar, declamando, ordinariamente sermões:</def>
             <cit type="abonacao">
               <quote>Sucedeu, que pregando convertessem</quote>
-              <ref type="estrofe" cRef="7.38">(7.38)</ref>
+              <ref type="estrofe" cRef="7.33" subtype="corrigida">(7.38)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Tomé vinha pregando e já passara</quote>
@@ -63045,7 +63045,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Presago o coração me prometia</quote>
-              <ref type="estrofe" cRef="4.7">(4.7)</ref>
+              <ref type="estrofe" cRef="4.77" subtype="corrigida">(4.7)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Como a presaga mente vaticina</quote>
@@ -63160,7 +63160,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A pressa com que a armada se levava</quote>
-              <ref type="estrofe" cRef="9.4">(9.4)</ref>
+              <ref type="estrofe" cRef="9.11" subtype="corrigida">(9.4)</ref>
             </cit>
           </sense>
         </entry>
@@ -63311,7 +63311,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Tanto quanto convem, deles pretende</quote>
-              <ref type="estrofe" cRef="7.12">(7.12)</ref>
+              <ref type="estrofe" cRef="7.72" subtype="corrigida">(7.12)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Me tornes do que escrevo e em vão pretendo</quote>
@@ -63551,7 +63551,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>O principal, que ao peito traz os fios</quote>
-                <ref type="estrofe" cRef="10.114">(10.114)</ref>
+                <ref type="estrofe" cRef="10.113" subtype="corrigida">(10.114)</ref>
               </cit>
             </sense>
           </entry>
@@ -63813,7 +63813,7 @@
             <def>criado, promovido:</def>
             <cit type="abonacao">
               <quote>Os cheiros excelentes produzidos</quote>
-              <ref type="estrofe" cRef="2.19">(2.19)</ref>
+              <ref type="estrofe" cRef="2.12" subtype="corrigida">(2.19)</ref>
             </cit>
             <cit type="abonacao">
               <quote>As alimarias nela produzidas</quote>
@@ -64180,7 +64180,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Estará pronto a toda adversidade</quote>
-              <ref type="estrofe" cRef="1.63">(1.63)</ref>
+              <ref type="estrofe" cRef="7.63" subtype="corrigida">(1.63)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Já lhe pergunta pronto e curioso</quote>
@@ -64262,7 +64262,7 @@
               <def>que pertence a alguem; peculiar, exacto:</def>
               <cit type="abonacao">
                 <quote>Que os proprios são aqueles que criou</quote>
-                <ref type="estrofe" cRef="1.58">(1.58)</ref>
+                <ref type="estrofe" cRef="1.53" subtype="corrigida">(1.58)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Como proprios da terra, de habitá-la</quote>
@@ -64274,15 +64274,15 @@
               </cit>
               <cit type="abonacao">
                 <quote>Se em vossos proprios filhos vos vingais</quote>
-                <ref type="estrofe" cRef="3.82">(3.82)</ref>
+                <ref type="estrofe" cRef="3.32" subtype="corrigida">(3.82)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Que a propria e natural fidelidade</quote>
-                <ref type="estrofe" cRef="4.18">(4.18)</ref>
+                <ref type="estrofe" cRef="4.13" subtype="corrigida">(4.18)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Tem as flores da propria côr mudadas</quote>
-                <ref type="estrofe" cRef="4.47">(4.47)</ref>
+                <ref type="estrofe" cRef="4.42" subtype="corrigida">(4.47)</ref>
               </cit>
               <note>RE CAntos = (ALI ZA (II), OCTOL) (IDAS CDA, REA oe a Cla ta dd (SALE AO Die (114):</note>
             </sense>
@@ -64320,7 +64320,7 @@
             <def>fazer seguir, continuar:</def>
             <cit type="abonacao">
               <quote>Com vento sossegado proseguia</quote>
-              <ref type="estrofe" cRef="6.88">(6.88)</ref>
+              <ref type="estrofe" cRef="6.38" subtype="corrigida">(6.88)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que uns sucedendo aos outros proseguiram</quote>
@@ -64601,7 +64601,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Esta provincia cujo porto agora</quote>
-              <ref type="estrofe" cRef="7.82">(7.82)</ref>
+              <ref type="estrofe" cRef="7.32" subtype="corrigida">(7.82)</ref>
             </cit>
             <cit type="abonacao">
               <quote>As provincias, que entre um e outro rio</quote>
@@ -64622,7 +64622,7 @@
             <def>moderação, precaução, conveniencia;:</def>
             <cit type="abonacao">
               <quote>Que pois saber humano nem prudencia</quote>
-              <ref type="estrofe" cRef="2.81">(2.81)</ref>
+              <ref type="estrofe" cRef="2.31" subtype="corrigida">(2.81)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Tudo provê com animo e prudencia</quote>
@@ -64708,11 +64708,11 @@
             <def>tornar publico, divulgado ao pôvo:</def>
             <cit type="abonacao">
               <quote>Onde o profeta jaz, que a lei pubrica</quote>
-              <ref type="estrofe" cRef="7.84">(7.84)</ref>
+              <ref type="estrofe" cRef="7.34" subtype="corrigida">(7.84)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Este, que ela nos mares o pubrique</quote>
-              <ref type="estrofe" cRef="8.87">(8.87)</ref>
+              <ref type="estrofe" cRef="8.37" subtype="corrigida">(8.87)</ref>
             </cit>
           </sense>
         </entry>
@@ -64782,7 +64782,7 @@
             <def>que tem pudor, envergonhado, casto:</def>
             <cit type="abonacao">
               <quote>Preso da Egípcia linda, e não pudica</quote>
-              <ref type="estrofe" cRef="2.58">(2.58)</ref>
+              <ref type="estrofe" cRef="2.53" subtype="corrigida">(2.58)</ref>
             </cit>
           </sense>
         </entry>
@@ -65011,7 +65011,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>E na lingua na qual, quando imagina</quote>
-                <ref type="estrofe" cRef="1.39">(1.39)</ref>
+                <ref type="estrofe" cRef="1.33" subtype="corrigida">(1.39)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Qual campo revestido de bdoninas</quote>
@@ -65054,7 +65054,7 @@
               <def>tal como, assim como:</def>
               <cit type="abonacao">
                 <quote>Co vulto alegre, qual ao céu sobido</quote>
-                <ref type="estrofe" cRef="2.40">(2.40)</ref>
+                <ref type="estrofe" cRef="2.42" subtype="corrigida">(2.40)</ref>
               </cit>
             </sense>
           </entry>
@@ -65248,7 +65248,7 @@
             </cit>
             <cit type="abonacao">
               <quote>De quantos bebem a agua do Parnaso</quote>
-              <ref type="estrofe" cRef="1.82">(1.82)</ref>
+              <ref type="estrofe" cRef="1.32" subtype="corrigida">(1.82)</ref>
             </cit>
             <cit type="abonacao">
               <quote>De quantas qualidades via nela.” (1/99)</quote>
@@ -65294,7 +65294,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Os do quarto da prima se deitavam</quote>
-                <ref type="estrofe" cRef="6.88">(6.88)</ref>
+                <ref type="estrofe" cRef="6.38" subtype="corrigida">(6.88)</ref>
               </cit>
             </sense>
           </entry>
@@ -65319,7 +65319,7 @@
             <def>numero entre tres e cinco:</def>
             <cit type="abonacao">
               <quote>E, sopesando a lança quatro vezes</quote>
-              <ref type="estrofe" cRef="4.36">(4.36)</ref>
+              <ref type="estrofe" cRef="4.38" subtype="corrigida">(4.36)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Vem-se os quatro elementos trasladados</quote>
@@ -66262,7 +66262,7 @@
             <def>furioso; bravio:</def>
             <cit type="abonacao">
               <quote>Corre raivosa, e freme, e com bramidos</quote>
-              <ref type="estrofe" cRef="4.87">(4.87)</ref>
+              <ref type="estrofe" cRef="4.37" subtype="corrigida">(4.87)</ref>
             </cit>
           </sense>
         </entry>
@@ -67046,7 +67046,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Diz que na terra podes reformá-la</quote>
-              <ref type="estrofe" cRef="2.8">(2.8)</ref>
+              <ref type="estrofe" cRef="2.3" subtype="corrigida">(2.8)</ref>
             </cit>
           </sense>
         </entry>
@@ -67379,7 +67379,7 @@
             </cit>
             <cit type="abonacao">
               <quote>O regimento, em tudo obedecido</quote>
-              <ref type="estrofe" cRef="1.83">(1.83)</ref>
+              <ref type="estrofe" cRef="2.83" subtype="corrigida">(1.83)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Mas, se Ih'o regimento não consente</quote>
@@ -67663,7 +67663,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Que nesses fios de ouro reluzente</quote>
-              <ref type="estrofe" cRef="9.89">(9.89)</ref>
+              <ref type="estrofe" cRef="9.80" subtype="corrigida">(9.89)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E de metaes ornados reluzentes</quote>
@@ -67728,7 +67728,7 @@
             </cit>
             <cit type="abonacao">
               <quote>um Belém o remédio deste dano</quote>
-              <ref type="estrofe" cRef="10.2">(10.2)</ref>
+              <ref type="estrofe" cRef="10.12" subtype="corrigida">(10.2)</ref>
             </cit>
             <note>v. cantos (6.88); (10.11), (17).</note>
           </sense>
@@ -67949,7 +67949,7 @@
             <def>rio da Europa Central:</def>
             <cit type="abonacao">
               <quote>E outras varias nações, que o Reno Feto</quote>
-              <ref type="estrofe" cRef="3.10">(3.10)</ref>
+              <ref type="estrofe" cRef="3.11" subtype="corrigida">(3.10)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E do Garuna frio e Reno fundo</quote>
@@ -68207,7 +68207,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Raios de fogo irão representando</quote>
-              <ref type="estrofe" cRef="10.86">(10.86)</ref>
+              <ref type="estrofe" cRef="10.36" subtype="corrigida">(10.86)</ref>
             </cit>
           </sense>
         </entry>
@@ -68556,7 +68556,7 @@
             <def>replicar, retorquir:</def>
             <cit type="abonacao">
               <quote>Quando os deuses por ordem respondendo</quote>
-              <ref type="estrofe" cRef="1.80">(1.80)</ref>
+              <ref type="estrofe" cRef="1.30" subtype="corrigida">(1.80)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Respondeu o valeroso capitão</quote>
@@ -68860,7 +68860,7 @@
             <def>pensado, excogitado, considerado, lembrado:</def>
             <cit type="abonacao">
               <quote>Revolvidas as causas no conceito</quote>
-              <ref type="estrofe" cRef="3.80">(3.80)</ref>
+              <ref type="estrofe" cRef="3.30" subtype="corrigida">(3.80)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Despois de ter um pouco revolvido Na mente o largo mar que navegaram</quote>
@@ -68919,7 +68919,7 @@
             <def>apelido; aqui o de heróe português que venceu a castelhanos valentes que o desafiaram, reinando D. Afonso Il:</def>
             <cit type="abonacao">
               <quote>Que Gonçalo Ribeiro se nomea</quote>
-              <ref type="estrofe" cRef="8.97">(8.97)</ref>
+              <ref type="estrofe" cRef="8.27" subtype="corrigida">(8.97)</ref>
             </cit>
           </sense>
         </entry>
@@ -69655,7 +69655,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Quaes rompentes liões e bravos touros</quote>
-              <ref type="estrofe" cRef="10.14">(10.14)</ref>
+              <ref type="estrofe" cRef="10.147" subtype="corrigida">(10.14)</ref>
             </cit>
           </sense>
         </entry>
@@ -70055,7 +70055,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>De todo o Roxo mar mais florecia</quote>
-                <ref type="estrofe" cRef="9.8">(9.8)</ref>
+                <ref type="estrofe" cRef="9.3" subtype="corrigida">(9.8)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>ES Es OR “Com medo o Roxo mar fará amarello</quote>
@@ -70275,11 +70275,11 @@
             <def>rural, agreste, rude, grosseiro:</def>
             <cit type="abonacao">
               <quote>Co doce som das rusticas avenas</quote>
-              <ref type="estrofe" cRef="5.68">(5.68)</ref>
+              <ref type="estrofe" cRef="5.63" subtype="corrigida">(5.68)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Com que se cobre o rustico terreno</quote>
-              <ref type="estrofe" cRef="9.80">(9.80)</ref>
+              <ref type="estrofe" cRef="9.60" subtype="corrigida">(9.80)</ref>
             </cit>
           </sense>
         </entry>
@@ -70582,7 +70582,7 @@
             <def>oferecer á divindade um sacrifício:</def>
             <cit type="abonacao">
               <quote>Pois eu, responde, estou sacrificando</quote>
-              <ref type="estrofe" cRef="8.81">(8.81)</ref>
+              <ref type="estrofe" cRef="8.31" subtype="corrigida">(8.81)</ref>
             </cit>
           </sense>
         </entry>
@@ -70931,7 +70931,7 @@
             <def>dar salto, pular; desembarcar:</def>
             <cit type="abonacao">
               <quote>Da ancora o mar ferido encima salta</quote>
-              <ref type="estrofe" cRef="1.40">(1.40)</ref>
+              <ref type="estrofe" cRef="1.48" subtype="corrigida">(1.40)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Qualquer em terra salta, tam ligeiro</quote>
@@ -71055,7 +71055,7 @@
             </cit>
             <cit type="abonacao">
               <quote>- “Pera que o senhor salve, a si condena</quote>
-              <ref type="estrofe" cRef="7.14">(7.14)</ref>
+              <ref type="estrofe" cRef="8.14" subtype="corrigida">(7.14)</ref>
             </cit>
           </sense>
         </entry>
@@ -71144,7 +71144,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Samori, mais que todos digno e grande</quote>
-              <ref type="estrofe" cRef="1.86">(1.86)</ref>
+              <ref type="estrofe" cRef="7.36" subtype="corrigida">(1.86)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Estava o Samori no trajo e geito</quote>
@@ -71624,7 +71624,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Só porque a meu desejo satisfaça</quote>
-              <ref type="estrofe" cRef="7.87">(7.87)</ref>
+              <ref type="estrofe" cRef="2.87" subtype="corrigida">(7.87)</ref>
             </cit>
           </sense>
         </entry>
@@ -71961,7 +71961,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Cale-se de Alexandro e de Trajano</quote>
-                <ref type="estrofe" cRef="1.8">(1.8)</ref>
+                <ref type="estrofe" cRef="1.3" subtype="corrigida">(1.8)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Que se espalhe e se cante no universo</quote>
@@ -72032,7 +72032,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Era no seco tempo, que nas eiras</quote>
-              <ref type="estrofe" cRef="4.97">(4.97)</ref>
+              <ref type="estrofe" cRef="4.27" subtype="corrigida">(4.97)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Nas ondas velas pôs em sêco lenho</quote>
@@ -72176,7 +72176,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Tantas terras por ver segredos delas</quote>
-              <ref type="estrofe" cRef="5.33">(5.33)</ref>
+              <ref type="estrofe" cRef="5.23" subtype="corrigida">(5.33)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="5.17">(5.17)</ref>; <ref type="estrofe" cRef="5.38">(5.38)</ref>; <ref type="estrofe" cRef="5.42">(5.42)</ref>; <ref type="estrofe" cRef="9.86">(9.86)</ref>
             </xr>
@@ -72267,7 +72267,7 @@
               <def>porque, visto que:</def>
               <cit type="abonacao">
                 <quote>Segundo foi o engano descuberto</quote>
-                <ref type="estrofe" cRef="1.100">(1.100)</ref>
+                <ref type="estrofe" cRef="1.105" subtype="corrigida">(1.100)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Segundo estava mal apercebido</quote>
@@ -72412,7 +72412,7 @@
             </cit>
             <cit type="abonacao">
               <quote>De lá do seio arabico outras gentes</quote>
-              <ref type="estrofe" cRef="7.83">(7.83)</ref>
+              <ref type="estrofe" cRef="7.33" subtype="corrigida">(7.83)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Da mãi primeira co terreno seio</quote>
@@ -73192,7 +73192,7 @@
               <def>ao menos (afirmativa):</def>
               <cit type="abonacao">
                 <quote>Mova-vos já se quer riqueza tanta</quote>
-                <ref type="estrofe" cRef="7.13">(7.13)</ref>
+                <ref type="estrofe" cRef="7.11" subtype="corrigida">(7.13)</ref>
               </cit>
             </sense>
           </entry>
@@ -73407,7 +73407,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Todas tres d'um só olho se serviam</quote>
-              <ref type="estrofe" cRef="3.11">(3.11)</ref>
+              <ref type="estrofe" cRef="5.11" subtype="corrigida">(3.11)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Para servir-vos, braços às armas feito</quote>
@@ -73559,7 +73559,7 @@
             <def>numero ordinal, entre sexto e oitavo:</def>
             <cit type="abonacao">
               <quote>Que tomará a vez sétima, cantava</quote>
-              <ref type="estrofe" cRef="7.18">(7.18)</ref>
+              <ref type="estrofe" cRef="10.18" subtype="corrigida">(7.18)</ref>
             </cit>
           </sense>
         </entry>
@@ -74280,7 +74280,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Num só dia as injúrias de mil anos</quote>
-                <ref type="estrofe" cRef="10.59">(10.59)</ref>
+                <ref type="estrofe" cRef="10.57" subtype="corrigida">(10.59)</ref>
               </cit>
               <note>Mo cânios (LG) (DL) (OL) CID (TO) tara: COS LL) QB AG so TABS SO) A (100 24)7 038).</note>
             </sense>
@@ -74635,7 +74635,7 @@
             <def>tamanco; calçado plebêu:</def>
             <cit type="abonacao">
               <quote>Matéria é do coturno e não de sóco</quote>
-              <ref type="estrofe" cRef="10.7">(10.7)</ref>
+              <ref type="estrofe" cRef="10.8" subtype="corrigida">(10.7)</ref>
             </cit>
           </sense>
         </entry>
@@ -74735,7 +74735,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Donde a rica Sofala o ouro manda</quote>
-              <ref type="estrofe" cRef="5.78">(5.78)</ref>
+              <ref type="estrofe" cRef="5.73" subtype="corrigida">(5.78)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Combaterá em Sofala a fortaleza</quote>
@@ -75317,7 +75317,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Alguas-harpas e sonoras frautas,</quote>
-              <ref type="estrofe" cRef="9.34">(9.34)</ref>
+              <ref type="estrofe" cRef="9.64" subtype="corrigida">(9.34)</ref>
             </cit>
           </sense>
         </entry>
@@ -75491,7 +75491,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Os brutos animaes de toda sorte</quote>
-                <ref type="estrofe" cRef="10.129">(10.129)</ref>
+                <ref type="estrofe" cRef="10.127" subtype="corrigida">(10.129)</ref>
               </cit>
             </sense>
           </entry>
@@ -75858,7 +75858,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Ficaram desta súbita partida</quote>
-              <ref type="estrofe" cRef="2.38">(2.38)</ref>
+              <ref type="estrofe" cRef="2.33" subtype="corrigida">(2.38)</ref>
             </cit>
             <cit type="abonacao">
               <quote>De ua súbita luz e raio santo</quote>
@@ -76296,7 +76296,7 @@
             <def>nome dado a Plutão, rei dos Infernos:</def>
             <cit type="abonacao">
               <quote>Se lá no reino escuro de Sumano</quote>
-              <ref type="estrofe" cRef="4.83">(4.83)</ref>
+              <ref type="estrofe" cRef="4.33" subtype="corrigida">(4.83)</ref>
             </cit>
           </sense>
         </entry>
@@ -76743,7 +76743,7 @@
             <def>sustido, amparado, empenhado:</def>
             <cit type="abonacao">
               <quote>Porque tantas batalhas sostentadas</quote>
-              <ref type="estrofe" cRef="10.29">(10.29)</ref>
+              <ref type="estrofe" cRef="10.20" subtype="corrigida">(10.29)</ref>
             </cit>
           </sense>
         </entry>
@@ -76852,7 +76852,7 @@
             <def>defender-se:</def>
             <cit type="abonacao">
               <quote>Vereis a fortaleza sostentar-se</quote>
-              <ref type="estrofe" cRef="7.52">(7.52)</ref>
+              <ref type="estrofe" cRef="2.52" subtype="corrigida">(7.52)</ref>
             </cit>
           </sense>
         </entry>
@@ -77744,7 +77744,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Foi filho e companheiro do Tebano</quote>
-              <ref type="estrofe" cRef="8.8">(8.8)</ref>
+              <ref type="estrofe" cRef="8.3" subtype="corrigida">(8.8)</ref>
             </cit>
           </sense>
           <sense>
@@ -78490,7 +78490,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Já na terceira esfera recebida</quote>
-                <ref type="estrofe" cRef="2.89">(2.89)</ref>
+                <ref type="estrofe" cRef="2.33" subtype="corrigida">(2.89)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Terceira monarquia, e sojugavam</quote>
@@ -78839,7 +78839,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Trazido lá do atlantico tesouro</quote>
-              <ref type="estrofe" cRef="10.8">(10.8)</ref>
+              <ref type="estrofe" cRef="10.3" subtype="corrigida">(10.8)</ref>
             </cit>
           </sense>
         </entry>
@@ -79182,7 +79182,7 @@
             <def>relativo a Tingitania:</def>
             <cit type="abonacao">
               <quote>Que mostraram na terra tingitana</quote>
-              <ref type="estrofe" cRef="1.83">(1.83)</ref>
+              <ref type="estrofe" cRef="1.33" subtype="corrigida">(1.83)</ref>
             </cit>
           </sense>
         </entry>
@@ -79202,7 +79202,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Com outro que de tinta azul se tinge</quote>
-              <ref type="estrofe" cRef="5.70">(5.70)</ref>
+              <ref type="estrofe" cRef="5.76" subtype="corrigida">(5.70)</ref>
             </cit>
             <cit type="abonacao">
               <quote>O Gama, que ali mostra a vária tinta</quote>
@@ -79223,7 +79223,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Lá no mar de Melinde em sangue tinto</quote>
-              <ref type="estrofe" cRef="10.89">(10.89)</ref>
+              <ref type="estrofe" cRef="10.39" subtype="corrigida">(10.89)</ref>
             </cit>
           </sense>
         </entry>
@@ -80312,7 +80312,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Torvado um pouco está, mas não medroso</quote>
-              <ref type="estrofe" cRef="4.84">(4.84)</ref>
+              <ref type="estrofe" cRef="4.34" subtype="corrigida">(4.84)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Com fronte não torvada, mas serena</quote>
@@ -80522,7 +80522,7 @@
             </cit>
             <cit type="abonacao">
               <quote>No fim de tantos casos trabalhosos</quote>
-              <ref type="estrofe" cRef="3.82">(3.82)</ref>
+              <ref type="estrofe" cRef="6.82" subtype="corrigida">(3.82)</ref>
             </cit>
           </sense>
         </entry>
@@ -80571,7 +80571,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Gregos, Traces, Armênios, Georgianos</quote>
-              <ref type="estrofe" cRef="1.13">(1.13)</ref>
+              <ref type="estrofe" cRef="7.13" subtype="corrigida">(1.13)</ref>
             </cit>
           </sense>
         </entry>
@@ -81200,7 +81200,7 @@
             <pb n="585" facs="https://archive.org/details/dicionariodoslus00peix/page/n588/mode/1up"/>
             <cit type="abonacao">
               <quote>A receber de nós tributos grandes</quote>
-              <ref type="estrofe" cRef="4.78">(4.78)</ref>
+              <ref type="estrofe" cRef="4.73" subtype="corrigida">(4.78)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Preceitos de Alcorão: (duro tributo)</quote>
@@ -81245,7 +81245,7 @@
             <def>relativo á Trindade; á Santíssima Trindade:</def>
             <cit type="abonacao">
               <quote>Orando invoca a suma e trina essencia?</quote>
-              <ref type="estrofe" cRef="8.20">(8.20)</ref>
+              <ref type="estrofe" cRef="8.30" subtype="corrigida">(8.20)</ref>
             </cit>
           </sense>
         </entry>
@@ -81320,7 +81320,7 @@
             <def>deus fabuloso, filho de Neptuno e Anfitrite; nome genérico de certas divindades marinhas:</def>
             <cit type="abonacao">
               <quote>Nos hombros de um Tristão, com gesto aceso</quote>
-              <ref type="estrofe" cRef="2.91">(2.91)</ref>
+              <ref type="estrofe" cRef="2.21" subtype="corrigida">(2.91)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Tritão, que chame os deuses da agua fria</quote>
@@ -81723,11 +81723,11 @@
             </cit>
             <cit type="abonacao">
               <quote>Já dão sinal, e o som da tudba impele</quote>
-              <ref type="estrofe" cRef="6.69">(6.69)</ref>
+              <ref type="estrofe" cRef="6.63" subtype="corrigida">(6.69)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que celebrando vá com tudba clara</quote>
-              <ref type="estrofe" cRef="9.43">(9.43)</ref>
+              <ref type="estrofe" cRef="9.45" subtype="corrigida">(9.43)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Cr</quote>
@@ -81788,7 +81788,7 @@
             <def>cheio, inchado; vaidoso, arrogante:</def>
             <cit type="abonacao">
               <quote>De Ceita a Maura tumida vaidade</quote>
-              <ref type="estrofe" cRef="8.87">(8.87)</ref>
+              <ref type="estrofe" cRef="8.37" subtype="corrigida">(8.87)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Abaixando-lhe a tumida ousadia</quote>
@@ -81824,7 +81824,7 @@
             <def>tumultuoso, agitado:</def>
             <cit type="abonacao">
               <quote>Vai-te, alma, em paz de guerra turbulenta</quote>
-              <ref type="estrofe" cRef="10.82">(10.82)</ref>
+              <ref type="estrofe" cRef="10.32" subtype="corrigida">(10.82)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E do Orionte o gesto turbulento?</quote>
@@ -81928,7 +81928,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Do Douro e Guadiana o campo ufano</quote>
-              <ref type="estrofe" cRef="8.8">(8.8)</ref>
+              <ref type="estrofe" cRef="8.3" subtype="corrigida">(8.8)</ref>
             </cit>
           </sense>
         </entry>
@@ -82040,11 +82040,11 @@
               <def>uns, as, algum, certo, qualquer:</def>
               <cit type="abonacao">
                 <quote>Por estes vos darei um Nuno fero</quote>
-                <ref type="estrofe" cRef="1.2">(1.2)</ref>
+                <ref type="estrofe" cRef="1.12" subtype="corrigida">(1.2)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Um Egas eum dom Fuas (que de Homero)</quote>
-                <ref type="estrofe" cRef="1.2">(1.2)</ref>
+                <ref type="estrofe" cRef="1.12" subtype="corrigida">(1.2)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>Tendes em mi um novo engenho ardente</quote>
@@ -82083,7 +82083,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Na sentença um do outro diferia</quote>
-                <ref type="estrofe" cRef="1.80">(1.80)</ref>
+                <ref type="estrofe" cRef="1.30" subtype="corrigida">(1.80)</ref>
               </cit>
             </sense>
           </entry>
@@ -82335,7 +82335,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Por observar a usada preminencia</quote>
-              <ref type="estrofe" cRef="2.81">(2.81)</ref>
+              <ref type="estrofe" cRef="2.87" subtype="corrigida">(2.81)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Trabalhos nunca usados me inventaram</quote>
@@ -83062,7 +83062,7 @@
             <def>recipiente, receptáculo, vasilha; figuradamente, lem-. brança ou esquecimento que recebe para conservar ou perder: cf. “vas electionis”, “vasa iniquitatis”:</def>
             <cit type="abonacao">
               <quote>Seu tão celebre nome em negro vaso</quote>
-              <ref type="estrofe" cRef="1.82">(1.82)</ref>
+              <ref type="estrofe" cRef="1.32" subtype="corrigida">(1.82)</ref>
             </cit>
             <cit type="abonacao">
               <quote>linchem vasos de vidros; e do que deitam</quote>
@@ -83352,7 +83352,7 @@
             <def>nome pró pri io: Fernão Veloso, confiado, alent: e fol- Ro gazão cavalheiro português, embarcado com Vasco da Gama:</def>
             <cit type="abonacao">
               <quote>Fernão Velloso a ir ver da terra o trato</quote>
-              <ref type="estrofe" cRef="5.80">(5.80)</ref>
+              <ref type="estrofe" cRef="5.30" subtype="corrigida">(5.80)</ref>
             </cit>
             <cit type="abonacao">
               <quote>EH Velloso no braço confiado</quote>
@@ -83390,7 +83390,7 @@
               <def>o que venceu, sujeito, victorioso: ' ; Er</def>
               <cit type="abonacao">
                 <quote>Por vencedor da India ser cantado</quote>
-                <ref type="estrofe" cRef="1.82">(1.82)</ref>
+                <ref type="estrofe" cRef="1.32" subtype="corrigida">(1.82)</ref>
               </cit>
               <cit type="abonacao">
                 <quote>De vencedores asperos e ousados</quote>
@@ -83431,7 +83431,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Já vencedor te vissem, não te espante</quote>
-                <ref type="estrofe" cRef="3.79">(3.79)</ref>
+                <ref type="estrofe" cRef="3.73" subtype="corrigida">(3.79)</ref>
               </cit>
               <pb n="599" facs="https://archive.org/details/dicionariodoslus00peix/page/n602/mode/1up"/>
               <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="6.59">(6.59)</ref>; <ref type="estrofe" cRef="6.66">(6.66)</ref>; <ref type="estrofe" cRef="7.1">(7.1)</ref>; <ref type="estrofe" cRef="8.13">(8.13)</ref>; <ref type="estrofe" cRef="10.148">(10.148)</ref>
@@ -83451,7 +83451,7 @@
             </cit>
             <cit type="abonacao">
               <quote>O capitão venceu romano injusto</quote>
-              <ref type="estrofe" cRef="2.58">(2.58)</ref>
+              <ref type="estrofe" cRef="2.53" subtype="corrigida">(2.58)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Dos que vencem corôa verdadeira</quote>
@@ -83523,7 +83523,7 @@
             <def>trocar por dinheiro, ceder por certo preço:</def>
             <cit type="abonacao">
               <quote>Que pela especiaria troque e venda</quote>
-              <ref type="estrofe" cRef="8.17">(8.17)</ref>
+              <ref type="estrofe" cRef="8.77" subtype="corrigida">(8.17)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Pera que de vagar se troque e venda</quote>
@@ -83579,15 +83579,15 @@
             </cit>
             <cit type="abonacao">
               <quote>Inventará traições e vãos venenos</quote>
-              <ref type="estrofe" cRef="8.17">(8.17)</ref>
+              <ref type="estrofe" cRef="10.17" subtype="corrigida">(8.17)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Lavrando nele o fervido veneno</quote>
-              <ref type="estrofe" cRef="8.57">(8.57)</ref>
+              <ref type="estrofe" cRef="8.51" subtype="corrigida">(8.57)</ref>
             </cit>
             <cit type="abonacao">
               <quote>a “Que o veneno espalhado pelas veas</quote>
-              <ref type="estrofe" cRef="9.83">(9.83)</ref>
+              <ref type="estrofe" cRef="9.33" subtype="corrigida">(9.83)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E</quote>
@@ -83840,7 +83840,7 @@
             <def>deusa da beleza e do amor, que protege os Portugueses, como na “kneida” a Enéas, tronco dos Latinos:</def>
             <cit type="abonacao">
               <quote>Sustentava contra ele Venus della!</quote>
-              <ref type="estrofe" cRef="1.83">(1.83)</ref>
+              <ref type="estrofe" cRef="1.33" subtype="corrigida">(1.83)</ref>
             </cit>
             <cit type="abonacao">
               <quote>E logo à linda Venus se entregavam</quote>
@@ -84044,7 +84044,7 @@
             <def>plantas verdes; mocidade, frescura;</def>
             <cit type="abonacao">
               <quote>Tal está o cavaleiro, que qa verdura</quote>
-              <ref type="estrofe" cRef="4.85">(4.85)</ref>
+              <ref type="estrofe" cRef="4.35" subtype="corrigida">(4.85)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Do cume que à verdura tem viçosa</quote>
@@ -84257,7 +84257,7 @@
               </cit>
               <cit type="abonacao">
                 <quote>Por tomar os vestidos que tem Tora</quote>
-                <ref type="estrofe" cRef="9.18">(9.18)</ref>
+                <ref type="estrofe" cRef="9.73" subtype="corrigida">(9.18)</ref>
               </cit>
             </sense>
           </entry>
@@ -84289,7 +84289,7 @@
             <def>cobrir com véste; revestir, adornar, enfeitar:</def>
             <cit type="abonacao">
               <quote>Onde, vestindo a forma e o gesto humano)</quote>
-              <ref type="estrofe" cRef="1.79">(1.79)</ref>
+              <ref type="estrofe" cRef="1.77" subtype="corrigida">(1.79)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Se alegra e veste ali do animal de Helle</quote>
@@ -84336,7 +84336,7 @@
             </cit>
             <cit type="abonacao">
               <quote>FODE dourado estende, e os + capadoces</quote>
-              <ref type="estrofe" cRef="3.12">(3.12)</ref>
+              <ref type="estrofe" cRef="3.72" subtype="corrigida">(3.12)</ref>
             </cit>
           </sense>
         </entry>
@@ -84361,7 +84361,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Já perdido ua vez, que a propria morte</quote>
-              <ref type="estrofe" cRef="3.107">(3.107)</ref>
+              <ref type="estrofe" cRef="3.101" subtype="corrigida">(3.107)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Fazem mil vezes feitos sublimados</quote>
@@ -84451,7 +84451,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Espantado ficou da gram viagem</quote>
-              <ref type="estrofe" cRef="7.28">(7.28)</ref>
+              <ref type="estrofe" cRef="7.26" subtype="corrigida">(7.28)</ref>
             </cit>
           </sense>
           <sense>
@@ -84520,7 +84520,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Com jejuns, disciplina, pelos vícios</quote>
-              <ref type="estrofe" cRef="10.115">(10.115)</ref>
+              <ref type="estrofe" cRef="10.150" subtype="corrigida">(10.115)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="9.93">(9.93)</ref>
             </xr>
@@ -84792,7 +84792,7 @@
             <def>acto ou efeito de vingar; desforra, castigo:</def>
             <cit type="abonacao">
               <quote>H vendo sem vingança tanto dano!</quote>
-              <ref type="estrofe" cRef="1.98">(1.98)</ref>
+              <ref type="estrofe" cRef="1.93" subtype="corrigida">(1.98)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Contra Arronches que toma por vingança</quote>
@@ -84804,7 +84804,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Quem o gerou, vingança já lhe ordena</quote>
-              <ref type="estrofe" cRef="10.82">(10.82)</ref>
+              <ref type="estrofe" cRef="10.32" subtype="corrigida">(10.82)</ref>
             </cit>
           </sense>
           <sense>
@@ -84840,7 +84840,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Se pretendes, rei alto, de vingar-te</quote>
-              <ref type="estrofe" cRef="3.88">(3.88)</ref>
+              <ref type="estrofe" cRef="3.38" subtype="corrigida">(3.88)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Que com castigo igual vos não vingueis</quote>
@@ -85270,7 +85270,7 @@
             </cit>
             <cit type="abonacao">
               <quote>A vitória trazia e presa rica</quote>
-              <ref type="estrofe" cRef="2.58">(2.58)</ref>
+              <ref type="estrofe" cRef="2.53" subtype="corrigida">(2.58)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Não vence; que a vitória verdadeira SE E" saber ter justiça nua e inteira</quote>
@@ -85312,7 +85312,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Sendo dina de infames vitupérios</quote>
-              <ref type="estrofe" cRef="4.66">(4.66)</ref>
+              <ref type="estrofe" cRef="4.96" subtype="corrigida">(4.66)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="3.137">(3.137)</ref>; <ref type="estrofe" cRef="10.58">(10.58)</ref>; <ref type="estrofe" cRef="10.93">(10.93)</ref>
             </xr>
@@ -85496,7 +85496,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Voar co pensamento a toda a parte</quote>
-              <ref type="estrofe" cRef="8.8">(8.8)</ref>
+              <ref type="estrofe" cRef="8.89" subtype="corrigida">(8.8)</ref>
             </cit>
             <xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="3.23">(3.23)</ref>; <ref type="estrofe" cRef="3.61">(3.61)</ref>; <ref type="estrofe" cRef="3.124">(3.124)</ref>; <ref type="estrofe" cRef="3.94">(3.94)</ref>; <ref type="estrofe" cRef="6.64">(6.64)</ref>; <ref type="estrofe" cRef="6.92">(6.92)</ref>; <ref type="estrofe" cRef="6.32">(6.32)</ref>; <ref type="estrofe" cRef="6.44">(6.44)</ref>; <ref type="estrofe" cRef="6.62">(6.62)</ref>; <ref type="estrofe" cRef="10.16">(10.16)</ref>
               <note type="ocr">V. cantos (3:23), (61), (124) (5024), (94); (6.64), (92); (9.0); (32), (44)50 (62)52-(10.16),05017), (1H9):</note>
@@ -85822,7 +85822,7 @@
             <def>deus fabuloso, que fabricava os raios para o tonante Júpiter; marido da infiel Venus:</def>
             <cit type="abonacao">
               <quote>Que vibra os feros raios de Vulcano</quote>
-              <ref type="estrofe" cRef="1.29">(1.29)</ref>
+              <ref type="estrofe" cRef="1.22" subtype="corrigida">(1.29)</ref>
             </cit>
             <cit type="abonacao">
               <quote>Porem aos de Vulcano não consente</quote>
@@ -85880,7 +85880,7 @@
             </cit>
             <cit type="abonacao">
               <quote>Co vulto alegre, qual do céu sobido</quote>
-              <ref type="estrofe" cRef="2.49">(2.49)</ref>
+              <ref type="estrofe" cRef="2.42" subtype="corrigida">(2.49)</ref>
             </cit>
             <cit type="abonacao">
               <quote>- “De um vulto de Medusa propriamente</quote>

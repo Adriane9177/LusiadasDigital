@@ -338,6 +338,7 @@ def processar(hocr):
             limpo = limpar_inicio(t)
             if dx < -90 and INICIAL.match(limpo) and not VER.match(limpo):
                 atual = Verbete(t, pagina, folha_n, l["conf"])
+                atual.altura = round(y0 / folhas[folha_n]["bbox"][3], 4)
                 verbetes.append(atual)
                 nota_aberta = False
                 continue
@@ -526,6 +527,7 @@ def main():
 
     verbetes = reincorporar_falsos(verbetes)
     usados = {}
+    posicoes = {}  # xml_id -> [página, folha, altura na página (0 = topo)]
     inicio_letra = dict(letras)
     div = None
     linhas_csv = []
@@ -553,6 +555,7 @@ def main():
             k += 1
             xml_id = f"{base}-{k}"
         usados[xml_id] = True
+        posicoes[xml_id] = [v.pagina, v.folha, getattr(v, "altura", 0.5)]
         entry, ocorr = montar_entry(v, xml_id)
         div.append(entry)
         # última página em que o verbete termina
@@ -580,6 +583,10 @@ def main():
     saida = AQUI.parent / "dicionarioPeixotoPinto.xml"
     corpo = etree.tostring(raiz, encoding="unicode")
     saida.write_text('<?xml version="1.0" encoding="UTF-8"?>\n' + corpo + "\n", encoding="utf-8")
+
+    import json
+    (AQUI / "posicoes_verbetes.json").write_text(
+        json.dumps(posicoes, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     with open(AQUI / "revisao_verbetes.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
