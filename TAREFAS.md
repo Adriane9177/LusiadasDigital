@@ -61,6 +61,15 @@ fica como alternativa local.
   - palavra omitida;
   - remover (erro de OCR);
   - dúvida (explicar no comentário).
+- **Verbetes fundidos** (só no site de revisão): às vezes o OCR juntou dois
+  verbetes num só. Por exemplo, "Acusar" ficou dentro de "Acumular", e a
+  abonação de "acusar" parece ser de "acumular". Na tela da citação, escolha
+  "Dois ou mais verbetes lidos como um só" e escreva a entrada que ficou
+  junto ("Acusar"), como aparece na definição. A decisão vai para
+  `correcoes_verbetes.csv`. Ao enviar as correções, `correcoes.py` separa o
+  verbete a partir dessa palavra: ela e o que vem depois viram um verbete
+  novo. Com três verbetes fundidos, registre as duas entradas que ficaram
+  juntas.
 - **Registrar:** `python -I LusiadasTextos/dicionario/planilha_citacoes.py registrar`.
   As decisões vão para `correcoes_citacoes.csv` (versionado). O comando refaz
   o dicionário, os vínculos e a planilha, que passa a mostrar só o que falta.

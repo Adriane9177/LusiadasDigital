@@ -502,3 +502,27 @@ class ExportarDicionarioTests(DicionarioBase):
         # repetir não muda nada (as correções são idempotentes)
         subprocess.run([sys.executable, "-I", str(pasta / "correcoes.py")], check=True, capture_output=True)
         self.assertEqual(dic, (self.textos / "dicionarioPeixotoPinto.xml").read_text(encoding="utf-8"))
+
+    def test_verbetes_fundidos(self):
+        pasta = self.textos / "dicionario"
+        c = self.tarefa("citacao", dados__estrofe_citada="2.5")
+        r = self.client.get(reverse("revisao:tarefa", args=[c.pk]))
+        self.assertContains(r, "Dois ou mais verbetes lidos como um só")
+        self.assertContains(r, 'class="lista-opcoes"')
+        # a entrada precisa estar na definição do verbete
+        self.assertEqual(self.decidir(c, decisao="verbetes fundidos", entrada_fundida="Xyz").status_code, 400)
+        self.assertEqual(self.decidir(c, decisao="verbetes fundidos", entrada_fundida="").status_code, 400)
+        self.decidir(c, decisao="verbetes fundidos", entrada_fundida=" Abundancia ", valor="7.62")
+        self.assertEqual((c.situacao, c.valor), ("feita", "Abundancia"))
+        self.assertEqual(exportar(pasta), {"citacao": 1, "homografo": 0})
+        self.assertIn("abastanca,Abundancia,",
+                      (pasta / "correcoes_verbetes.csv").read_text(encoding="utf-8"))
+        self.assertNotIn("2.5", (pasta / "correcoes_citacoes.csv").read_text(encoding="utf-8"))
+        subprocess.run([sys.executable, "-I", str(pasta / "correcoes.py")], check=True, capture_output=True)
+        dic = (self.textos / "dicionarioPeixotoPinto.xml").read_text(encoding="utf-8")
+        antigo, novo = dic.split('<entry xml:id="abundancia">')
+        self.assertNotIn("Outra abastança", antigo.split('xml:id="abastanca"')[1])
+        self.assertIn("<orth>Abundancia</orth>", novo.split("</entry>")[0])
+        self.assertIn("Outra abastança", novo.split("</entry>")[0])
+        subprocess.run([sys.executable, "-I", str(pasta / "correcoes.py")], check=True, capture_output=True)
+        self.assertEqual(dic, (self.textos / "dicionarioPeixotoPinto.xml").read_text(encoding="utf-8"))

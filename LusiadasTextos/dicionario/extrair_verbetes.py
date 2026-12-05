@@ -573,7 +573,12 @@ def main():
                                " | ".join(v.problemas)])
 
     agrupar_homografos(body)
-    from correcoes import aplicar_citacoes  # decisões da revisão humana
+    from correcoes import aplicar_citacoes, aplicar_separacoes  # decisões da revisão humana
+    separadas, nao_separadas = aplicar_separacoes(raiz)
+    if separadas or nao_separadas:
+        print(f"verbetes separados: {separadas}; {len(nao_separadas)} não encontrados")
+        for r in nao_separadas:
+            print("   não separado:", r["verbete"], "/", r["entrada_fundida"])
     aplicadas, perdidas = aplicar_citacoes(raiz)
     if aplicadas or perdidas:
         print(f"correções de citações: {aplicadas} aplicadas; {len(perdidas)} não encontradas no XML")

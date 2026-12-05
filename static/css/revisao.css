@@ -48,8 +48,11 @@ textarea.alterado { border-color: var(--cor-dif-linha); background: var(--cor-re
 .secoes a[aria-current] { text-decoration: underline; text-underline-offset: .3rem; }
 .opcoes { border: 1px solid var(--cor-borda); border-radius: 4px; padding: .5rem .8rem; margin: .8rem 0; }
 .opcoes legend { font-weight: bold; padding: 0 .3rem; }
-.opcao { display: flex; gap: .6rem; align-items: flex-start; padding: .45rem .3rem; border-bottom: 1px solid var(--cor-borda); font-size: .95rem; color: inherit; cursor: pointer; }
-.opcao:last-child { border-bottom: 0; }
+.lista-opcoes { list-style: none; margin: 0; padding: 0; }
+.lista-opcoes li { border-bottom: 1px solid var(--cor-borda); }
+.lista-opcoes li:last-child { border-bottom: 0; }
+.opcao { display: flex; gap: .6rem; align-items: flex-start; padding: .45rem .3rem; font-size: .95rem; color: inherit; cursor: pointer; }
+.opcao br { display: none; }
 .opcao:has(input:checked) { background: var(--cor-realce); }
 .opcao input[type=radio] { margin-top: .3rem; }
 .opcao .definicao, .opcao .exemplo { display: block; }

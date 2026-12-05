@@ -17,6 +17,14 @@ correcoes_citacoes.csv — uma linha por citação "(canto.estrofe)" revisada:
     remover (erro de OCR)               -> sem @cRef, @subtype="removida"
     dúvida                              -> nada muda
 
+correcoes_verbetes.csv — verbetes que o OCR juntou num só (o seguinte foi lido
+    como continuação do anterior):
+    verbete, entrada_fundida, comentario
+
+    O verbete é dividido onde a entrada fundida aparece na definição (ex.: em
+    "acumular", a acepção "— Acusar, imputar;" e o que vem depois viram o
+    verbete "Acusar"). Aplicado antes das citações.
+
 correcoes_homografos.csv — uma linha por palavra do poema revisada:
     w_id, forma, decisao, verbete, comentario
 
@@ -26,6 +34,7 @@ correcoes_homografos.csv — uma linha por palavra do poema revisada:
 """
 import csv
 import re
+import unicodedata
 from pathlib import Path
 
 from lxml import etree
@@ -35,6 +44,11 @@ CITACOES = AQUI / "correcoes_citacoes.csv"
 HOMOGRAFOS = AQUI / "correcoes_homografos.csv"
 CAMPOS = ["verbete", "estrofe_citada", "abonacao", "decisao", "estrofe_correta", "comentario"]
 CAMPOS_HOM = ["w_id", "forma", "decisao", "verbete", "comentario"]
+SEPARACOES = AQUI / "correcoes_verbetes.csv"
+CAMPOS_SEP = ["verbete", "entrada_fundida", "comentario"]
+# decisão do site que não vai para correcoes_citacoes.csv, e sim para
+# correcoes_verbetes.csv (a citação fica certa ao separar os verbetes)
+VERBETES_FUNDIDOS = "verbetes fundidos"
 
 DECISOES = ["aceitar sugestão", "corrigir estrofe", "referência certa", "variante textual",
             "palavra omitida", "remover (erro de OCR)", "dúvida"]
@@ -89,6 +103,101 @@ def ler_homografos(caminho=HOMOGRAFOS):
 
 def gravar_homografos(registros, caminho=HOMOGRAFOS):
     _gravar(caminho, CAMPOS_HOM, registros, lambda r: _ordem_w(r["w_id"]))
+
+
+def ler_separacoes(caminho=SEPARACOES):
+    return _ler(caminho, CAMPOS_SEP, lambda r: (r["verbete"], _normal(r["entrada_fundida"]).strip()))
+
+
+def gravar_separacoes(registros, caminho=SEPARACOES):
+    _gravar(caminho, CAMPOS_SEP, registros, lambda r: (r["verbete"], r["entrada_fundida"]))
+
+
+def _normal(texto):
+    """Minúsculas sem acentos, com o mesmo comprimento (posições valem no original)."""
+    return "".join(unicodedata.normalize("NFD", c)[0].lower() for c in texto)
+
+
+def ident(texto):
+    return re.sub(r"[^a-z0-9]+", "-", _normal(texto)).strip("-") or "x"
+
+
+def acha_entrada(texto, entrada, maiuscula=False):
+    """(início, fim) da entrada fundida no texto, como palavra inteira, ou None.
+    Com maiuscula=True, só a que começa com maiúscula, como as entradas impressas."""
+    for m in re.finditer(r"(?<!\w)" + re.escape(_normal(entrada).strip()) + r"(?!\w)", _normal(texto)):
+        if not maiuscula or texto[m.start()].isupper():
+            return m.span()
+    return None
+
+
+def aplicar_separacoes(raiz, caminho=SEPARACOES):
+    """Separa os verbetes que o OCR juntou (pode ser repetido).
+
+    Devolve (aplicadas, [registros não aplicados])."""
+    registros = ler_separacoes(caminho)
+    if not registros:
+        return 0, []
+    t = lambda n: f"{{{TEI}}}{n}"  # noqa: E731
+    entradas = {e.get(XML_ID): e for e in raiz.iter(t("entry"))}
+    usados = {el.get(XML_ID) for el in raiz.iter(etree.Element) if el.get(XML_ID)}
+    aplicadas, perdidas, pendentes = 0, [], []
+    for r in registros.values():
+        entry, nome = entradas.get(r["verbete"]), r["entrada_fundida"].strip()
+        if entry is None or not nome:
+            perdidas.append(r)
+            continue
+        depois = entry.getparent() if entry.getparent().tag == t("superEntry") else entry
+        if any(_normal(e.findtext(f"{t('form')}/{t('orth')}") or "") == _normal(nome)
+               for e in list(depois.itersiblings(t("entry")))[:5]):
+            aplicadas += 1  # já separado numa execução anterior
+            continue
+        # de preferência a ocorrência com maiúscula (a minúscula pode ser sinônimo)
+        achado = next(((i, j, s, d, pos) for maiuscula in (True, False)
+                       for i, s in enumerate(entry.iterfind(t("sense")))
+                       for j, d in enumerate(s.iterfind(t("def")))
+                       for pos in [acha_entrada(d.text or "", nome, maiuscula)] if pos), None)
+        if achado is None:
+            perdidas.append(r)
+            continue
+        pendentes.append((entry, depois, nome, achado))
+    # de trás para a frente: com três verbetes fundidos (A, B, C), separa C e
+    # depois B, que fica entre A e C
+    pendentes.sort(key=lambda p: (p[3][0], p[3][1], p[3][4][0]), reverse=True)
+    for entry, depois, nome, (_, _, sense, d, (ini, fim)) in pendentes:
+        antes = (d.text or "")[:ini].rstrip(" “\"'—–-")
+        resto = (d.text or "")[fim:].lstrip(" ,;:.”\"'—–-")
+        novo_id, k = ident(nome), 1
+        while novo_id in usados:
+            k += 1
+            novo_id = f"{ident(nome)}-{k}"
+        usados.add(novo_id)
+        nova = depois.makeelement(t("entry"))
+        nova.set(XML_ID, novo_id)
+        if entry.get("cert"):
+            nova.set("cert", entry.get("cert"))
+        form = etree.SubElement(nova, t("form"), type="lemma")
+        etree.SubElement(form, t("orth")).text = nome
+        if re.search(r"\w", antes):
+            # a acepção começa no meio da definição: o que vem depois dela muda de verbete
+            d.text = antes
+            nova_sense = etree.SubElement(nova, t("sense"))
+            if resto:
+                etree.SubElement(nova_sense, t("def")).text = resto
+            for el in list(d.itersiblings()):
+                nova_sense.append(el)
+            mover = list(sense.itersiblings())
+        else:
+            if resto:
+                d.text = resto
+            else:
+                sense.remove(d)
+            mover = [sense, *sense.itersiblings()]
+        for el in mover:
+            nova.append(el)
+        depois.addnext(nova)
+        aplicadas += 1
+    return aplicadas, perdidas
 
 
 def valida_estrofe(s):
@@ -147,15 +256,21 @@ def aplicar_citacoes_no_arquivo(dicionario, caminho=CITACOES):
     """Aplica as correções direto no XML do dicionário, sem refazer a extração
     (que exige o OCR). Usado pelo site de revisão ao enviar as decisões."""
     arvore = etree.parse(str(dicionario))
+    separadas = aplicar_separacoes(arvore.getroot())
     resultado = aplicar_citacoes(arvore.getroot(), caminho)
+    etree.indent(arvore.getroot(), space="  ")
     cabeca = Path(dicionario).read_text(encoding="utf-8").split("<TEI", 1)[0]
     corpo = etree.tostring(arvore.getroot(), encoding="unicode")
     Path(dicionario).write_text(cabeca + corpo + "\n", encoding="utf-8")
-    return resultado
+    return separadas, resultado
 
 
 if __name__ == "__main__":
     # python -I LusiadasTextos/dicionario/correcoes.py
-    # aplica correcoes_citacoes.csv direto em dicionarioPeixotoPinto.xml
-    feitas, perdidas = aplicar_citacoes_no_arquivo(AQUI.parent / "dicionarioPeixotoPinto.xml")
+    # aplica correcoes_verbetes.csv e correcoes_citacoes.csv direto em dicionarioPeixotoPinto.xml
+    (separadas, nao_separadas), (feitas, perdidas) = aplicar_citacoes_no_arquivo(
+        AQUI.parent / "dicionarioPeixotoPinto.xml")
+    print(f"verbetes separados: {separadas}; {len(nao_separadas)} não encontrados")
+    for r in nao_separadas:
+        print("   não separado:", r["verbete"], "/", r["entrada_fundida"])
     print(f"correções de citações: {feitas} aplicadas; {len(perdidas)} não encontradas no XML")
