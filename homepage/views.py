@@ -1,6 +1,6 @@
 from django.shortcuts import render
 from django.db.models import Max
-from django.http import Http404, JsonResponse
+from django.http import FileResponse, Http404, JsonResponse
 from django.conf import settings
 from lxml import etree
 import os
@@ -16,6 +16,15 @@ def sobre(request):
 
 def autor(request):
     return render(request, "autor.html")
+
+def canto_interativo(request):
+    caminho = settings.BASE_DIR / "prototipos" / "edicao-modernizada" / "index.html"
+    try:
+        arquivo = caminho.open("rb")
+    except FileNotFoundError as erro:
+        raise Http404("Protótipo do Canto I indisponível.") from erro
+
+    return FileResponse(arquivo, content_type="text/html; charset=utf-8")
 
 def pretextuais(request):
     """

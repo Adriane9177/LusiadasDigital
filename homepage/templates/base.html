@@ -26,6 +26,12 @@
   <div class="topo-leitura">
     {% include "poema/partials/navegacao_paginas.html" with posicao="topo" %}
 
+    {% if canto == 1 %}
+      {% if esq == "modernizado" or dir == "modernizado" %}
+        <a href="{% url 'canto_interativo' %}">Canto I interativo</a>
+      {% endif %}
+    {% endif %}
+
     {% if tem_texto %}
     <div class="ferramentas-leitura">
       <div class="tamanho-letra" role="group" aria-label="Tamanho da letra">

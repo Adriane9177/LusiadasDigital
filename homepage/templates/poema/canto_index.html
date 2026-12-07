@@ -6,6 +6,11 @@ canto|romano }}{% endblock %} {% block conteudo %}
 <p>
   <a href="{% url 'canto' canto %}">Abrir leitura em colunas</a>
 </p>
+{% if canto == 1 %}
+<p>
+  <a href="{% url 'canto_interativo' %}">Canto I interativo</a>
+</p>
+{% endif %}
 
 <div class="grid-miniaturas">
   {% for pagina in paginas %}
