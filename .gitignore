@@ -34,3 +34,6 @@ Thumbs.db
 imagens/
 # Arquivos enviados / copiados pelo importar_tudo (fac-símile)
 media/
+
+# OCR do Dicionário de Peixoto e Pinto (24 MB; extrair_verbetes.py baixa do Internet Archive)
+LusiadasTextos/dicionario/fonte/*_hocr.html

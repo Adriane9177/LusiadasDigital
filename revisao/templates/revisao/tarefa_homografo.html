@@ -1,0 +1,54 @@
+{% extends "revisao/base.html" %}
+{% block conteudo %}
+<div class="cabecalho">
+  <h1>“{{ d.forma }}”, canto {{ t.canto }}, verso {{ d.local }}</h1>
+  <span class="etiqueta">{{ t.get_situacao_display }}{% if t.revisor %} ({{ t.revisor }}){% endif %}</span>
+  {% if d.pos %}<span class="etiqueta" title="Classe e lema atribuídos automaticamente (spaCy): só uma pista">spaCy: {{ d.pos }} · {{ d.lema }}</span>{% endif %}
+</div>
+{% include "revisao/_tarefa_topo.html" %}
+<p class="verso">{{ d.antes }}<mark>{{ d.palavra }}</mark>{{ d.depois }}</p>
+<details class="estrofe"><summary>Estrofe {{ d.estrofe }}</summary>
+  {% for v, atual in versos %}<p{% if atual %} class="atual"{% endif %}>{{ v }}</p>{% endfor %}
+</details>
+<form method="post" id="decisao">{% csrf_token %}
+  <input type="hidden" name="edicao" value="{{ edicao }}">
+  {% for k, v in filtros.items %}<input type="hidden" name="{{ k }}" value="{{ v }}">{% endfor %}
+  <fieldset class="opcoes">
+    <legend>Qual verbete corresponde a “{{ d.forma }}” neste verso?</legend>
+    <ul class="lista-opcoes">
+    {% for o in d.opcoes %}
+    <li><label class="opcao">
+      <input type="radio" name="valor" value="{{ o.id }}" data-tecla="{{ forloop.counter }}"{% if valor == o.id %} checked{% endif %}>
+      <span><kbd>{{ forloop.counter }}</kbd> <strong>{{ o.entrada }}</strong>{% if o.cita_esta_estrofe %} <span class="etiqueta pista" title="O próprio dicionário cita esta estrofe neste verbete">cita esta estrofe</span>{% endif %}
+        <br><span class="definicao">{{ o.definicao }}</span>
+        {% if o.exemplo %}<br><span class="exemplo">“{{ o.exemplo }}”</span>{% endif %}</span>
+    </label></li>
+    {% endfor %}
+    </ul>
+  </fieldset>
+  <label for="comentario">Comentário (obrigatório em “Nenhum destes” e em caso de dúvida)</label>
+  <textarea id="comentario" name="comentario" rows="1">{{ comentario }}</textarea>
+  <div class="acoes">
+    <button name="decisao" value="escolhido" class="principal">Salvar escolha</button>
+    <button name="decisao" value="nenhum destes">Nenhum destes</button>
+    <button name="decisao" value="dúvida">Dúvida</button>
+    <a href="{{ url_pular }}">Pular</a>
+  </div>
+  <p class="dica">Teclas 1–9 escolhem a acepção; Enter salva. As definições e exemplos são do dicionário (ortografia de 1924, texto de OCR ainda não revisado).</p>
+</form>
+{% include "revisao/_tarefa_historico.html" %}
+{% endblock %}
+{% block scripts %}<script>
+(function () {
+  "use strict";
+  document.addEventListener("keydown", function (e) {
+    if (e.target.matches("textarea, input[type=text]") || e.ctrlKey || e.metaKey || e.altKey) return;
+    var opcao = document.querySelector('input[data-tecla="' + e.key + '"]');
+    if (opcao) { opcao.checked = true; opcao.focus(); e.preventDefault(); }
+    if (e.key === "Enter" && document.querySelector('input[name=valor]:checked')) {
+      e.preventDefault();
+      document.querySelector('button[value=escolhido]').click();
+    }
+  });
+})();
+</script>{% endblock %}

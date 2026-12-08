@@ -6,11 +6,12 @@
   <meta name="robots" content="noindex, nofollow">
   <title>{{ titulo|default:"Revisão" }} · Os Lusíadas</title>
   <link href="{% static 'css/variables.css' %}" rel="stylesheet">
-  <link href="{% static 'css/revisao.css' %}" rel="stylesheet">
+  <link href="{% static 'css/revisao.css' %}?v=2026-12-05" rel="stylesheet">
 </head>
 <body>
 <header class="topo">
-  <a href="{% url 'revisao:painel' %}"><strong>Revisão das transcrições</strong></a>
+  <nav class="secoes"><a href="{% url 'revisao:painel' %}"{% if request.resolver_match.url_name in "painel proxima revisar" %} aria-current="page"{% endif %}><strong>Transcrições</strong></a>
+  <a href="{% url 'revisao:dicionario' %}"{% if request.resolver_match.url_name in "dicionario dicionario_proxima tarefa" %} aria-current="page"{% endif %}><strong>Dicionário</strong></a></nav>
   {% if user.is_authenticated %}
   <form method="post" action="{% url 'revisao:sair' %}">{% csrf_token %}
     <span>{{ user.get_full_name|default:user.username }}</span> <button class="discreto">Sair</button>

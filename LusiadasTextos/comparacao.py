@@ -67,7 +67,8 @@ def comparar_arquivos(arquivo1, arquivo2, saida):
     print(f"Comparação concluída. Diferenças salvas em {saida}")
 
 # Exemplo de uso
-arquivo1 = "LusiadasEsquerda.xml"
-arquivo2 = "LusiadasDireita.xml"
-saida = "diferencas.csv"
-comparar_arquivos(arquivo1, arquivo2, saida)
+if __name__ == "__main__":
+    arquivo1 = "LusiadasEsquerda.xml"
+    arquivo2 = "LusiadasDireita.xml"
+    saida = "diferencas.csv"
+    comparar_arquivos(arquivo1, arquivo2, saida)

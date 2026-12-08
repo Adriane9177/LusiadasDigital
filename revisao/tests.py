@@ -1,4 +1,5 @@
 import subprocess
+import sys
 import tempfile
 from collections import Counter
 from datetime import timedelta
@@ -14,7 +15,8 @@ from django.test import TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
-from .models import Decisao, Diferenca
+from .dicionario import carregar, exportar
+from .models import Decisao, Diferenca, Tarefa
 from .sincronizar import sincronizar
 from .versos import ErroDeLeitura, classificar, de_edicao, ler_trechos, para_edicao, realcar, substituir
 
@@ -241,6 +243,32 @@ class EnviarTests(Base):
         self.assertEqual((self.d1.situacao, self.chamadas), ("pendente", []))
 
 
+    def test_decisoes_do_dicionario_vao_no_mesmo_pull_request(self):
+        textos_do_dicionario(self.clone)
+        self.git("add", ".")
+        self.git("commit", "-q", "-m", "dicionario")
+        self.git("push", "-q", "origin", "HEAD:develop")
+        carregar(self.clone / "LusiadasTextos")
+        self.enviar()
+        self.assertEqual(self.chamadas, [])   # nada decidido
+        t = Tarefa.objects.get(tipo="homografo")
+        self.client.post(reverse("revisao:tarefa", args=[t.pk]),
+                         {"edicao": t.edicao, "decisao": "escolhido", "valor": "mar-2"})
+        self.enviar()
+        self.assertEqual([c[0] for c in self.chamadas], ["GET", "POST"])
+        self.assertIn("1 homógrafo", self.chamadas[1][1]["title"])
+        ramo = "origin/correcoes-revisao:LusiadasTextos/"
+        self.assertIn("w1.1.1.1,Mares,escolhido,mar-2", self.git("show", ramo + "dicionario/correcoes_homografos.csv"))
+        self.assertIn('lemmaRef="dicionarioPeixotoPinto.xml#mar-2">Mares',
+                      self.git("show", ramo + "LusiadasModernizado.xml"))
+        antes = self.git("rev-parse", "origin/correcoes-revisao")
+        self.enviar()                         # repetir não cria outro commit
+        self.assertEqual(self.git("rev-parse", "origin/correcoes-revisao"), antes)
+        self.git("push", "-q", "origin", "origin/correcoes-revisao:develop")
+        self.enviar()                         # depois do merge, nada a enviar
+        self.assertEqual(self.chamadas, [])
+
+
 class TelaTests(Base):
     def test_exige_login(self):
         self.client.logout()
@@ -289,3 +317,212 @@ class TelaTests(Base):
         self.assertEqual(r.status_code, 400)
         self.assertContains(r, 'name="edicao" value="0"', status_code=400)
         self.assertEqual(self.d1.situacao, "real")
+
+
+# ---------------------------------------------------------------------------
+# Revisão do dicionário (homógrafos e citações)
+# ---------------------------------------------------------------------------
+
+POEMA_TOKENIZADO = """<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="canto" n="1"><lg n="1">
+<l><w xml:id="w1.1.1.1" lemmaRef="dicionarioPeixotoPinto.xml#hom-mar" cert="low">Mares</w> <w xml:id="w1.1.1.2" lemmaRef="dicionarioPeixotoPinto.xml#hom-que" cert="low">que</w> <w xml:id="w1.1.1.3" lemmaRef="dicionarioPeixotoPinto.xml#abastanca" cert="high">abastanças</w><pc>,</pc></l>
+<l><w xml:id="w1.1.2.1" lemmaRef="dicionarioPeixotoPinto.xml#hom-mar">mar</w></l>
+</lg></div></body></text></TEI>
+"""
+
+DICIONARIO_PEQUENO = """<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="letra" n="A"><pb n="61"/>
+<entry xml:id="abastanca"><form><orth>Abastança</orth></form><sense><def>abundancia:</def>
+<cit type="abonacao"><quote>Porque creçam as rendas e abastanças</quote><ref type="estrofe" cRef="8.62">(8.62)</ref></cit>
+<cit type="abonacao"><quote>Outra abastança</quote><ref type="estrofe" cRef="2.5">(2.5)</ref></cit>
+<xr type="ocorrencias">V. cantos <ref type="estrofe" cRef="3.3">(3.3)</ref></xr></sense></entry>
+</div><div type="letra" n="M">
+<superEntry xml:id="hom-mar"><entry xml:id="mar"><form><orth>Mar (1)</orth></form><sense><def>oceano:</def>
+<cit type="abonacao"><quote>Mares que abastanças</quote><ref type="estrofe" cRef="1.1">(1.1)</ref></cit></sense></entry>
+<entry xml:id="mar-2"><form><orth>Mar (2)</orth></form><sense><def>amargura:</def></sense></entry></superEntry>
+</div><div type="letra" n="Q"><superEntry xml:id="hom-que"><entry xml:id="que"><form><orth>Que</orth></form><sense><def>pronome:</def></sense></entry>
+<entry xml:id="que-2"><form><orth>Que</orth></form><sense><def>conjunção:</def></sense></entry></superEntry></div>
+</body></text></TEI>
+"""
+
+CITACOES_CSV = """verbete,entrada,estrofe_citada,abonacao,estrofe_sugerida
+abastanca,Abastança,8.62,Porque creçam as rendas e abastanças,7.62
+abastanca,Abastança,2.5,Outra abastança,
+abastanca,Abastança,3.3,,
+"""
+
+
+def textos_do_dicionario(raiz):
+    """Monta uma pasta LusiadasTextos mínima, com os scripts reais do dicionário."""
+    textos = Path(raiz) / "LusiadasTextos"
+    pasta = textos / "dicionario"
+    (pasta / "fonte").mkdir(parents=True)
+    for nome in ("correcoes.py", "vincular.py"):
+        (pasta / nome).write_bytes((TEXTOS / "dicionario" / nome).read_bytes())
+    (textos / "LusiadasModernizado.xml").write_text(POEMA_TOKENIZADO, encoding="utf-8")
+    (textos / "dicionarioPeixotoPinto.xml").write_text(DICIONARIO_PEQUENO, encoding="utf-8")
+    (pasta / "revisao_citacoes.csv").write_text(CITACOES_CSV, encoding="utf-8")
+    (pasta / "posicoes_verbetes.json").write_text('{"abastanca": [61, 65, 0.3]}', encoding="utf-8")
+    (pasta / "fonte" / "dicionariodoslus00peix_scandata.xml").write_text(
+        '<book><pageData><page leafNum="65"><pageNumber>61</pageNumber></page></pageData></book>',
+        encoding="utf-8")
+    return textos
+
+
+class DicionarioBase(TestCase):
+    def setUp(self):
+        pasta = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
+        self.addCleanup(pasta.cleanup)
+        self.textos = textos_do_dicionario(pasta.name)
+        self.ana = User.objects.create_user("ana", password="x")
+        self.rui = User.objects.create_user("rui", password="x")
+        self.client.force_login(self.ana)
+        carregar(self.textos)
+
+    def tarefa(self, tipo, **filtro):
+        return Tarefa.objects.get(tipo=tipo, **filtro)
+
+    def decidir(self, t, **dados):
+        t.refresh_from_db()
+        r = self.client.post(reverse("revisao:tarefa", args=[t.pk]),
+                             {"edicao": t.edicao, "comentario": "", **dados})
+        t.refresh_from_db()
+        return r
+
+
+class CarregarDicionarioTests(DicionarioBase):
+    def test_filas(self):
+        hom = Tarefa.objects.filter(tipo="homografo")
+        # "que" é ignorado; "mar" sem @cert já foi revisado; "abastanças" não é homógrafo
+        self.assertEqual([t.chave for t in hom], ["w1.1.1.1"])
+        d = hom[0].dados
+        self.assertEqual((d["antes"], d["palavra"], d["depois"]), ("", "Mares", " que abastanças,"))
+        self.assertEqual([(o["id"], o["cita_esta_estrofe"]) for o in d["opcoes"]], [("mar", True), ("mar-2", False)])
+        cit = Tarefa.objects.filter(tipo="citacao")
+        # a citação com estrofe sugerida é aceita em bloco, não vai para a fila
+        self.assertEqual([t.dados["estrofe_citada"] for t in cit], ["2.5", "3.3"])
+        self.assertEqual([t.grupo for t in cit], ["abonação", "V. cantos"])
+        self.assertIn("n64.jpg", cit[0].dados["imagem"])
+        self.assertEqual(cit[0].dados["altura"], 0.3)
+
+    def test_repetir_preserva_decisoes_e_encerra_o_que_sumiu(self):
+        t = self.tarefa("homografo")
+        self.decidir(t, decisao="escolhido", valor="mar")
+        conta = carregar(self.textos)
+        self.assertEqual(conta["homografo"]["novas"], 0)
+        t.refresh_from_db()
+        self.assertEqual((t.situacao, t.valor, t.ativa), ("feita", "mar", True))
+        (self.textos / "dicionario" / "revisao_citacoes.csv").write_text(
+            CITACOES_CSV.rsplit("abastanca,Abastança,3.3", 1)[0], encoding="utf-8")
+        carregar(self.textos)
+        self.assertFalse(Tarefa.objects.get(tipo="citacao", dados__estrofe_citada="3.3").ativa)
+
+
+class TarefaTelaTests(DicionarioBase):
+    def test_escolher_homografo(self):
+        t = self.tarefa("homografo")
+        r = self.client.get(reverse("revisao:tarefa", args=[t.pk]))
+        self.assertContains(r, "<mark>Mares</mark>")
+        self.assertContains(r, "cita esta estrofe")
+        r = self.decidir(t, decisao="escolhido", valor="mar-2")
+        self.assertEqual(r.status_code, 302)
+        self.assertEqual((t.situacao, t.decisao, t.valor, t.revisor), ("feita", "escolhido", "mar-2", self.ana))
+        self.assertEqual(t.historico.count(), 1)
+
+    def test_validacoes(self):
+        t = self.tarefa("homografo")
+        self.assertEqual(self.decidir(t, decisao="escolhido", valor="que").status_code, 400)
+        self.assertEqual(self.decidir(t, decisao="nenhum destes").status_code, 400)  # pede comentário
+        self.assertEqual(self.decidir(t, decisao="dúvida").status_code, 400)
+        self.decidir(t, decisao="dúvida", comentario="sentido figurado?")
+        self.assertEqual(t.situacao, "duvida")
+        c = self.tarefa("citacao", dados__estrofe_citada="2.5")
+        self.assertEqual(self.decidir(c, decisao="corrigir estrofe", valor="11.5").status_code, 400)
+        self.assertEqual(self.decidir(c, decisao="corrigir estrofe", valor="7.88").status_code, 400)
+        self.decidir(c, decisao="corrigir estrofe", valor=" 7,62 ")
+        self.assertEqual((c.situacao, c.valor), ("feita", "7.62"))
+
+    def test_tela_de_citacao(self):
+        c = self.tarefa("citacao", dados__estrofe_citada="2.5")
+        r = self.client.get(reverse("revisao:tarefa", args=[c.pk]))
+        self.assertContains(r, "Outra abastança")
+        self.assertContains(r, 'data-altura="0.3000"')
+
+    def test_tela_antiga_nao_sobrescreve(self):
+        t = self.tarefa("homografo")
+        edicao = t.edicao
+        self.decidir(t, decisao="escolhido", valor="mar")
+        r = self.client.post(reverse("revisao:tarefa", args=[t.pk]),
+                             {"edicao": edicao, "decisao": "escolhido", "valor": "mar-2"})
+        self.assertContains(r, "foi alterada", status_code=400)
+
+    def test_proxima_reserva_para_uma_pessoa_so(self):
+        url = reverse("revisao:dicionario_proxima") + "?tipo=homografo"
+        t = self.tarefa("homografo")
+        self.assertRedirects(self.client.get(url), reverse("revisao:tarefa", args=[t.pk]) + "?tipo=homografo")
+        self.client.force_login(self.rui)
+        self.assertRedirects(self.client.get(url), reverse("revisao:dicionario"))
+
+    def test_painel(self):
+        r = self.client.get(reverse("revisao:dicionario"))
+        self.assertContains(r, "Homógrafos: 0 de 1 decididas")
+        self.assertContains(r, "Citações do dicionário: 0 de 2 decididas")
+
+
+class ExportarDicionarioTests(DicionarioBase):
+    def test_exportar_mescla_com_o_que_ja_existe(self):
+        pasta = self.textos / "dicionario"
+        (pasta / "correcoes_citacoes.csv").write_text(
+            "verbete,estrofe_citada,abonacao,decisao,estrofe_correta,comentario\n"
+            "abastanca,8.62,Porque creçam as rendas e abastanças,aceitar sugestão,7.62,planilha\n",
+            encoding="utf-8")
+        self.decidir(self.tarefa("homografo"), decisao="escolhido", valor="mar")
+        self.decidir(self.tarefa("citacao", dados__estrofe_citada="2.5"), decisao="variante textual")
+        self.decidir(self.tarefa("citacao", dados__estrofe_citada="3.3"), decisao="dúvida", comentario="?")
+        self.assertEqual(exportar(pasta), {"citacao": 1, "homografo": 1})
+        citacoes = (pasta / "correcoes_citacoes.csv").read_text(encoding="utf-8")
+        self.assertIn("planilha", citacoes)
+        self.assertIn("2.5,Outra abastança,variante textual", citacoes)
+        self.assertNotIn("3.3", citacoes)   # dúvida não vai para o repositório
+        self.assertNotIn("ana", citacoes)   # nem nomes
+        self.assertIn("w1.1.1.1,Mares,escolhido,mar,",
+                      (pasta / "correcoes_homografos.csv").read_text(encoding="utf-8"))
+
+    def test_scripts_aplicam_as_decisoes(self):
+        pasta = self.textos / "dicionario"
+        self.decidir(self.tarefa("homografo"), decisao="escolhido", valor="mar-2")
+        self.decidir(self.tarefa("citacao", dados__estrofe_citada="2.5"), decisao="corrigir estrofe", valor="1.1")
+        exportar(pasta)
+        for script in ("correcoes.py", "vincular.py"):
+            subprocess.run([sys.executable, "-I", str(pasta / script)], check=True, capture_output=True)
+        poema = (self.textos / "LusiadasModernizado.xml").read_text(encoding="utf-8")
+        self.assertIn('xml:id="w1.1.1.1" lemmaRef="dicionarioPeixotoPinto.xml#mar-2">Mares', poema)
+        dic = (self.textos / "dicionarioPeixotoPinto.xml").read_text(encoding="utf-8")
+        self.assertIn('<ref type="estrofe" cRef="1.1" subtype="corrigida">(2.5)</ref>', dic)
+        # repetir não muda nada (as correções são idempotentes)
+        subprocess.run([sys.executable, "-I", str(pasta / "correcoes.py")], check=True, capture_output=True)
+        self.assertEqual(dic, (self.textos / "dicionarioPeixotoPinto.xml").read_text(encoding="utf-8"))
+
+    def test_verbetes_fundidos(self):
+        pasta = self.textos / "dicionario"
+        c = self.tarefa("citacao", dados__estrofe_citada="2.5")
+        r = self.client.get(reverse("revisao:tarefa", args=[c.pk]))
+        self.assertContains(r, "Dois ou mais verbetes lidos como um só")
+        self.assertContains(r, 'class="lista-opcoes"')
+        # a entrada precisa estar na definição do verbete
+        self.assertEqual(self.decidir(c, decisao="verbetes fundidos", entrada_fundida="Xyz").status_code, 400)
+        self.assertEqual(self.decidir(c, decisao="verbetes fundidos", entrada_fundida="").status_code, 400)
+        self.decidir(c, decisao="verbetes fundidos", entrada_fundida=" Abundancia ", valor="7.62")
+        self.assertEqual((c.situacao, c.valor), ("feita", "Abundancia"))
+        self.assertEqual(exportar(pasta), {"citacao": 1, "homografo": 0})
+        self.assertIn("abastanca,Abundancia,",
+                      (pasta / "correcoes_verbetes.csv").read_text(encoding="utf-8"))
+        self.assertNotIn("2.5", (pasta / "correcoes_citacoes.csv").read_text(encoding="utf-8"))
+        subprocess.run([sys.executable, "-I", str(pasta / "correcoes.py")], check=True, capture_output=True)
+        dic = (self.textos / "dicionarioPeixotoPinto.xml").read_text(encoding="utf-8")
+        antigo, novo = dic.split('<entry xml:id="abundancia">')
+        self.assertNotIn("Outra abastança", antigo.split('xml:id="abastanca"')[1])
+        self.assertIn("<orth>Abundancia</orth>", novo.split("</entry>")[0])
+        self.assertIn("Outra abastança", novo.split("</entry>")[0])
+        subprocess.run([sys.executable, "-I", str(pasta / "correcoes.py")], check=True, capture_output=True)
+        self.assertEqual(dic, (self.textos / "dicionarioPeixotoPinto.xml").read_text(encoding="utf-8"))

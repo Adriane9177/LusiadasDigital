@@ -11,6 +11,7 @@ from django.db import transaction
 from lxml import etree
 
 from homepage.models import Canto, PaginaTexto
+from homepage.utils.tei import remover_brancos_estruturais
 
 # versão gravada no banco -> arquivo de origem em LusiadasTextos/
 # (A = pelicano à esquerda no frontispício, B = pelicano à direita)
@@ -35,7 +36,7 @@ def carregar_xml(caminho):
     if not caminho.exists():
         raise ErroDeArquivo(f"Arquivo não encontrado: {caminho}")
     try:
-        root = etree.fromstring(caminho.read_bytes(), parser=etree.XMLParser(remove_blank_text=True))
+        root = etree.fromstring(caminho.read_bytes(), parser=etree.XMLParser())
     except etree.XMLSyntaxError as erro:
         raise ErroDeArquivo(f"XML inválido em {caminho}: {erro}")
 
@@ -43,7 +44,8 @@ def carregar_xml(caminho):
         if isinstance(elem.tag, str):
             elem.tag = etree.QName(elem).localname
     etree.cleanup_namespaces(root)
-    return root
+    # mantém os espaços entre os <w> da edição modernizada tokenizada
+    return remover_brancos_estruturais(root)
 
 
 def divs_de_canto(root):

@@ -77,6 +77,26 @@ python manage.py importar_tudo --so-relatorio
 
 O relatório aponta erros e avisos de integridade; sua apresentação não impede automaticamente a importação. Na importação, o comando atualiza ou cria páginas e remove páginas das versões importadas que deixaram de existir nos XMLs, respeitando o filtro `--cantos` quando informado. Ele também remove cantos sem textos nem imagens. **Faça backup do banco antes de importar sobre dados existentes.** As opções estão documentadas em [importar_tudo.py](homepage/management/commands/importar_tudo.py).
 
+## Área de revisão (`/revisao/`)
+
+A área de revisão tem duas seções, ambas restritas a usuários com login:
+
+- **Transcrições**: compara as edições A e B de 1572. Para pôr a fila em dia
+  com os XMLs, use `python manage.py carregar_diferencas`.
+- **Dicionário**: tem duas filas, homógrafos e citações. Elas vinculam a
+  edição modernizada ao Dicionário de Peixoto e Pinto. Para carregá-las a
+  partir de `LusiadasTextos/`, use `python manage.py carregar_dicionario`.
+  Os dois comandos podem ser repetidos à vontade, porque as decisões já
+  tomadas são preservadas.
+
+`python manage.py enviar_correcoes` leva as decisões das duas seções para um
+único pull request contra `develop`. As do dicionário vão para
+`LusiadasTextos/dicionario/correcoes_*.csv` e são aplicadas aos XMLs no
+clone. Depois que o pull request for incorporado e publicado no servidor,
+rode `carregar_dicionario` de novo, para encerrar as tarefas já incorporadas.
+Mais detalhes em [TAREFAS.md](TAREFAS.md) e em
+[LusiadasTextos/README.md](LusiadasTextos/README.md).
+
 ## Dados e produção
 
 O banco local `db.sqlite3` e os arquivos `.env` e `.env.prod` são ignorados pelo Git. Portanto, o banco e os segredos não acompanham o push. Na VPS, configure um `.env` próprio com `DEBUG=False`, uma chave secreta exclusiva, os hosts permitidos e as origens CSRF necessárias; não publique esse arquivo.

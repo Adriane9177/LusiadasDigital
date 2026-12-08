@@ -1,0 +1,3 @@
+{% if outra_pessoa %}<p class="erro">{{ outra_pessoa }} está com esta tarefa aberta agora.</p>{% endif %}
+{% if not t.ativa %}<p class="aviso">Esta tarefa não está mais em aberto nos arquivos (já foi incorporada ou resolvida de outro modo).</p>{% endif %}
+{% if erro %}<p class="erro" role="alert">{{ erro }}</p>{% endif %}

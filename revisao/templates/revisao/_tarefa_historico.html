@@ -1,0 +1,3 @@
+{% if historico %}<details><summary>Histórico</summary><ul>
+{% for h in historico %}<li>{{ h.quando|date:"d/m/Y H:i" }}, {{ h.quem|default:"sistema" }}: {{ h.decisao }}{% if h.valor %} ({{ h.valor }}){% endif %}{% if h.comentario %}. {{ h.comentario }}{% endif %}</li>{% endfor %}
+</ul></details>{% endif %}

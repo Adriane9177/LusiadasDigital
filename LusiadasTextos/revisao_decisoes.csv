@@ -120,7 +120,7 @@ Canto 1, estrofe 39, verso 5;real;Mas esta tenção sua, agora passe,;Mas esta t
 Canto 1, estrofe 39, verso 8;real;"O bem que outrem mereçe, &amp; o ceo deseja.";"O bem que outrem merece, &amp; o ceo deseja."
 Canto 1, estrofe 40, verso 1;real;E tu padre de grande fortaleza,;E tu Padre de grande fortaleza,
 Canto 1, estrofe 40, verso 3;real;Nam tornes por detras pois he fraqueza;Nam tornes por detras, pois he fraqueza
-Canto 1, estrofe 40, verso 6;real;"Ao vento leue, &amp; aa seta bem talhada,";"Ao vento leve, &amp; aa seta bem talhada,"
+Canto 1, estrofe 40, verso 6;erro;"Ao vento leue, &amp; aa seta bem talhada,";"Ao vento leue, &amp; aa seta bem talhada,"
 Canto 1, estrofe 42, verso 2;real;Casa Eterea do Olimpo omnipotente;Casa Eterea do Olimpo omnipotente,
 Canto 1, estrofe 42, verso 8;real;Co temor grande em pexes conuerteô.;Co temor grande em peixes conuerteo.
 Canto 1, estrofe 43, verso 1;real;Tam brandamente os ventos os leuauão,;Tam brandamente os ventos os leuauam,
@@ -248,6 +248,308 @@ Canto 2, estrofe 2, verso 3;real;Capitão valeroso, que cortado;Capitam valeroso
 Canto 2, estrofe 2, verso 5;real;O Rei que manda esta Ilha, aluoraçado;O Rei que manda esta Ilha aluoroçado
 Canto 2, assinatura (VEsq041);erro;C3;C3
 Canto 2, estrofe 3, verso 8;real;Que a natureza obriga a desejala,;Que a natureza obriga a desejala.
+Canto 2, estrofe 4, verso 6;real;O Rubî fino, o rigido Diamante:;O Rubî fino, o rigido diamante:
+Canto 2, estrofe 5, verso 1;real;Ao mensageiro o Capitão responde,;Ao mensageiro o Capitam responde,
+Canto 2, estrofe 5, verso 4;real;Não entra pera dentro obedecendo,;Nam entra pera dentro obedecendo,
+Canto 2, estrofe 5, verso 6;real;Va sem perigo, a frota não temendo,;Va sem perigo, a frota nam temendo,
+Canto 2, estrofe 5, verso 8;real;Que a mais por tal senhor está obrigado.;Que a mais por tal senhor està obrigado.
+Canto 2, estrofe 6, verso 1;real;Perguntalhe despois, se estão na terra;Perguntalhe despois, se estam na terra
+Canto 2, estrofe 6, verso 3;real;O mensageiro astuto que não erra,;O mensageiro astuto que nam erra,
+Canto 2, estrofe 6, verso 7;real;Por onde o Capitão seguramente,;Por onde o Capitam seguramente,
+Canto 2, estrofe 7, verso 3;real;Porque podessem ser auenturados,;Porque podessem ser auenturados
+Canto 2, estrofe 7, verso 8;real;Os que Christãos, que so tanto ver desejão.;Os que Christãos, que so tanto ver desejão:
+Canto 2, estrofe 8, verso 2;erro;Porque a boa vontade que mostraua,;Porque a boa vontade que mostraua,
+Canto 2, assinatura (VEsq043);erro;C 4;C 4
+Canto 2, estrofe 9, verso 1;real;E despois que ao Rei apresentàrão,;E despois que ao Rei apresentàram,
+Canto 2, estrofe 9, verso 3;real;"A Cidade correrão, &amp; notàrão";"A Cidade correram, &amp; notàrão"
+Canto 2, estrofe 9, verso 5;real;Que os Mouros cautelosos se guardàrão;Que os Mouros cautelosos se guardàram
+Canto 2, estrofe 10, verso 1;real;Mas aquelle que sempre a mocidade;Mas aquelle que sempre a mocidade,
+Canto 2, estrofe 10, verso 6;real;"Com rosto humano, &amp; habito fingido";"Com rosto humano, &amp; habito fingido,"
+Canto 2, estrofe 11, verso 2;real;"Do alto &amp; Sancto spirito a pintura,";"Do alto &amp; Sancto Spirito a pintura,"
+Canto 2, estrofe 11, verso 4;real;Sobre a vnica Fenix virgem pura,;Sobre a vnica Fenix Virgem pura,
+Canto 2, estrofe 12, verso 2;real;Onde com este engano Baco estaua;Onde com este engano Baco estaua,
+Canto 2, estrofe 12, verso 7;real;"O Thioneû, &amp; assi por derradeiro";"O Thioneù, &amp; assi por derradeiro"
+Canto 2, estrofe 12, verso 8;real;O falso Deos adora o verdadeiro.;O falso Deos adora o Verdadeiro.
+Canto 2, estrofe 13, verso 1;real;Aqui forão denoite agasalhados,;Aqui foram denoite agasalhados,
+Canto 2, estrofe 13, verso 6;real;"Do Sol forão no mundo, &amp; num momento,";"Do Sol foram no mundo, &amp; num momento,"
+Canto 2, estrofe 14, verso 1;real;Tornão da terra os Mouros co recado;Tornam da terra os Mouros co recado,
+Canto 2, estrofe 14, verso 3;real;Os dous que o Capitão tinha mandado,;Os dous que o Capitam tinha mandado,
+Canto 2, estrofe 14, verso 4;real;A quem se o Rei mostrou sincêro amigo:;A quem se o Rei mostrou sincéro amigo:
+Canto 2, estrofe 14, verso 6;real;De não auer receio de perigo.;De nam auer receyo de perigo.
+Canto 2, estrofe 15, verso 3;real;"Que ali se agasalhàrão, &amp; dormirão,";"Que ali se agasalhárão, &amp; dormirão,"
+Canto 2, estrofe 15, verso 5;real;"E que no Rei, &amp; gentes não sentirão";"E que no Rei, &amp; gentes nam sentirão"
+Canto 2, estrofe 15, verso 6;real;"Senão contentamento, &amp; gosto tanto:";"Senam contentamento, &amp; gosto tanto:"
+Canto 2, estrofe 15, verso 7;erro;Que não podia certo auer sospeita,;Que nam podia certo auer sospeita.
+Canto 2, estrofe 15, verso 8;real;"Nũa mostra tão clara, &amp; tão perfeita.";"Nũa mostra tam clara, &amp; tam perfeita."
+Canto 2, estrofe 16, verso 2;real;Alegremente os Mouros que subião,;Alegremente os Mouros que subiam,
+Canto 2, estrofe 16, verso 4;real;De mostras que tão certas parecião:;De mostras que tão certas pareciam:
+Canto 2, estrofe 16, verso 6;real;Deixando a bordo os barcos que trazião:;Deixando a bordo os barcos que traziam:
+Canto 2, estrofe 17, verso 1;real;Na terra cautamente aparelhauão,;Na terra cautamente aparelhauam,
+Canto 2, estrofe 17, verso 3;erro;Que no Rio os nauios ancorauão,;Que no Rio os nauios ancorauam
+Canto 2, estrofe 17, verso 4;real;Nelles ousadamente se subissem:;Nelles ousadamente se sobissem:
+Canto 2, estrofe 17, verso 5;real;E nesta treição determinauão,;E nesta treiçam determinauam,
+Canto 2, estrofe 17, verso 8;real;O mal que em Moçambique tinhão feito.;O mal que em Moçambique tinham feito.
+Canto 2, estrofe 18, verso 4;real;Inclinão pera a barra abalisada:;Inclinam per a a barra abalisada:
+Canto 2, estrofe 18, verso 8;real;Voa do Ceo ao Mar como hũa seta.;Voa do ceo ao mar como hũa seta.
+Canto 2, estrofe 19, verso 1;real;Conuoca as aluas filhas de Nerêo,;Conuoca as aluas filhas de Nerèo,
+Canto 2, estrofe 19, verso 3;real;Que porque no salgado Mar nasceo,;Que porque no salgado mar nasceo,
+Canto 2, estrofe 19, verso 5;real;E propondo lhe a causa a que deceo,;E propondolhe a causa a que deceo,
+Canto 2, estrofe 19, verso 7;real;Pera estoruar que a armada não chegasse;Pera estoruar que a armada nam chegasse,
+Canto 2, estrofe 20, verso 4;real;Com mais furor o Mar do que costuma.;Com mais furor o mar do que costuma.
+Canto 2, estrofe 20, verso 6;real;Por cima da agoa crespa, em força suma:;Por cima da agoa crespa, em força suma.
+Canto 2, estrofe 21, verso 3;real;Não sente quem a leua o doçe peso,;Nam sente quem a leua o doçe peso,
+Canto 2, estrofe 21, verso 5;real;Ia chegão perto donde o vento teso,;Ia chegão perto donde o vento teso.
+Canto 2, estrofe 22, verso 1;real;Poem se a Deosa com outras em dereito;Poemse a Deosa com outras em direito
+Canto 2, estrofe 23, verso 3;real;As forças exercitão, de inimigas,;As forças exercitam, de inimigas,
+Canto 2, estrofe 23, verso 6;real;Ali mostrão vigor nunca esperado.;Ali mostram vigor nunca esperado.
+Canto 2, cabeço (VEsq049);real;CANTO SEGVNDO.;CANTO PRIMEIRO.
+Canto 2, estrofe 24, verso 4;real;"O leme a hum bordo, &amp; a outro atrauessando";"O leme a hũ bordo, &amp; a outro atrauessando,"
+Canto 2, estrofe 24, verso 7;real;Os estaua hum maritimo penedo,;O estaua hum maritimo penedo,
+Canto 2, estrofe 24, verso 8;real;Que de quebrarlhe a Nao lhe mete medo:;Que de quebrarlhe a Nao lhe mete medo.
+Canto 2, estrofe 25, verso 3;real;O grande estrondo, a Maura gente espanta,;O grande estrondo a Maura gente espanta,
+Canto 2, estrofe 25, verso 5;real;Nam sabem a razão de furia tanta,;Nam sabem a razam de furia tanta,
+Canto 2, estrofe 25, verso 6;real;Nam sabem nesta pressa quem lhe valha,;Nam sabem nesta pressa quem lhe valha:
+Canto 2, estrofe 27, verso 7;real;E acolhendo se ao couto que conhecem,;E acolhendose ao couto que conhecem,
+Canto 2, estrofe 28, verso 2;real;Que ao perigo grande as naos guiâra,;Que ao perigo grande as naos guiàra,
+Canto 2, estrofe 29, verso 2;real;"Dos Mouros não cuidada, &amp; juntamente,";"Dos Mouros, não cuidada, &amp; juntamente,"
+Canto 2, estrofe 29, verso 3;real;O Piloto fugir lhe com presteza,;O Piloto fogirlhe com presteza,
+Canto 2, estrofe 29, verso 6;real;Dos ventos, ou das, agoas sem corrente,;Dos ventos, ou das agoas sem corrente,
+Canto 2, estrofe 31, verso 2;real;Destes portos, a pouca segurança,;Destes portos a pouca segurança,
+Canto 2, estrofe 31, verso 4;real;Que era enganada a nossa confiança;Que era enganada a nossa confiança:
+Canto 2, estrofe 31, verso 6;real;Enganos tam fingidos nam alcança:;Enganos tão fingidos não alcança:
+Canto 2, estrofe 31, verso 8;real;De quem sem ti nam pôde ser guardado.;De quem sem ti não pòde ser guardado.
+Canto 2, estrofe 33, verso 6;real;Ia na terceyra Esphera recebida;Ia na terceyra Esphera recebida:
+Canto 2, estrofe 33, verso 7;real;"Auante passa, &amp; la no sexto Ceo";"Auante passa, &amp; la no sexto ceo,"
+Canto 2, estrofe 34, verso 1;real;E como hia afrontada do caminho;E como hia afrontada do caminho,
+Canto 2, estrofe 34, verso 2;real;Tão fermosa no gesto se mostraua,;Tam fermosa no gesto se mostraua,
+Canto 2, estrofe 34, verso 3;real;"Queas Estrellas, &amp; o Ceo, &amp; o Ar vizinho,";"Que as Estrellas, &amp; o Ceo, &amp; o Ar vizinho"
+Canto 2, estrofe 35, verso 8;real;Que primeiro desejos o acabárão.;Que primeiro desejos o acabàrão.
+Canto 2, estrofe 36, verso 1;real;Os crespos fios douro se esparzião;Os crespos fios douro se esparziam
+Canto 2, estrofe 36, verso 3;real;Andando as lacteas tetas lhe tremião,;Andando as lacteas tetas lhe tremiam,
+Canto 2, estrofe 36, verso 4;real;"Com quem Amor brincaua, &amp; não se via.";"Com quem Amor brincaua, &amp; nam se via."
+Canto 2, estrofe 36, verso 5;real;Da alua petrina flamas lhe saião,;Da alua petrina flamas lhe saiam,
+Canto 2, estrofe 36, verso 6;real;Onde o minino as almas acendia.;Onde o Minino as almas acendia.
+Canto 2, estrofe 37, verso 7;real;Ia se sentem no Ceo, por toda a parte,;Ia se sentem no ceo, por toda a parte,
+Canto 2, estrofe 37, verso 8;real;Ciumes em Vulcano, Amor em Marte:;Ciumes em Vulcano, Amor em Marte,
+Canto 2, estrofe 38, verso 1;real;E mostrando no angelico sembrante,;E mostrando no angelico sembante,
+Canto 2, estrofe 38, verso 5;real;"Que se aqueixa, &amp; se ri, num mesmo instãte,";"Que se aqueixa, &amp; se ri, nũ mesmo instãte,"
+Canto 2, estrofe 39, verso 1;real;Sempre eu cuidey, ô Padre poderoso,;Sempre eu cuidey, ò Padre poderoso,
+Canto 2, estrofe 39, verso 3;real;"Te achasse brando, affabil, &amp; amoroso,";"Te achasse brando, affabil, &amp; amoroso."
+Canto 2, estrofe 40, verso 7;erro;Ora pois porque o amo he mal tratado,;Ora pois porque o amo he mal tratado,
+Canto 2, estrofe 40, verso 8;real;Quero lhe querer mal, sera guardado.;Querolhe querer mal, sera guardado.
+Canto 2, estrofe 41, verso 4;real;Como co orualho fica a fresca rosa.;Como co orualho fica a fresca rosa
+Canto 2, estrofe 41, verso 6;real;Lhe impedîra a falla piedosa.;Lhe impedîra a falla piadosa.
+Canto 2, estrofe 41, verso 8;erro;"Llhe atalha o poderoso, &amp; grão Tonante.";"Lhe atalha o poderoso, &amp; gram Tonante."
+Canto 2, estrofe 42, verso 2;real;Que mouerão de hum Tigre o peito duro,;Que moueram de hum Tigre o peito duro,
+Canto 2, estrofe 42, verso 6;real;"Na façe a beija, &amp; abraça o colo puro.";"Na façe a beija, &amp; abraça o colo puro:"
+Canto 2, estrofe 43, verso 8;real;Desta maneira em fim lhe està dizendo.;Desta maneira em fim lhe está dizendo.
+Canto 2, estrofe 44, verso 1;real;Fermosa filha minha não temais;Fermosa filha minha nam temais
+Canto 2, assinatura (VEsq055);erro;D 2;D 2
+Canto 2, reclamo (VEsq055);real;Que; que
+Canto 2, estrofe 45, verso 1;real;Que se o facundo Vlisses escapou,;Que se o facundo Vlysses escapou,
+Canto 2, estrofe 45, verso 6;real;"De Scila, &amp; de Caribdis o Mar brauo.";"De Scila, &amp; de Caribdis o mar brauo."
+Canto 2, estrofe 45, verso 7;real;Os vossos môres cousas atentando,;Os vossos mòres cousas atentando,
+Canto 2, estrofe 46, verso 1;real;"Fortalezas, Cidades, &amp; altos muros,";"Fortalezas, cidades, &amp; altos muros,"
+Canto 2, estrofe 46, verso 8;real;Serão dadas na terra leis milhores.;Seram dadas na terra leis milhores.
+Canto 2, estrofe 47, verso 5;real;"O caso nunca visto, &amp; milagroso";"O caso nunca visto, &amp; milagroso,"
+Canto 2, estrofe 47, verso 6;real;"Que trema, &amp; ferua o Mar em calma estãdo?";"Que trema, &amp; ferua o Mar em calma estãdo"
+Canto 2, estrofe 48, verso 4;real;As naos que nauegarem do Occidente.;As naos que nauegarem do Occidente:
+Canto 2, estrofe 48, verso 8;real;Não poder resistir ao Luso horrendo:;Nam poder resistir ao Luso horrendo.
+Canto 2, estrofe 49, verso 2;real;Tornar selhe amarello de infiado:;Tornarselhe amarello de infiado:
+Canto 2, estrofe 50, verso 2;real;Que dous cercos terà, dos vossos sendo.;Que dous cercos terà, dos vossos sendo,
+Canto 2, estrofe 50, verso 4;real;Feitos de armas grandissimos fazendo.;Feitos de armas grandissimos fazendo:
+Canto 2, estrofe 50, verso 5;real;Enuejoso vereis o grão Mauorte,;Enuejoso vereis o gram Mauorte,
+Canto 2, estrofe 50, verso 6;real;"Do peito Lusitano, fero &amp; horrendo.";"Do peito Lusitano, fero &amp; horendo."
+Canto 2, estrofe 50, verso 7;real;Do Mouro ali verão que a voz extrema,;Do Mouro ali veram que a voz extrema
+Canto 2, assinatura (VEsq057);erro;D 3;D 3
+Canto 2, estrofe 51, verso 2;real;A qual virá despois a ser senhora,;A qual virà despois a ser senhora,
+Canto 2, estrofe 52, verso 1;real;Vereis a fortaleza sustentarse,;Vereis a fortaleza sostentarse,
+Canto 2, estrofe 53, verso 4;real;O Capitão venceo Romano injusto,;O Capitam venceo Romano injusto,
+Canto 2, estrofe 53, verso 8;real;"Preso da Egipcia linda &amp; não pudica.";"Preso da Egipcia linda, &amp; nam pudica."
+Canto 2, estrofe 54, verso 5;real;E sogeita a rica Aurea Chersoneso,;E sogeita a rica Aureo Chersoneso,
+Canto 2, estrofe 55, verso 4;real;Do Gangetico mar ao Gaditano,;Do Gantico mar ao Gaditano,
+Canto 2, estrofe 56, verso 2;real;Filho de Maia aa terra, porque tenha,;Filho de Maria aa terra, porque tenha
+Canto 2, estrofe 56, verso 4;real;Pera onde sem receyo a frota venha:;Pera onde sem receyo a frota venha.
+Canto 2, estrofe 56, verso 6;real;O forte Capitão se não detenha,;O forte Capitam se nam detenha,
+Canto 2, estrofe 56, verso 7;real;Lhe mãda mais, que em sonhos lhe mostrasse;Lhe manda mais, q̃ em sonhos lhe mostrasse
+Canto 2, assinatura (VEsq059);erro;D 4;D 4
+Canto 2, estrofe 57, verso 1;real;Ia pelo ar o Cylenêo voaua,;Ia pelo ar o Cylenèo voaua,
+Canto 2, estrofe 57, verso 2;real;Com as asas nos pês aa terra deçe,;Com as asas nos pès aa terra deçe,
+Canto 2, estrofe 57, verso 6;real;"Do Inferno, &amp; o vento lhe obedeçe.";"Do Inferno, &amp; o vento lhe obedece."
+Canto 2, estrofe 57, verso 7;real;Na cabeça o galêro costumado,;Na cabeça o galèro costumado,
+Canto 2, estrofe 58, verso 2;real;"Do Lusitano, o preço grande, &amp; raro,";"Do Lusitano, o preço grande &amp; raro,"
+Canto 2, estrofe 58, verso 8;real;"De ver da gente forte o gesto, &amp; modo.";"De ver da gente forte o gesto &amp; modo."
+Canto 2, estrofe 59, verso 1;real;Dali pera Mombaça logo parte,;Dali pera Mombaça logo parte.
+Canto 2, estrofe 59, verso 5;real;"Porque muy pouco val esforço, &amp; arte,";"Porque muy pouco val esforço &amp; arte,"
+Canto 2, estrofe 59, verso 7;real;"Pouco val coração, astucia, &amp; siso,";"Pouco val coraçam, astucia, &amp; siso,"
+Canto 2, estrofe 60, verso 3;real;Tinhão o largo Mundo alumiado,;Tinham o largo Mundo alumiado,
+Canto 2, estrofe 60, verso 5;real;O Capitão illustre, ja cansado,;O Capitam illustre, ja cansado,
+Canto 2, estrofe 60, verso 6;real;De vigiar a noite, que arreceia,;De vigiar a noite que arreceia,
+Canto 2, estrofe 60, verso 7;real;Breue repouso antam aos olhos daua,;Breue repouso entam aos olhos daua,
+Canto 2, estrofe 61, verso 1;real;Quando Mercurio em sonhos lhe apareçe,;Quando Mercurio em sonhos lhe aparece,
+Canto 2, estrofe 61, verso 5;real;"Fuge, que o Vento, &amp; o Ceo te fauoreçe,";"Fuge, que o vento, &amp; o Ceo te fauorece,"
+Canto 2, estrofe 62, verso 1;real;Não tens aqui se não aparelhado,;Nam tens aqui senão aparelhado,
+Canto 2, estrofe 62, verso 7;real;Teràs certas aqui, se muito esperas,;Teras certas aqui, se muito esperas,
+Canto 2, estrofe 63, verso 2;erro;E outra terra acharàs de mais verdade;E outra terra acharas de mais verdade,
+Canto 2, estrofe 64, verso 2;real;Ao Capitão, que com muy grande espanto;Ao Capitam, que com muy grande espanto
+Canto 2, estrofe 64, verso 6;real;Não se deter na terra iniqua tanto.;Nam se deter na terra iniqua tanto.
+Canto 2, estrofe 65, verso 2;real;"Que o Ceo nos fauoreçe, &amp; Deos o manda,";"Que o Ceo nos fauorece, &amp; Deos o manda,"
+Canto 2, estrofe 65, verso 5;real;Aleuantase nisto o mouimento,;Aleuantase nisto o mouimento
+Canto 2, estrofe 65, verso 6;real;"Dos marinheiros, de hũa &amp; de outra banda,";"Dos marinheiros, de hũa &amp; de outra banda"
+Canto 2, estrofe 65, verso 7;real;Leuão gritando as ancoras acima,;Leuam gritando as ancoras acima
+Canto 2, estrofe 65, verso 8;real;Mostrando a ruda força, que se estima.;Mostrando a ruda força que se estima.
+Canto 2, estrofe 66, verso 1;real;Neste tempo, que as ancoras leuauão,;Neste tempo, que as ancoras leuauam,
+Canto 2, estrofe 66, verso 3;real;Mansamente as amarras lhe cortauão,;Mansamente as amarras lhe cortauam,
+Canto 2, estrofe 66, verso 5;real;Mas com vista de Linces vigiauão,;Mas com vista de Linces vigiauam,
+Canto 2, estrofe 66, verso 7;real;Elles como acordados os sentirão,;Elles como acordados os sentiram,
+Canto 2, estrofe 66, verso 8;real;"Voando, &amp; não remando lhe fogirão.";"Voando, &amp; nam remando lhe fogiram."
+Canto 2, estrofe 67, verso 5;real;Nos perigos passados vão falando,;Nos perigos passados vam fallando,
+Canto 2, estrofe 67, verso 6;real;Que mal se perderão do pensamento,;Que mal se perderám do pensamento,
+Canto 2, estrofe 68, verso 2;real;E noutra começaua, quando virão;E noutra começaua, quando viram
+Canto 2, estrofe 68, verso 4;real;Cos ventos nauegando, que respirão,;Cos ventos nauegando, que respiram,
+Canto 2, estrofe 68, verso 5;real;Porque auião de ser da Maura gente,;Porque auiam de ser da Maura gente,
+Canto 2, estrofe 68, verso 6;real;Pera elles arribando, as vellas virão.;Pera elles arribando, as vellas viram.
+Canto 2, estrofe 69, verso 1;real;Não he o outro que fica tão manhoso:;Não he o outro que fica tam manhoso:
+Canto 2, estrofe 69, verso 7;real;"Não teue resistencia, &amp; se a tiuêra,";"Nam teue resistencia, &amp; se a tiuera"
+Canto 2, estrofe 69, verso 8;real;Mais dãno resistindo recebêra.;Mais dãno resistindo recebera.
+Canto 2, estrofe 70, verso 4;real;Mas não lhe soccedeo como cuidaua,;Mas nam lhe soccedeo como cuidaua,
+Canto 2, estrofe 70, verso 8;real;Melinde onde achàrão Piloto certo.;Melinde onde acharàm Piloto certo.
+Canto 2, estrofe 71, verso 5;real;O Capitão o assella por verdade,;O Capitam o assella por verdade,
+Canto 2, estrofe 71, verso 7;real;"O Cylenêo em sonhos, &amp; partia,";"O Cylenèo em sonhos, &amp; partia,"
+Canto 2, estrofe 72, verso 3;real;"Quando hum, &amp; o outro corno lhe aquentaua";"Quando hum, &amp; o outro corno lhe aquẽtaua,"
+Canto 2, estrofe 72, verso 4;real;E Flora derramaua o de Amalthea:;E Flora derramaua o de Almathea:
+Canto 2, estrofe 73, verso 3;real;"De toldos adornada, &amp; leda de arte";"De toldos adornada, &amp; leda de arte,"
+Canto 2, estrofe 73, verso 8;erro;"E assi entrauão ledos &amp; guerreiros.";"E assi entrauam ledos &amp; guerreiros."
+Canto 2, estrofe 74, verso 1;real;Enche se toda a praya Melindana,;Enchese toda a praya Melindana,
+Canto 2, estrofe 74, verso 2;real;Da gente que vem ver a leda armada,;De gente que vem ver a leda armada,
+Canto 2, estrofe 74, verso 7;erro;Mandão fora hum dos Mouros q ̃ tomàrão,;Mandão fora hũ dos Mouros que tomâram,
+Canto 2, estrofe 74, verso 8;real;Por quem sua vinda ao Rei manifestàrão.;Por quem sua vinda ao Rei manifestàram.
+Canto 2, estrofe 75, verso 4;real;Quanto a gente fortissima merece:;quanto a gente fortissima merece:
+Canto 2, estrofe 75, verso 6;real;Que os peitos generosos ennobrece.;que os peitos generosos ennobrece.
+Canto 2, estrofe 75, verso 7;real;Lhe manda rogar muyto que saissem,;Lhe manda rogar muito que saissem,
+Canto 2, estrofe 75, verso 8;real;Pera que de seus Reinos se seruissem:;Pera que de seus Reinos se seruissem.
+Canto 2, estrofe 76, verso 2;real;E palauras sinceras, não dobradas,;E palauras sinceras, nam dobradas,
+Canto 2, estrofe 76, verso 4;real;"Que tanto mar &amp; terras tem passadas:";"que tanto mar &amp; terras tem passadas:"
+Canto 2, estrofe 76, verso 6;real;E galinhas domesticas çeuadas,;E galinhas domesticas ceuadas,
+Canto 2, estrofe 76, verso 7;real;Com as fructas que antam na terra auia,;Com as fructas que entam na terra auia,
+Canto 2, estrofe 77, verso 1;real;Recebe o Capitão alegremente;Recebe o Capitam alegremente
+Canto 2, estrofe 77, verso 4;real;Que de longe trazia aparelhado:;que de longe trazia aparelhado:
+Canto 2, estrofe 77, verso 7;real;Que debaxo das agoas mole creçe,;que debaxo das agoas mole crece,
+Canto 2, estrofe 77, verso 8;real;E como he fora dellas se endureçe.;E como he fora dellas se endurece.
+Canto 2, estrofe 78, verso 2;real;Que co Rei nobre as pazes concertasse,;que co Rei nobre as pazes concertasse,
+Canto 2, estrofe 78, verso 3;real;E que de não sair naquelle instante,;E que de nam sair naquelle instante,
+Canto 2, estrofe 79, verso 4;real;Não menos delle amado, que temido,;Nam menos delle amado que temido,
+Canto 2, estrofe 80, verso 1;real;Não somos roubadores, que passando;Nam somos roubadores, que passando
+Canto 2, estrofe 80, verso 3;real;"A ferro, &amp; a fogo, as gentes vão matando";"A ferro, &amp; a fogo, as gentes vão matando,"
+Canto 2, estrofe 80, verso 7;real;"Da India grande, &amp; rica, por mandado";"Da India grande &amp; rica, por mandado"
+Canto 2, cabeço (VEsq068);erro;OS LVSIADAS DE L. DE CA.;OS LVSIADAS DE L. DE CA.
+Canto 2, estrofe 81, verso 1;real;Que geração tam dura ahi de gente?;Que geraçam tam dura ahi de gente?
+Canto 2, estrofe 81, verso 5;real;Que ma tençam? que peito em nos se sente?;Que ma tençam? que peito em nòs se sente?
+Canto 2, estrofe 82, verso 6;real;Conduzidos do interprete diuino.;Conduzidos do Interprete diuino.
+Canto 2, estrofe 83, verso 1;real;E não cuydes, ô Rei, que não saisse,;E nam cuydes, ó Rei, que nam saisse,
+Canto 2, estrofe 83, verso 2;real;O nosso Capitão esclarecido;O nosso Capitam esclarecido
+Canto 2, estrofe 83, verso 3;real;A verte, ou a seruirte, porque visse;A verte, ou a seruirte, porque visse,
+Canto 2, estrofe 83, verso 8;real;Deixando a frota, em nenhũ porto, ou praia.;Deixando a frota em nenhũ porto, ou praia.
+Canto 2, estrofe 84, verso 2;real;Que os membros tem regidos da cabeça;Que os membros tem regidos da cabeça,
+Canto 2, estrofe 84, verso 3;real;Não quereras, pois tẽs de Rei o officio,;Nam quereras, pois tẽs de Rei o officio,
+Canto 2, estrofe 84, verso 5;real;"Mas as merçes, &amp; o grande beneficio,";"Mas as merces, &amp; o grande beneficio,"
+Canto 2, estrofe 84, verso 6;real;Que ora acha em ti, promete que conheça;Que ora acha em ti, promete que conheça,
+Canto 2, estrofe 84, verso 7;real;"Em tudo aquillo que elle &amp; os seus poderem,";"Em tudo aquillo que elle &amp; os seus podérem"
+Canto 2, estrofe 85, verso 1;erro;"Assi dizia, &amp; todos juntamente,";"Assi dizia, &amp; todos juntamente,"
+Canto 2, estrofe 85, verso 2;real;Hũs com outros em pratica fallando,;Hũs com outros em pratica fallando
+Canto 2, estrofe 85, verso 3;real;Louuauão muito o estamago da gente,;Louuauam muito o estamago da gente,
+Canto 2, estrofe 85, verso 4;real;"Que tantos Ceos &amp; mares vai passando,";"Que tantos ceos &amp; mares vai passando,"
+Canto 2, estrofe 86, verso 2;real;Responde ao Embaixador, que tanto estima;Responde ao Embaixador, que tãto estima
+Canto 2, estrofe 86, verso 6;erro;Pera vos ter o mundo em muyta estima.;Pera vos ter o mundo em muita estima.
+Canto 2, estrofe 86, verso 7;real;E quem vos fez mollesto tratamento,;E quem vos fez molesto tratamento,
+Canto 2, estrofe 86, verso 8;real;Não pode ter sobido pensamento.;Nam pode ter sobido pensamento.
+Canto 2, estrofe 87, verso 1;erro;De não sair em terra toda a gente,;De nam sair em terra toda a gente,
+Canto 2, estrofe 87, verso 2;real;Por obseruar a vsada preminencia,;Por obseruar a vsuda preminencia,
+Canto 2, estrofe 87, verso 5;real;Mas se lho o regimento não consente,;Mas se lho o regimento nam consente,
+Canto 2, estrofe 87, verso 6;real;Nem eu consentirey que a excelencia,;Nem eu consentirey que a excellencia,
+Canto 2, estrofe 87, verso 7;real;De peitos tão leais em si desfaça,;De peitos tam leais em si desfaça,
+Canto 2, estrofe 88, verso 1;real;Porem como a luz crastina chegada,;Porem como a luz crastina chegada
+Canto 2, estrofe 88, verso 2;real;Ao mundo for, em minhas almàdîas,;Ao mundo for, em minhas almàdias,
+Canto 2, estrofe 89, verso 2;real;"O filho de Latona, &amp; o mensageiro";"O filho de Latona, &amp; o mensageiro,"
+Canto 2, estrofe 89, verso 3;real;Coa embaixada alegre se partia;Co a embaxada alegre se partia
+Canto 2, estrofe 89, verso 5;real;Enchem se os peitos todos de alegria,;Enchemse os peitos todos de alegria,
+Canto 2, estrofe 89, verso 7;real;Pera acharem a terra que buscauão,;Pera acharem a terra que buscauam,
+Canto 2, estrofe 89, verso 8;real;E assi ledos a noite festejauão.;E assi ledos a noite festejauam.
+Canto 2, reclamo (VEsq070);real;Não;Nam
+Canto 2, estrofe 90, verso 1;real;Não faltão ali os rayos de arteficio,;Não faltam ali os rayos de artificio,
+Canto 2, estrofe 90, verso 3;erro;Fazem os Bombardeiros seu officio:;Fazem os Bombardeiros seu officio:
+Canto 2, estrofe 90, verso 5;erro;Mostrase dos Cyclopas o exercicio,;Mostrase dos Cyclopas o exercicio,
+Canto 2, estrofe 90, verso 6;real;Nas bombas que de fogo estão queimando,;Nas bombas que de fogo estam queimando,
+Canto 2, estrofe 90, verso 8;real;Instrumentos altissonos tangião.;Instrumentos altissonos tangiam.
+Canto 2, estrofe 91, verso 1;real;Respondem lhe da terra juntamente,;Respondenlhe da terra juntamente,
+Canto 2, estrofe 92, verso 1;erro;Mas ja o Ceo inquieto reuoluendo,;Mas ja o Ceo inquieto reuoluendo,
+Canto 2, estrofe 92, verso 5;real;Hião se as sombras lentas desfazendo,;Hiãose as sombras lentas desfazendo,
+Canto 2, estrofe 92, verso 8;erro;A ver a frota que no mar estaua.;A ver a frota que no mar estaua.
+Canto 2, reclamo (VEsq071);real;Vião se;Viãose
+Canto 2, estrofe 93, verso 4;real;Lustrão os panos da tecida seda:;Lustram os panos da tecida seda:
+Canto 2, estrofe 93, verso 5;real;Em lugar de guerreiras azagaias,;Em lugar de guerreiras azagaias.
+Canto 2, estrofe 94, verso 3;erro;Traz o Rei de Melinde, acompanhado;Tras o Rei de Melinde, acompanhado
+Canto 2, estrofe 94, verso 8;real;"De ouro, &amp; de seda, &amp; de algodão tecida.";"De ouro, &amp; de seda, &amp; de algodam tecida."
+Canto 2, estrofe 95, verso 7;real;Nas alparcas dos pês, em fim de tudo,;Nas alparcas dos pès, em fim de tudo,
+Canto 2, estrofe 95, verso 8;real;"Cobrem, ouro &amp; aljofar ao veludo.";"Cobrem ouro, &amp; aljofar ao veludo."
+Canto 2, estrofe 96, verso 4;real;"Que não offenda &amp; queime o Rei subido:";"Que nam offenda &amp; queime o Rei sobido:"
+Canto 2, estrofe 96, verso 5;real;"Musica traz na proa, estranha &amp; leda,";"Musica tras na proa, estranha &amp; leda,"
+Canto 2, estrofe 97, verso 3;real;A receber no mar o Melindano,;A receber no mar o Milindano,
+Canto 2, estrofe 97, verso 4;real;"Com lustrosa &amp; honrada companhia:";"Com lustrosa &amp; honrada companhia,"
+Canto 2, estrofe 97, verso 5;real;Vestido o Gama vem ao modo Hispano:;Vestido o Gama vem ao modo Hispano
+Canto 2, estrofe 97, verso 8;real;Carmesi, cor que a gente tanto preza.;Carmesi, cor, que a gente tanto preza:
+Canto 2, estrofe 98, verso 6;real;"Os golpes do gibão ajunta, &amp; achega:";"Os golpes do gibam ajunta, &amp; achega:"
+Canto 2, estrofe 99, verso 2;erro;Da tinta que dà o Mûrice excelente,;Da tinta que dà o Mùrice excellente,
+Canto 2, estrofe 100, verso 1;real;Sonorosas trombetas incitauão,;Sonorosas trombetas incitauam,
+Canto 2, estrofe 100, verso 2;real;Os animos alegres resoando,;Os animos alegres resonando,
+Canto 2, estrofe 100, verso 3;real;Dos Mouros os bateis o Mar coalhauão,;Dos Mouros os bateis o Mar coalhauam,
+Canto 2, estrofe 100, verso 5;erro;As bombardas horrissonas bramando,;As bombardas horrissonas bramando,
+Canto 2, estrofe 101, verso 1;real;Ia no batel entrou do Capitão;Ia no batel entrou do Capitam
+Canto 2, estrofe 101, verso 3;real;Elle coa cortesia, que a razão;Elle co a cortesia, que a razam
+Canto 2, estrofe 101, verso 5;real;"Cũas mostras de espanto, &amp; admiração,";"Cũas mostras de espanto, &amp; admiraçam"
+Canto 2, estrofe 101, verso 7;real;Como quem em muy grande estima tinha,;Como quem em muy grande estima tinha
+Canto 2, estrofe 102, verso 1;real;E com grandes palauras lhe offereçe,;E com grandes palauras lhe offerece,
+Canto 2, estrofe 102, verso 3;real;E que se mantimento lhe falleçe,;E que se mantimento lhe fallece,
+Canto 2, estrofe 102, verso 5;real;Diz lhe mais, que por fama bem conheçe;Dizlhe mais, que por fama bem conhece
+Canto 2, estrofe 102, verso 8;real;Com gente de sua ley tiuesse guerra.;Com gente de sua ley tiuesse guerrà.
+Canto 2, estrofe 103, verso 1;real;E como por toda Affrica se soa,;E como por toda Africa se soa,
+Canto 2, estrofe 103, verso 2;real;Lhe diz, os grandes feitos que fizerão,;Lhe diz, os grandes feitos que fizeram,
+Canto 2, estrofe 103, verso 3;real;Quando nella ganharão a coroa;Quando nella ganháram a coroa
+Canto 2, estrofe 103, verso 4;real;Do Reino, onde as Hesperidas viuerão:;Do Reino, onde as Hesperidas viueram:
+Canto 2, estrofe 103, verso 6;real;O menos que os de Luso mereçerão:;O menos que de Luso mereceram:
+Canto 2, estrofe 104, verso 1;real;O tu que so tiueste piedade,;O tu que so tiueste piedade
+Canto 2, estrofe 104, verso 4;real;Dos mares experimenta a furia insana.;Dos mares experimenta a furia insana,
+Canto 2, estrofe 104, verso 7;real;Pois que de ti tais obras reçebemos,;Pois que de ti tais obras recebemos,
+Canto 2, estrofe 104, verso 8;real;Te pague o que nos outros não podemos.;Te pague o que nos outros nam podemos.
+Canto 2, assinatura (VEsq075);erro;E 4;E 4
+Canto 2, estrofe 105, verso 4;real;"Refugio achamos bom, fido, &amp; jocundo:";"Refugio achamos bom, fido &amp; jocundo:"
+Canto 2, estrofe 105, verso 7;erro;"Onde quer que eu viuer, com fama &amp; gloria,";"Onde quer que eu viuer, com fama &amp; gloria"
+Canto 2, estrofe 106, verso 1;real;Isto dizendo, os barcos vão remando,;Isto dizendo, os barcos vam remando,
+Canto 2, estrofe 106, verso 3;real;"Vão as naos, hũa &amp; hũa rodeando,";"Vam as naos, hũa &amp; hũa rodeando,"
+Canto 2, estrofe 106, verso 7;real;E as trombetas canoras lhe tangião,;E as trombetas canoras lhe tangiam,
+Canto 2, estrofe 106, verso 8;real;Cos anafis os Mouros respondião.;Cos anafis os Mouros respondiam.
+Canto 2, estrofe 108, verso 1;real;Em praticas o Mouro diferentes,;Em praticas o Mouro differentes,
+Canto 2, estrofe 108, verso 3;real;"Pelas guerras famosas &amp; excelentes,";"Pelas guerras famosas &amp; excellentes,"
+Canto 2, estrofe 108, verso 4;real;Co pouo àuidas, que a Mafoma adora:;Co pouo auidas, que a Mafoma adora:
+Canto 2, estrofe 109, verso 1;real;Mas antes valeroso Capitão,;Mas antes valeroso Capitam,
+Canto 2, estrofe 109, verso 3;real;"Da terra tua o clima, &amp; região";"Da terra tua o clima, &amp; regiam,"
+Canto 2, estrofe 109, verso 4;real;Do Mundo onde morais distintamente,;Do mundo onde morais distintamente,
+Canto 2, estrofe 109, verso 5;real;E assi de vossa antiga geração,;E assi de vossa antiga geraçam,
+Canto 2, estrofe 110, verso 2;real;Longos, em que te traz o Mar yrado,;Longos, em que te tras o Mar yrado,
+Canto 2, estrofe 110, verso 4;real;Que a nossa Affrica ruda tem criado;Que a nossa Africa ruda tem criado
+Canto 2, estrofe 110, verso 8;real;"O Vento dorme, o Mar &amp; as ondas jazem.";"O Vento dorme, o mar &amp; as ondas jazem."
+Canto 2, reclamo (VEsq077);real;E não;E nam
+Canto 2, estrofe 111, verso 1;erro;E não menos co tempo se pareçe,;E não menos co tempo se pareçe,
+Canto 2, estrofe 111, verso 3;erro;Que quem ha, que por fama não conheçe;Que quem ha, que por fama nam conhece
+Canto 2, estrofe 111, verso 5;real;Não tanto desuiado resplandeçe,;Nam tanto desuiado resplandece,
+Canto 2, estrofe 111, verso 7;real;Que os Melindanos tem tam rudo peito,;Que os Milindanos tem tam rudo peito,
+Canto 2, estrofe 111, verso 8;real;Que não estimem muito hum grande feito.;Que nam estimem muito hum grande feito.
+Canto 2, estrofe 112, verso 1;real;Cometerão soberbos os Gigantes,;Cometeram soberbos os Gigantes,
+Canto 2, estrofe 112, verso 4;real;"O Reino de Plutão horrendo &amp; escuro,";"O reino de Plutam horrendo &amp; escuro,"
+Canto 2, estrofe 112, verso 6;real;"Não menos he trabalho illustre, &amp; duro,";"Não menos he trabalho illustre, &amp; duro"
+Canto 2, estrofe 112, verso 8;real;Que outrem cometa a furia de Nereo.;Que outrem cometa a furia de Nereo:
+Canto 2, estrofe 113, verso 2;real;Do sutil Tesifonio fabricado,;Do sotil Tesifonio fabricado,
+Canto 2, estrofe 113, verso 7;real;Mais razão ha que queira eterna gloria;Mais razam ha que queira eterna gloria
 Canto 3, estrofe 1, verso 6;real;De quem Orpheo pariste, o linda Dama:;De quem Orpheo pariste, o linda dama:
 Canto 3, estrofe 1, verso 7;real;Nunca por Daphne, Clicie, ou Leucothôe;Nunca por Daphne, Clicie, ou Leucothòe
 Canto 3, estrofe 1, verso 8;real;Te negue o Amor diuido, como soe.;Te negue o Amar diuido como sôe.
@@ -261,6 +563,7 @@ Canto 3, estrofe 3, verso 7;real;Não me manda contar estranha historia:;Não me
 Canto 3, estrofe 4, verso 4;real;Que louuor tão sospeito mal me esteja,;Que louuor tam sospeito mal me esteja,
 Canto 3, estrofe 4, verso 8;erro;"Irey contra o que deuo, &amp; serey breue.";"Irey contra o que deuo, &amp; serey breue."
 Canto 3, estrofe 5, verso 2;real;He não poder mentir no que disser,;He nam poder mentir no que disser,
+Canto 3, cabeço (VEsq081);real;CANTO TERCEIRO;CANTO TERCEIRO.
 Canto 3, estrofe 7, verso 2;real;Com Asia se auizinha: mas o Rio;Com Azia se auizinha: mas o Rio
 Canto 3, estrofe 7, verso 3;erro;Que dos montes Rifeios vay correndo,;Que dos montes Rifeios vay correndo,
 Canto 3, estrofe 7, verso 8;real;Não vê mais que a memoria o nauegante.;Nam vè mais que a memoria o nauegante.
@@ -271,6 +574,246 @@ Canto 3, estrofe 9, verso 5;real;Mas quem tão fora estaua da verdade,;Mas quem 
 Canto 3, estrofe 9, verso 6;erro;(Ia que o juyzo humano tanto erra:);( Ia que o juyzo humano tanto erra:)
 Canto 3, estrofe 9, verso 8;real;Ao campo Damasceno o perguntára.;Ao campo Damasceno o perguntàra.
 Canto 3, estrofe 10, verso 2;real;A Lapia fria, a inculta Noruega,;A Lapia fria, a inculta Noroega,
+Canto 3, estrofe 10, verso 4;real;Das victorias que Italia não lhe nega;Das victorias que Italia nam lhe nega
+Canto 3, estrofe 10, verso 5;erro;Aqui, em quanto as agoas não refrea,;Aqui, em quanto as agoas nam refrea,
+Canto 3, estrofe 10, verso 7;real;Hum braço do Sarmatico Occeoano,;Hum braço do Sarmatico Occeano,
+Canto 3, estrofe 12, verso 3;erro;Estão os Traces de robusto peito,;Estam os Traces de robusto peito,
+Canto 3, estrofe 12, verso 5;real;Onde co Hemo, o Rodope sugeito;Onde co Hemo, o Rodope sogeito
+Canto 3, estrofe 13, verso 1;real;Logo de Macedonia estão as gentes,;Logo de Macedonia estam as gentes,
+Canto 3, estrofe 13, verso 3;real;E vos tambem, o terras excelentes,;E vos tambem, o terras excellentes,
+Canto 3, estrofe 13, verso 8;real;E não menos por armas, que por letras.;E não menos por armas que por letras.
+Canto 3, estrofe 14, verso 1;erro;"Logo os Dalmatas viuem, &amp; no seio,";"Logo os Dalmatas viuem, &amp; no seio,"
+Canto 3, estrofe 14, verso 3;erro;A soberba Veneza estâ no meio;A soberba Veneza està no meio
+Canto 3, estrofe 14, verso 7;erro;Braço forte, de gente sublimada,;Braço forte, de gente sublimada,
+Canto 3, estrofe 14, verso 8;erro;Não menos nos engenhos que na espada:;Não menos nos engenhos que na espada.
+Canto 3, estrofe 15, verso 1;real;Em torno o cerca o Reino Neptunino,;Em torno o cerca o Reino Neptonino,
+Canto 3, estrofe 15, verso 7;erro;Pobre està ja de antiga potestade,;Pobre està ja de antiga potestade,
+Canto 3, estrofe 16, verso 2;real;Cos Cesareos Triumfos foy no mundo,;Cos Cesarios Triumfos foy no mundo,
+Canto 3, estrofe 16, verso 3;real;"Que do Sequàna, &amp; Rôdano he regada,";"Que do Sequàna, &amp; Ròdano he regada,"
+Canto 3, estrofe 16, verso 6;real;Pyrene se aleuantão, que segundo;Pyrene se aleuantam, que segundo
+Canto 3, estrofe 16, verso 7;real;Antiguidades contão, quando arderão,;Antiguidades contam, quando ardèram,
+Canto 3, estrofe 16, verso 8;erro;"Rios de ouro, &amp; de prata antão corrèrão.";"Rios de ouro, &amp; de prata antam corrèrão."
+Canto 3, estrofe 17, verso 5;real;Mas nunca poderà, com força, ou manha,;Mas nunca poderà, com força, ou manha
+Canto 3, estrofe 17, verso 7;erro;"Que lha não tire o esforço &amp; ousadia,";"Que lha nam tire o esforço &amp; ousadia,"
+Canto 3, cabeço (VEsq085);real;CANTO TERCEIRO;CANTO TERCEIRO.
+Canto 3, estrofe 18, verso 5;erro;Com nações differentes se engrandece,;Com nações differentes se engrandece,
+Canto 3, estrofe 19, verso 2;real;Sujeitando Partênope inquieta,;Sojeitando Partènope inquieta,
+Canto 3, estrofe 19, verso 3;real;O Nauarro, as Asturias, que reparo;O Nauarro, as Austrias, que reparo
+Canto 3, estrofe 19, verso 4;erro;Ia forão, contra a gente Mahometa,;Ia foram, contra a gente Mahometa,
+Canto 3, estrofe 19, verso 6;real;Castelhano, a quem fez o seu Planeta,;Castelhauo, a quem fez o seu Planeta
+Canto 3, estrofe 20, verso 7;real;"Deitando o de si fora, &amp; la na ardente";"Deitandoo de si fora, &amp; la na ardente"
+Canto 3, estrofe 20, verso 8;real;Affrica estar quieto o nam consente.;Africa estar quieto o nam consente.
+Canto 3, estrofe 21, verso 1;erro;Esta he a ditosa patria minha amada,;Esta he a ditosa patria minha amada,
+Canto 3, estrofe 21, verso 2;erro;Aa qual se o Ceo me da, que eu sem perigo;Aa qual se o Ceo me da, que eu sem perigo
+Canto 3, estrofe 21, verso 6;real;De Luso, ou Lysa: que de Bacho antigo,;De Lufo, ou Lysa, que de Baco antigo,
+Canto 3, estrofe 21, verso 7;real;Filhos forão pareçe, ou companheiros,;Filhos foram parece, ou companheiros,
+Canto 3, estrofe 21, verso 8;real;E nella antam os Incolas primeiros.;E nella entam os Incolas primeiros.
+Canto 3, estrofe 22, verso 2;real;Se ve, que de homem forte os feitos teue,;Se vè, que de homem forte os feitos teue,
+Canto 3, estrofe 22, verso 3;real;Cuja fama, ninguem virà que dome,;Cuja fama, ninguem virá que dome,
+Canto 3, estrofe 22, verso 4;real;Pois a grande de Roma não se atreue:;Pois a grande de Roma nam se atreue:
+Canto 3, estrofe 22, verso 6;real;"Por decreto do, Ceo ligeiro, &amp; leue,";"Por decreto, do Ceo ligeiro, &amp; leue,"
+Canto 3, estrofe 23, verso 1;real;Hum Rei, por nome Affonso, foy na Espanha,;Hum Rei, por nome Affonso, foy na Espanha
+Canto 3, estrofe 23, verso 4;real;"A muitos fez perder a vida, &amp; a terra:";"A muytos fez perder a vida, &amp; a terra:"
+Canto 3, estrofe 23, verso 7;real;Muitos, pera na guerra esclarecerse,;Muitos pera na guerra esclarecerse,
+Canto 3, estrofe 23, verso 8;real;"Vinhão a elle, &amp; aa morte offerecerse.";"Vinham a elle, &amp; aa morte offerecerse."
+Canto 3, estrofe 24, verso 5;real;"Despois que em feitos altos &amp; subidos.";"Despois que em feitos altos &amp; subidos,"
+Canto 3, estrofe 24, verso 7;real;Quis o famoso Affonso, que obras tais,;Quis o famoso Affonso, que obras taes,
+Canto 3, estrofe 24, verso 8;real;"Leuassem premio digno, &amp; dões igoais.";"Leuassem premio digno, &amp; dões iguaes."
+Canto 3, estrofe 25, verso 2;erro;Filho de hum Rei de Vngria exprimentado,;Filho de hum Rei de Vngria exprimentado,
+Canto 3, estrofe 25, verso 3;real;Portugal ouue em sorte, que no Mundo;Portugal ouue em sorte, que no mundo
+Canto 3, estrofe 25, verso 5;erro;E pera mais sinal damor profundo,;E pera mais sinal damor profundo,
+Canto 3, estrofe 26, verso 2;erro;Da escraua Agar, victorias grandes teue,;Da escrua Agar, victorias grandes teue,
+Canto 3, estrofe 26, verso 6;real;Deulhe o supremo Deos, em tempo breue,;Deulhe o supremo Deos, em tempo breue
+Canto 3, estrofe 27, verso 5;real;Que não tendo Gotfredo a quem resista,;Que nam tendo Gotfredo a quem resista,
+Canto 3, estrofe 27, verso 7;real;Muitos que nestas guerras o ajudárão,;Muitos que nestas guerras o ajudáram,
+Canto 3, estrofe 27, verso 8;real;Pera seus senhorios se tornàrão.;Pera seus senhorios se tornáram.
+Canto 3, estrofe 29, verso 1;real;Mas o velho rumor, não sey se errado,;Mas o velho rumor, nam sey se errado,
+Canto 3, estrofe 29, verso 2;real;Que em tanta antiguidade não ha certeza,;Que em tanta antiguidade nam ha certeza,
+Canto 3, estrofe 29, verso 4;real;Do segundo Hymeneo, não se despreza:;Do segundo Hymeneo, nam se despreza:
+Canto 3, cabeço (VEsq089);real;CANTO TERCEIRO;CANTO TERCEIRO.
+Canto 3, estrofe 30, verso 2;erro;Se chamaua, do Auô tomando o nome,;Se chamaua, do Auò tomando o nome,
+Canto 3, estrofe 30, verso 3;real;Vendose em suas terras não ter parte,;Vendose em suas terras nam ter parte,
+Canto 3, estrofe 30, verso 4;real;"Que a mãy com seu marido as mãda &amp; come,";"Que a mãy cõ seu marido as mãda &amp; come,"
+Canto 3, estrofe 30, verso 5;real;Feruendo lhe no peito o duro Marte,;Feruendolhe no peito o duro Marte,
+Canto 3, estrofe 30, verso 6;erro;Imagina consigo como as tome.;Imagina consigo como as tome.
+Canto 3, estrofe 31, verso 2;real;Co 'sangue proprio da intestina guerra,;Co sangue proprio da intestina guerra,
+Canto 3, estrofe 31, verso 4;real;"A seu filho negaua o amor, &amp; a terra,";"A seu filho negaua o amor, &amp; a terra"
+Canto 3, estrofe 31, verso 6;erro;E não ve a soberba, o muito que erra.;E nam ve a soberba, o muito que erra
+Canto 3, estrofe 31, verso 8;real;Mas nella o sensual era maior.;Mas nella o sensual era o mayor.
+Canto 3, estrofe 32, verso 3;erro;Da maldade dos pais, da culpa alheia,;Da maldade dos pais, da culpa alheia,
+Canto 3, estrofe 32, verso 6;real;São as causas deste erro principais.;Sam as causas deste erro principais.
+Canto 3, estrofe 33, verso 2;erro;"Do padrasto &amp; da inica mãy leuaua,";"Do padrasto &amp; da inica mãy leuaua,"
+Canto 3, estrofe 33, verso 4;erro;Que primeiro contra elle pelejaua:;Que primeiro contra elle pelejaua:
+Canto 3, estrofe 33, verso 8;real;Tanta veneração aos pais se deue.;Tanta veneraçam aos pais se deue.
+Canto 3, estrofe 34, verso 5;real;Em batalha cruel, o peito humano,;Em trabalho cruel, o peito humano,
+Canto 3, estrofe 34, verso 6;real;Ajudado da Angelica defesa.;Ajudado da Angelica defesa
+Canto 3, estrofe 34, verso 7;real;Não so contra tal furia se sustenta:;Nam so contra tal furia se sustenta:
+Canto 3, estrofe 34, verso 8;erro;Mas o inimigo asperrimo affugenta.;Mas o inimigo asperrimo affugenta.
+Canto 3, estrofe 35, verso 2;erro;Principe, em Guimarães està cercado,;Principe, em Guimarães està cercado,
+Canto 3, estrofe 35, verso 7;erro;Que de outra arte podêra ser perdido,;Que de outra arte podéra ser perdido,
+Canto 3, estrofe 35, verso 8;real;Segundo estaua mal aperçebido.;Segundo estaua mal apercebido.
+Canto 3, estrofe 36, verso 2;real;Que seu senhor não tinha resistencia,;Que seu senhor nam tinha resistencia,
+Canto 3, estrofe 36, verso 7;real;De Egas moniz mas não consente o peito;De Egas Moniz: mas nam consente o peito
+Canto 3, estrofe 37, verso 2;real;Em que o Rei Castelhano ja agoardaua,;Em que o Rei Castelhano ja aguardaua,
+Canto 3, estrofe 37, verso 6;real;O que delle Castella não cuydaua,;O que delle Castella nam cuidaua,
+Canto 3, estrofe 38, verso 1;erro;"E com seus filhos &amp; molher se parte,";"E com seus filhos &amp; molher se parte,"
+Canto 3, estrofe 38, verso 3;erro;"Descalços, &amp; despidos, de tal arte,";"Descalços, &amp; despidos, de tal arte,"
+Canto 3, estrofe 38, verso 8;erro;A te pagar co a vida o prometido.;A te pagar co a vida o prometido.
+Canto 3, estrofe 39, verso 4;erro;Dos fracos satisfaz a fera morte.;Dos fracos satisfaz a fera morte.
+Canto 3, estrofe 39, verso 8;erro;"De Scinis, &amp; do touro de Perillo.";"De Scinis, &amp; do touro de Perillo."
+Canto 3, estrofe 40, verso 2;erro;Que ja na vida a morte tem bebido,;Que ja na vida a morte tem bebido,
+Canto 3, estrofe 40, verso 3;real;"Poem no çepo a garganta: &amp; ja entregado,";"Poem no cepo a garganta: &amp; ja entregado,"
+Canto 3, estrofe 40, verso 8;real;Mais pode em fim que a Ira a Piedade.;Mais pode em fim que a Ira a piedade.
+Canto 3, estrofe 41, verso 2;real;De vassallo, que a tanto se obrigaua,;De vassallo que a tanto se obrigaua,
+Canto 3, estrofe 41, verso 6;real;Que mil vezes dizendo suspiraua.;Que mil vezes dizendo suspiraua,
+Canto 3, estrofe 41, verso 7;real;Que mais o seu Zopiro são prezâra,;Que mais o seu Zopiro são prezàra,
+Canto 3, estrofe 42, verso 7;erro;Defronte do inimigo Sarraceno,;Defronte do inimigo Sarraceno,
+Canto 3, estrofe 42, verso 8;erro;"Posto que em força, &amp; gente tam pequeno.";"Posto que em força &amp; gente tam pequeno."
+Canto 3, estrofe 43, verso 2;real;Senão no summo Deos, que o Ceo regia,;Senam no summo Deos, que o Ceo regia,
+Canto 3, estrofe 43, verso 5;erro;Iulga qualquer juyzo sossegado,;Iulga qualquer juyzo sossegado
+Canto 3, estrofe 44, verso 4;erro;Da guerra, onde se alcança a illustre fama:;Da guerra, onde se alcança a illustre fama:
+Canto 3, estrofe 44, verso 5;erro;Seguem guerreiras Damas seus amigos,;Seguem guerreiras Damas seus amigos,
+Canto 3, estrofe 44, verso 6;erro;"Imitando a fermosa &amp; forte Dama,";"Imitando a fermosa &amp; forte Dama,"
+Canto 3, estrofe 44, verso 7;real;De quem tanto os Troyanos se ajudârão,;De quem tanto os Troyanos se ajudàram
+Canto 3, estrofe 44, verso 8;erro;E as que o Termodonte ja gostârão.;E as que o Termodonte ja gostàram.
+Canto 3, estrofe 45, verso 2;real;As Estrellas do Pollo ja apartaua,;As estrellas do Polo ja apartaua,
+Canto 3, estrofe 45, verso 3;real;Quando na Cruz o Filho de Maria,;Quando na Cruz o filho de Maria,
+Canto 3, estrofe 45, verso 4;real;Amostrando se a Affonso o animaua:;Amostrandose a Affonso o animaua:
+Canto 3, estrofe 45, verso 6;real;Na Fê todo inflamado assi gritaua.;Na Fè todo inflamado assi gritaua.
+Canto 3, estrofe 45, verso 8;real;E não a my que creio o que podeis.;E nam a my que creio o que podeis.
+Canto 3, estrofe 46, verso 2;real;Portuguesa, inflamados leuantauão,;Portuguesa, inflamados leuantauam,
+Canto 3, estrofe 46, verso 3;real;Por seu Rei natural, este excelente;Por seu Rei natural, este excellente
+Canto 3, estrofe 46, verso 4;real;Principe, que do peito tanto amauão:;Principe, que do peito tanto amauam:
+Canto 3, estrofe 46, verso 6;real;Dos imigos, gritando o ceo tocauão:;Dos imigos, gritando o ceo tocauam:
+Canto 3, estrofe 46, verso 8;erro;Por Affonso alto Rei de Portugal.;Por Affonso alto Rei de Portugal.
+Canto 3, estrofe 47, verso 1;real;"Qoal cos gritos &amp; vozes incitado,";"Qual cos gritos &amp; vozes incitado,"
+Canto 3, estrofe 47, verso 4;real;Na força està do corno temeroso:;Na força está do corno temeroso:
+Canto 3, estrofe 48, verso 2;real;"Por Deos &amp; polo pouo juntamente,";"Por Deos, &amp; polo pouo juntamente,"
+Canto 3, estrofe 48, verso 5;real;Leuantão nisto os perros o alarido;Leuantam nisto os perros o larido
+Canto 3, estrofe 48, verso 8;real;Instromentos de guerra tudo atroão.;Instrumentos de guerra tudo atroão.
+Canto 3, estrofe 49, verso 5;real;A pastoral companha, que deitada,;A pastoral companha, que deitada
+Canto 3, estrofe 50, verso 1;erro;"Desta arte o Mouro atonito &amp; toruado,";"Desta arte o Mouro atonito &amp; toruado,"
+Canto 3, estrofe 50, verso 2;real;Toma sem tento as armas muy depressa,;Toma sem tento as armas muy de pressa
+Canto 3, estrofe 50, verso 3;real;Não foge: mas espera confiado,;Nam foge: mas espera confiado,
+Canto 3, estrofe 50, verso 7;erro;"Hũs caem meios mortos, &amp; outros vão";"Hũs caem meios mortos, &amp; outros vão"
+Canto 3, reclamo (VEsq095);erro;Ali;Ali
+Canto 3, estrofe 51, verso 3;erro;E os animais correndo furiosos,;E os animais correndos furiosos,
+Canto 3, estrofe 51, verso 4;erro;Que Neptuno amostrou ferindo a terra:;Que Neptuno amostrou ferindo a terra:
+Canto 3, estrofe 51, verso 8;erro;"Rompe, corta, desfaz, a bola &amp; talha.";"Rompe, corta, desfaz, abola &amp; talha."
+Canto 3, estrofe 52, verso 1;real;Cabeças pelo campo vão saltando,;Cabeças pelo campo vam saltando,
+Canto 3, estrofe 52, verso 4;real;Palida a cor, o gesto amortecido:;Palida a cor, o gesto amortecido.
+Canto 3, estrofe 52, verso 5;real;Ia perde o campo o exercito nefando,;Ia perde o campo o exercito nefando
+Canto 3, estrofe 52, verso 6;erro;Correm rios do sangue desparzido;Correm rios de sangue desparzido
+Canto 3, estrofe 52, verso 7;erro;Com que tambem do campo a cor se perde;Com que tambem do campo a cor se perde,
+Canto 3, estrofe 52, verso 8;erro;"Tornado Carmesi de branco &amp; verde.";"Tornando carmesi de branco &amp; verde."
+Canto 3, estrofe 53, verso 3;erro;"Desbaratado &amp; roto o Mauro Hispano,";"Desbaratado &amp; roto o Mauro Hispano,"
+Canto 3, estrofe 53, verso 6;erro;Que agora esta victoria certifica:;Que agora esta victoria certifica:
+Canto 3, estrofe 53, verso 7;erro;Cinco escudos azues esclarecidos,;Cinco escudos azues esclarecidos,
+Canto 3, estrofe 53, verso 8;erro;Em sinal destes cinco Reis vencidos.;Em sinal destes cinco Reis vencidos.
+Canto 3, estrofe 54, verso 1;erro;E nestes cinco escudos pinta os trinta;E nestes cinco escudos pinta os trinta
+Canto 3, estrofe 54, verso 2;erro;Dinheiros, porque Deos fora vendido,;Dinheiros, porque Deos fora vendido,
+Canto 3, estrofe 54, verso 5;erro;Em cada hum dos cinco, cinco pinta,;Em cada hum dos cinco, cinco pinta,
+Canto 3, estrofe 54, verso 6;erro;Porque assi fica o numero comprido:;Porque assi fica o numero comprido:
+Canto 3, estrofe 55, verso 2;real;Era esta grão victoria, o Rei subido;Era esta gram victoria, o Rei sobido
+Canto 3, estrofe 55, verso 5;erro;Com esta a forte Arronches sojugada;Com esta a forte Arronches sojugada
+Canto 3, estrofe 56, verso 3;real;E nas serras da Lua conhecidas,;E nas serras da Lũa conhecidas,
+Canto 3, estrofe 56, verso 6;erro;Nas fontes, vão fugindo ao doçe laço:;Nas fontes, vão fugindo ao doçe laço:
+Canto 3, estrofe 57, verso 1;real;E tu nobre Lisboa, que no Mundo,;E tu nobre Lixboa, que no Mundo,
+Canto 3, estrofe 57, verso 3;erro;Que edificada foste do facundo,;Que edificada foste do facundo,
+Canto 3, estrofe 57, verso 5;erro;Tu a quem obedece o Mar profundo,;Tu a quem obedece o Mar profundo,
+Canto 3, estrofe 57, verso 6;real;Obedeceste aa força Portuguesa.;Obedeceste aa força Portuguesa:
+Canto 3, estrofe 58, verso 2;erro;E da fria Bretanha conduzidos,;E da fria Bretanha conduzidos,
+Canto 3, estrofe 58, verso 3;erro;A destruir o pouo Sarraceno,;A destruir o pouo Sarraceno,
+Canto 3, estrofe 58, verso 4;erro;Muitos com tenção sancta erão partidos,;Muitos com tençam sancta erão partidos,
+Canto 3, estrofe 58, verso 5;erro;Entrando a boca ja, do Tejo ameno,;Entrando a boca ja, do Tejo ameno,
+Canto 3, estrofe 58, verso 6;real;Co arrayal do grande Affonso vnidos.;Co arrayal do grande Affonso vnidos:
+Canto 3, estrofe 58, verso 7;real;Cuja alta fama antão subia aos ceos,;Cuja alta fama antam subia aos ceos,
+Canto 3, estrofe 58, verso 8;real;Foy posto cerco aos muros Vlisseos.;Foy posto cerco aos muros Vlysseos.
+Canto 3, estrofe 59, verso 1;real;Cinco vezes a Lũa se escondêra,;Cinco vezes a Lũa se escondèra,
+Canto 3, estrofe 59, verso 2;real;E outras tantas mostrâra cheio o rosto,;E outras tantas mostràra cheio o rosto,
+Canto 3, estrofe 59, verso 3;real;Quando a Cidade entrada se rendêra,;Quando a Cidade entrada se rendéra,
+Canto 3, estrofe 59, verso 6;erro;Quanto obrigaua o firme prosuposto:;Quanto obrigaua o firme prosuposto:
+Canto 3, estrofe 60, verso 1;erro;Desta arte em fim tomada se rendeo,;Desta arte em fim tomada se rendeo,
+Canto 3, estrofe 60, verso 6;erro;"Que o Ibero o vio, &amp; o Tejo amedrontados.";"Que o Ibero o vio, &amp; o Tejo amedrontados."
+Canto 3, estrofe 60, verso 7;erro;E em fim co Betis tanto algum podêrão,;E em fim co Betis tanto algum podèram,
+Canto 3, estrofe 60, verso 8;real;Que aa terra de Vandalia nome dêrão.;Que aa terra de Vandalia nome dèram.
+Canto 3, estrofe 61, verso 3;real;Não pode resistir aa força dura;Nam pode resistir aa força dura
+Canto 3, estrofe 61, verso 7;real;O tom das frescas agoas, entre as pedras,;O tom das frecas agoas, entre as pedras,
+Canto 3, estrofe 62, verso 1;real;E vos tambem, o terras transtaganas,;E vos tàmbem, o terras transtaganas,
+Canto 3, estrofe 62, verso 2;real;Affamadas co dom da flaua Ceres,;Affamdas co dom da flaua Ceres,
+Canto 3, estrofe 62, verso 4;real;"Entregando lhe os muros, &amp; os poderes.";"Entregandolhe os muros &amp; os poderes."
+Canto 3, estrofe 62, verso 7;real;"Que Eluas, &amp; Moura, &amp; Serpa conhecidas,";"Que Eluas, &amp; Moura, &amp; Serpa conhecidas"
+Canto 3, estrofe 62, verso 8;erro;E Alcaçare do sal, estão rendidas.;E Alcaçare do sal, estam rendidas.
+Canto 3, estrofe 63, verso 3;real;Onde ora as agoas nitidas de argento,;Onde ora as agoas nitidas de argenta,
+Canto 3, estrofe 63, verso 4;real;"Vem sustentar de longo a terra, &amp; a gente,";"Vem sostentar de longo a terra &amp; a gente,"
+Canto 3, estrofe 63, verso 6;real;Nos ares se aleuantão nobremente.;Mos ares se aleuantam nobremente.
+Canto 3, estrofe 63, verso 8;real;De Giraldo, que medos não temia.;De Giraldo, que medos nam temia.
+Canto 3, estrofe 64, verso 3;real;Affonso que naõ sabe sosegar,;Affonso que nam sabe sossegar,
+Canto 3, estrofe 64, verso 5;real;Não se lhe pode muito sustentar;Nam selhe pode muito sostentar
+Canto 3, estrofe 65, verso 1;real;Com estas sojugada foy Palmella,;Com estas sujugada foy Polmella,
+Canto 3, estrofe 65, verso 2;real;"E a piscosa Cizimbra, &amp; juntamente,";"E a piscosa Cizimbra, &amp; juntamente"
+Canto 3, estrofe 65, verso 3;real;Sendo ajudado mais de sua estrella,;Sendo ajudado mais de sua estrella
+Canto 3, estrofe 65, verso 6;erro;Que a socorrella vinha deligente.;Que a socorrella vinha diligente.
+Canto 3, estrofe 65, verso 7;real;Pela fralda da serra descuydodo,;Pela fralda da serra descuydado,
+Canto 3, cabeço (VEsq101);real;CANTO TERCEIRO;CANTO TERCEIRO.
+Canto 3, estrofe 66, verso 3;erro;"Innumeros piões, darmas &amp; de ouro";"Innumeros piões, darmas &amp; de ouro"
+Canto 3, estrofe 66, verso 6;erro;Cos ciumes da vaca, arreceosos,;Cos ciumes da vaca, arreceosos,
+Canto 3, estrofe 66, verso 7;real;"Sentindo gente o bruto, &amp; cego amante";"Sentindo gente o bruto &amp; cego amante"
+Canto 3, estrofe 67, verso 1;real;Desta arte Affonso subito mostrado,;Desta arte Affonso subito mostrado
+Canto 3, estrofe 67, verso 2;erro;Na gente da, que pasa bem segura,;Na gente da, que passa bem segura,
+Canto 3, estrofe 67, verso 6;erro;So de seguillo o exercito procura.;So de seguillo o exercito procura.
+Canto 3, estrofe 67, verso 7;real;Sendo estes que fizerão tanto aballo,;Sendo estes que fizeram tanto aballo,
+Canto 3, estrofe 68, verso 2;erro;O grão Rei incansabil, ajuntando;O gram Rei incansabil, ajuntando
+Canto 3, estrofe 68, verso 8;real;Que a fez fazer aas outras companhia.;Que a faz fazer aas outras companhia.
+Canto 3, estrofe 69, verso 2;real;O castigo daquelle que o mereçe,;O castigo daquelle que o merece,
+Canto 3, estrofe 69, verso 4;erro;Ou por segredos que homem não conheçe,;Ou por segredos que homem nam conhece
+Canto 3, estrofe 69, verso 5;erro;Se ate qui sempre o forte Rei resguarda,;Se ate qui sempre o forte Rei resguarda,
+Canto 3, estrofe 69, verso 6;real;Dos perigos a que elle se offereçe.;Dos perigos a que elle se offerece.
+Canto 3, estrofe 69, verso 7;erro;Agora lhe não deixa ter defesa,;Agora lhe nam deixa ter defesa,
+Canto 3, estrofe 69, verso 8;erro;Da maldição da mãy que estaua presa.;Da maldiçam da mãy que estaua presa.
+Canto 3, estrofe 70, verso 1;real;Que estando na cidade que cercâra,;Que estando na cidade que cercára,
+Canto 3, estrofe 70, verso 3;erro;Por que a conquista della lhe tomâra,;Porque a conquista della lhe tomára,
+Canto 3, estrofe 70, verso 4;real;"De Lião sendo, &amp; não dos Portugueses.";"De Lião sendo, &amp; nam dos Portugueses:"
+Canto 3, estrofe 70, verso 7;real;Que em ferros quebra as pernas, indo aceso;Que em ferros quebra as pernas, indo aceso,
+Canto 3, estrofe 71, verso 1;real;O famoso Pompeyo não te pene,;O famoso pompeyo nam te pene,
+Canto 3, estrofe 71, verso 3;erro;Nem ver que a justa Nemesis ordene,;Nem ver que a justa Nemesis ordene,
+Canto 3, estrofe 71, verso 5;erro;Posto que o frio Fasis, ou Syene;Posto que o frio Fasis, ou Syene
+Canto 3, estrofe 71, verso 6;erro;Que pera nenhum cabo a sombra inclina:;Que pera nenhum cabo a sombra inclina:
+Canto 3, estrofe 72, verso 2;real;"Eniocos, &amp; Colcos, cuja fama";"Eniocos: &amp; Colcos, cuja fama"
+Canto 3, estrofe 72, verso 3;real;"O Veo dourado estende: &amp; os Capadoçes,";"O veo dourado estende: &amp; os Capadoces,"
+Canto 3, estrofe 72, verso 5;erro;"E que o molles Sofenos, &amp; os Atroces,";"E que o molles Sofenes, &amp; os Atroces,"
+Canto 3, estrofe 72, verso 8;erro;"Estâ noutro mais alto &amp; sancto Monte.";"Está noutro mais alto &amp; sancto Monte."
+Canto 3, estrofe 73, verso 3;real;Ia vencedor te vissem, não te espante;Ia vencedor te vissem, nam te espante
+Canto 3, estrofe 73, verso 5;erro;"Porque Affonso veras soberbo &amp; ouante,";"Porque Affonso veras soberbo &amp; ouante"
+Canto 3, estrofe 74, verso 2;erro;Do diuino juyzo castigado,;Do diuino juyzo castigado,
+Canto 3, estrofe 74, verso 5;real;E despois que do martyre Vicente,;E despois que do Martyre Vicente,
+Canto 3, estrofe 74, verso 6;erro;O sanctissimo corpo venerado.;O sanctissimo corpo venerado.
+Canto 3, estrofe 74, verso 7;erro;Do sacro promontorio conhecido,;Do sacro promontorio conhecido
+Canto 3, estrofe 74, verso 8;real;Aa cidade Vlissea foy trazido.;Aa cidade Vlyssea foy trazido.
+Canto 3, assinatura (VEsq103);erro;G 2;G 2
+Canto 3, reclamo (VEsq103);erro;Porq̃;Porq̃
+Canto 3, estrofe 75, verso 2;erro;Ao forte filho manda o lasso velho,;Ao forte filho manda o lasso velho,
+Canto 3, estrofe 75, verso 3;real;Que aas terras se passasse dalentejo,;Que as terras se passasse dalentejo,
+Canto 3, estrofe 75, verso 8;erro;"Co sangue mauro, barbaro &amp; nefando.";"Co sangue Mauro, barbaro &amp; nefando."
+Canto 3, estrofe 76, verso 2;real;Ia não descansa o moço ate que veja,;Ia nam descansa o moço ate que veja,
+Canto 3, estrofe 76, verso 4;erro;No barbaro que tem cercado Beja.;No barbaro que tem cercado Beja.
+Canto 3, estrofe 76, verso 5;erro;Não tarda muito o Principe ditoso,;Nam tarda muito o Principe ditoso,
+Canto 3, estrofe 77, verso 1;real;Ia se ajuntão do monte, a quem Medusa;Ia se ajuntam do monte, a quem Medusa
+Canto 3, estrofe 77, verso 5;real;O morador de Abila não se escusa,;O morador de Abila nam se escusa,
+Canto 3, estrofe 78, verso 2;real;O Miralmomini em Portugal;O Miralmomini em Portugal,
+Canto 3, estrofe 78, verso 8;erro;Porem não lhe socede muito bem.;Porem nam lhe soccede muito bem.
+Canto 3, estrofe 79, verso 3;real;Não lhe aproueita ja trabuco horrendo,;Nam lhe aproueita ja trabuco horrendo,
+Canto 3, estrofe 79, verso 5;real;Porque o filho de Affonso, não perdendo;Porque o filho de Affonso, nam perdendo
+Canto 3, estrofe 79, verso 7;real;"Tudo prouê com animo &amp; prudencia,";"Tudo prouè com animo &amp; prudencia,"
+Canto 3, estrofe 79, verso 8;real;"Que em toda a parte ha esforço &amp; resistencia";"Que em toda a parte ha esfforço &amp; resistẽcia"
+Canto 3, estrofe 80, verso 1;real;Mas o velho a quem tinhão ja obrigado;Mas o velho a quem tinham ja obrigado
+Canto 3, estrofe 80, verso 2;real;Os trabalhosos annos, ao sosego,;Os trabalhosos annos ao sossego,
+Canto 3, estrofe 80, verso 3;real;Estando na Cidade, cujo prado;Estando na cidade, cujo prado
+Canto 3, estrofe 80, verso 8;real;Que não perde a presteza co a idade.;Que nam perde a presteza co a idade.
+Canto 3, assinatura (VEsq105);erro;G 3;G 3
+Canto 3, estrofe 81, verso 1;real;E co a famosa gente â guerra vsada,;E co a famosa gente à guerra vsada,
+Canto 3, estrofe 81, verso 2;real;"vay socorrer o filho, &amp; assi ajuntados,";"Vay socorrer o filho, &amp; assi ajuntados,"
+Canto 3, estrofe 82, verso 1;erro;Logo todo o restante se partio;Logo todo o restante se partio,
 Canto 4, cabeço (VEsq127);real;CANTO QVARTO;CANTO QVARTO.
 Canto 4, estrofe 1, verso 1;erro;"DEspois de procello<lb break=""no""/>sa tempestade,";"DEspois de procello<lb break=""no""/>sa tempestade,"
 Canto 4, estrofe 2, verso 3;erro;Naquelles que tãbem se aproueitârão,;Naquelles que tambem se aproueitárão,
@@ -278,6 +821,20 @@ Canto 4, estrofe 2, verso 5;erro;Despois de pouco tempo o alcançârão,;Despois
 Canto 4, cabeço (VEsq128);real;OS LVSIADAS DE. L. DE CA.;OS LVSIADAS DE L. DE CA.
 Canto 4, estrofe 3, verso 1;real;Ser isto ordenação dos ceos diuina,;Ser isto ordenaçam dos ceos diuina,
 Canto 4, estrofe 3, verso 2;erro;Por sinais muito claros se mostrou;Por sinais muito claros se mostrou
+Canto 4, estrofe 3, verso 3;erro;Quando em Euora a voz de hũa minina,;Quando em Euora a voz de hũa minina,
+Canto 4, estrofe 3, verso 7;erro;Portugal, Portugal, alçando a mão;Portugal, Portugal, alçando a mão,
+Canto 4, estrofe 4, verso 1;real;Alteradas então do Reino as gentes,;Alteradas entam do Reino as gentes,
+Canto 4, estrofe 4, verso 3;real;"Absolutas cruezas, &amp; euidentes";"Absolutas cruezas &amp; euidentes"
+Canto 4, estrofe 5, verso 5;erro;Quem como Astianas precipitado;Quem como Astianas precipitado
+Canto 4, estrofe 5, verso 7;erro;A quem ordẽs, nem aras, nem respeito,;A quem ordẽs, nem aras, nem respeito,
+Canto 4, estrofe 5, verso 8;real;"Quem nu por ruas &amp; em pedaços feito.";"quem nu por ruas &amp; em pedaços feito."
+Canto 4, reclamo (VEsq128);real;Podese;Podense
+Canto 4, cabeço (VEsq129);real;CANTO QVARTO;CANTO QVARTO.
+Canto 4, estrofe 6, verso 1;real;Podẽse por em longo esquecimento,;Podense por em longo esquecimento,
+Canto 4, estrofe 6, verso 4;erro;Syla, quando o contrario lhe fogio:;Syla, quando o contrario lhe fogio:
+Canto 4, estrofe 6, verso 5;erro;Por isso Lianor, que o sentimento;Por isso Lianor, que o sentimento
+Canto 4, estrofe 6, verso 7;erro;Faz contra Lusitania vir Castella,;Faz contra Lusitania vir Castella,
+Canto 4, estrofe 7, verso 2;real;Co Castelhano està, que o Reino pede,;Co Castelhano está, que o Reino pede,
 Canto 5, estrofe 1, verso 1;erro;EStas sentenças tais<lb/> o velho honrado;EStas sentenças tais<lb/> o velho honrado
 Canto 5, estrofe 1, verso 2;erro;"Vociferando estaua, quando a-<lb break=""no""/>brimos";"Vociferando estaua, quando a-<lb break=""no""/>brimos"
 Canto 5, estrofe 2, verso 1;real;Entruaa neste tempo o eterno lume,;Entraua neste tempo o eterno lume,
@@ -307,9 +864,53 @@ Canto 5, estrofe 11, verso 4;erro;Todas tres dhum so olho se seruião:;Todas tre
 Canto 5, estrofe 11, verso 6;erro;Neptuno la nas agoas acendião,;Neptuno la nas agoas acendião,
 Canto 5, estrofe 12, verso 2;real;No grandissimo golfaõ nos metemos,;No grandissimo golfão nos metemos,
 Canto 5, estrofe 12, verso 6;erro;O mar nas prayas notas, que ali temos,;O mar nas prayas notas, que ali temos,
+Canto 5, assinatura (VEsq167);erro;L 2;L 2
+Canto 5, estrofe 18, verso 4;erro;"De tempestade escura &amp; triste pranto:";"De tempestade escura &amp; triste pranto:"
+Canto 5, estrofe 31, verso 5;erro;Estando, a vista alçada, co cuidado;Estando, a vista alçada, co cuidado
 Canto 6, estrofe 1, verso 2;erro;"O Rey Pagão os fortes nauegan<lb break=""no""/>tes,";"O Rey Pagão os fortes nauegan<lb break=""no""/>tes,"
 Canto 6, estrofe 1, verso 4;real;Do Rey Christão, das gentes tão possantes:;Do Rey Christão, das gentes tam possantes:
 Canto 6, estrofe 1, verso 5;real;Pesalhe que tão longe o apousentasse;Pesalhe que tam longe o apousentasse
+Canto 6, estrofe 1, verso 7;real;A ventura, que namno fez vizinho;A ventura, que nam no fez vizinho
+Canto 6, estrofe 2, verso 1;erro;"Com jogos, danças, &amp; outras alegrias";"Com jogos, danças, &amp; outras alegrias"
+Canto 6, estrofe 2, verso 2;real;A segundo a policia Melindana,;A segundo a policia Melindana
+Canto 6, estrofe 2, verso 3;erro;"Com vsadas &amp; ledas pescarias";"Com vsadas &amp; ledas pescarias"
+Canto 6, estrofe 2, verso 4;erro;"Com que a Lageia Antonio alegra &amp; engana:";"Com que a Lageia Antonio alegra &amp; engana"
+Canto 6, estrofe 3, verso 1;real;Mas vendo o Capitão que se detinha;Mas vendo o Capitam que se detinha
+Canto 6, estrofe 3, verso 6;erro;Muito pera cortar do salso argento,;Muito pera cortar do salso argento,
+Canto 6, estrofe 3, verso 8;erro;Que a todos amizade longa pede.;Que a todos amizade longa pede.
+Canto 6, estrofe 4, verso 4;real;"Que dar a tais barões seu reino &amp; estado:";"Que dar a tais barões sen reino &amp; estado:"
+Canto 6, estrofe 4, verso 6;real;Estarâ de contino aparelhado,;Estarà de contino aparelhado,
+Canto 6, estrofe 4, verso 8;real;Por tão bom Rey, por tão sublime gente.;Por tão bom Rey, por tam sublime gente.
+Canto 6, estrofe 5, verso 3;erro;Pera as terras da Aurora se partia,;Pera as terras da Aurora se partia,
+Canto 6, estrofe 5, verso 4;erro;Que tanto tempo ha ja que vay buscando:;Que tanto tempo ha ja que vay buscando:
+Canto 6, estrofe 5, verso 5;erro;No Piloto que leua não auia;No Piloto que leua nam auia
+Canto 6, estrofe 5, verso 7;erro;"A nauegação certa, &amp; assi caminha";"A nauegaçam certa, &amp; assi caminha"
+Canto 6, estrofe 5, verso 8;erro;Ia mais seguro do que dantes vinha.;Ia mais seguro do que dantes vinha.
+Canto 6, estrofe 6, verso 1;erro;As ondas nauegauão do Oriente;As ondas nauegauam do Oriente
+Canto 6, estrofe 6, verso 2;erro;"Ia nos mares da India, &amp; enxergauão";"Ia nos mares da India, &amp; enxergauam"
+Canto 6, estrofe 6, verso 5;erro;Mas o mao de Tioneo, que na alma sente;Mas o mao de Tioneo, que na alma sente
+Canto 6, estrofe 6, verso 6;erro;As venturas, que então se aparelhauão;As venturas, que entam se aparelhauam,
+Canto 6, estrofe 6, verso 8;erro;"Arde, morre, blasfema &amp; desatina.";"Arde, morre, blasfema &amp; desatina."
+Canto 6, estrofe 7, verso 3;real;Não no pode estoruar, que destinado;Nam no pode estoruar, qne destinado
+Canto 6, estrofe 7, verso 4;real;Estâ doutro poder que tudo doma,;Está doutro poder que tudo doma,
+Canto 6, estrofe 7, verso 5;erro;Do Olimpo dece em fim desesperado,;Do Olimpo dece em fim desesperado,
+Canto 6, estrofe 7, verso 6;real;"Nouo remedio em terra busca, &amp; toma,";"Nouo remedio em terra busca &amp; toma,"
+Canto 6, estrofe 7, verso 8;real;Daquelle, a quem o mar cayo em sorte.;Daquelle a quem o mar cayo em sorte.
+Canto 6, estrofe 8, verso 1;erro;No mais interno fundo das profundas;No mais interno fundo das profundas
+Canto 6, estrofe 8, verso 2;erro;Cauernas altas, onde o mar se esconde,;Cauernas altas, onde o mar se esconde,
+Canto 6, estrofe 8, verso 5;erro;"Neptuno mora, &amp; morão as jocundas";"Neptuno mora, &amp; moram as jocundas"
+Canto 6, estrofe 8, verso 7;real;As agoas campo deixão aas cidades,;As agoas campo deixam aas cidades,
+Canto 6, estrofe 9, verso 7;erro;Se he cristal o que vê, se diamante,;Se he cristal o que vè, se diamante.
+Canto 6, estrofe 9, verso 8;erro;"Que assi se mostra claro &amp; radiante.";"Que assi se mostra claro &amp; radiante."
+Canto 6, estrofe 10, verso 1;erro;"As portas douro fino, &amp; marchetadas";"As portas douro fino, &amp; marchetadas"
+Canto 6, estrofe 10, verso 5;real;E vê primeiro em cores variadas;E vè primeiro em cores variadas
+Canto 6, estrofe 10, verso 6;erro;Do velho Chaos a tão confusa face,;Do velho Caos a tam confusa face,
+Canto 6, estrofe 11, verso 3;erro;Daqui as cousas viuas sempre anima,;Daqui as cousas viuas sempre anima,
+Canto 6, estrofe 11, verso 5;erro;Logo a pos elle leue se sublima;Logo apos elle leue se sublima
+Canto 6, estrofe 11, verso 8;real;Algum deixa no mundo estar vazio;Algum deixa no mundo estar vazio:
+Canto 6, cabeço (VEsq201);real;CANTO SEXTO.;CANTO QVINTO.
+Canto 6, estrofe 28, verso 3;erro;Que com castigo ygoal vos não vingueis,;Que com castigo ygoal vos não vingueis,
+Canto 6, estrofe 28, verso 4;real;"De quemquer que por elle corra, &amp; ande:";"De quem quer que por elle corra, &amp; ande:"
 Canto 7, estrofe 1, verso 2;erro;Que desejada ja de tantos fora,;Que desejada ja de tantos fora,
 Canto 7, estrofe 1, verso 3;real;Que entre as correntes Indicas se<lb/> encerra,;Que entre ascorrentes Indicas se<lb/> encerra,
 Canto 7, estrofe 2, verso 1;real;A vos, ô geraçam de Luso digo,;A vos, ò geraçam de Luso digo,
@@ -319,11 +920,55 @@ Canto 7, estrofe 2, verso 8;real;Da Madre, que nos çeos estâ em essencia.;Da M
 Canto 7, estrofe 3, verso 2;real;Que o fraco poder vosso não pesais,;Que o fraco poder vosso nam pesais,
 Canto 7, estrofe 3, verso 8;erro;Que tanto, ô Christo exaltas a humildade.;Que tanto, ô Christo exaltas a humildade.
 Canto 7, estrofe 4, verso 5;erro;Vedelo em feas guerras occupado,;Vedelo em feas guerras occupado,
+Canto 7, estrofe 4, verso 7;real;Não contra o superbissimo Otomano:;Nam contra o superbissimo Otomano:
+Canto 7, cabeço (VEsq231);real;CANTO SEPTIMO.;CANTO SETIMO.
+Canto 7, estrofe 5, verso 1;real;Vedelo duro Ingles, que se nomea;Vedelo duro Ingres, que se nomea
+Canto 7, estrofe 5, verso 8;real;Nam por tomar a terra que era sua.;Não por tomar a terra que era sua.
+Canto 7, estrofe 6, verso 3;real;Em quanto elle não guarda a sancta lei,;Em quanto elle nam guarda a sancta lei,
+Canto 7, estrofe 6, verso 4;erro;Da cidade Hierosolima celeste:;Da cidade Hierosolima celeste:
+Canto 7, estrofe 6, verso 8;erro;"Mas pera ser contra elle, &amp; derribalo.";"Mas pera ser contra elle, &amp; derribalo."
+Canto 7, estrofe 7, verso 2;real;"De Christãos, sendo o teu tam largo &amp; tãto,";"De Christãos, sendo o teu tam largo &amp; tãto"
+Canto 7, estrofe 7, verso 3;erro;"E nam contra o Cynifio &amp; Nilo rios";"E nam contra o Cynifio &amp; Nilo rios"
+Canto 7, estrofe 7, verso 4;erro;Inimigos do antigo nome sancto,;Inimigos do antigo nome sancto,
+Canto 7, estrofe 7, verso 8;erro;"Erdaste, &amp; as causas nam da justa guerra?";"Erdaste, &amp; as causas nam da justa guerra?"
+Canto 7, estrofe 8, verso 6;erro;Que o pouo forte tem de si inimigo,;Que o pouo forte tem de si inimigo,
+Canto 7, estrofe 9, verso 8;real;Fazendo se famosos pela guerra?;Fazendose famosos pola guerra?
+Canto 7, estrofe 10, verso 1;erro;"Vedes que tem por vso &amp; por decreto,";"Vedes que tem por vso &amp; por decreto,"
+Canto 7, estrofe 10, verso 2;real;Do qual sam tão inteiros obseruantes,;Do qual sam tam inteiros obseruantes,
 Canto 8, cabeço (VEsq259);real;CANTO OCTAVO.;CANTO OCTVO.
 Canto 8, estrofe 1, verso 1;erro;NA primeira figura<lb/> se detinha;NA primeira figura<lb/> se detinha
 Canto 8, estrofe 1, verso 2;erro;"O Catual, que vira estar pinta-<lb break=""no""/>da.";"O Catual, que vira estar pinta-<lb break=""no""/>da."
 Canto 8, estrofe 1, verso 5;real;"Quem era, &amp; porque causa lhe conuinha";"quem era, &amp; porque causa lhe conuinha"
 Canto 8, estrofe 4, verso 2;real;O verde Tyrso foi de Baco vsado,;O verde Tyrso foy de Baco vsado,
+Canto 8, estrofe 4, verso 7;real;Onde muros perpetuos edefica,;Onde muros perpetuos edifica,
+Canto 8, estrofe 4, verso 8;real;E templo a Palas, que em memoria fica;E templo a Palas, que em memoria fica.
+Canto 8, estrofe 5, verso 1;erro;Vlisses he o que faz a sancta casa;Vlisses he o que faz a sancta casa
+Canto 8, estrofe 5, verso 2;erro;Aa Deosa, que lhe dâ lingoa facunda,;Aa Deosa, que lhe dà lingoa facunda,
+Canto 8, estrofe 5, verso 3;erro;Que se lâ na Asia Troia insigne abrasa,;Que se lá na Asia Troia insigne abrasa,
+Canto 8, cabeço (VEsq261);real;CANTO OCTAVO.;CANTO OCTVO.
+Canto 8, estrofe 6, verso 7;real;Nam tem coelle não, nem ter puderão;Nam tem coelle não, nem ter puderam
+Canto 8, estrofe 6, verso 8;real;O primor que com Pirro ja tiuerão.;O primor que com Pirro ja tiueram.
+Canto 8, estrofe 7, verso 3;real;Que o grande aperto em gente, inda q̃ honrosa;Que o grãde aperto em gente, inda q̃ honrosa
+Canto 8, estrofe 7, verso 4;erro;Aas vezes leis magnanimas quebranta:;Aas vezes leis magnanimas quebranta:
+Canto 8, estrofe 7, verso 5;erro;Outro estâ aqui que contra a patria yrosa;Outro estâ aqui que contra a patria yrosa
+Canto 8, estrofe 8, verso 1;real;Vês com nosco tambem vence as bandeiras;Vès com nosco tambem vence as bandeiras
+Canto 8, estrofe 8, verso 4;erro;Gentes de nos souberam ser vencidas:;Gentes de nos souberam ser vencidas:
+Canto 8, estrofe 8, verso 6;real;Pera adquerir os pouos tam fingidas;Pera adquerir os pouos tam fingindas
+Canto 8, estrofe 8, verso 7;erro;A fatidica Cerua que o auisa,;A fatidica Cerua que o auisa,
+Canto 8, cabeço (VEsq262);real;OS LVSIADAS DE L. DE CA:;OS LVSIADAS DE L. DE CA.
+Canto 8, estrofe 9, verso 6;erro;"Galegos, &amp; Leoneses caualleiros,";"Galegos, &amp; Leoneses caualleiros,"
+Canto 8, estrofe 9, verso 7;real;Aa casa Sancta passa o sancto Enrique;Aa casa Sancta passa o Sancto Enrique,
+Canto 8, estrofe 11, verso 1;real;Este he o primeiro Afonso, disse o Gama,;Este he o primeiro Affonso, disse o Gama,
+Canto 8, estrofe 11, verso 3;real;Por quem no Estigio lago jura a fama,;Por quem no Estigio jura a fama,
+Canto 8, estrofe 11, verso 5;erro;Este he aquelle zeloso a quem Deos ama,;Este he aquelle zeloso a quem Deos ama,
+Canto 8, estrofe 11, verso 7;erro;Pera quem de seu Reino abaxa os muros,;Pera quem de seu Reino abaixa os muros,
+Canto 8, cabeço (VEsq263);real;CANTO OCTAVO:;CANTO OCTAVO.
+Canto 8, estrofe 12, verso 1;real;Se Cesar, se Alexandre Rei tiuerão,;Se Cesar, se Alexandre Rei tiueram,
+Canto 8, estrofe 12, verso 3;real;Contra tantos immigos quantos erão,;Contra tantos imigos quantos eram,
+Canto 8, estrofe 12, verso 5;real;Nam creas que seus nomes se estenderão;Nam creas que seus nomes se estenderam
+Canto 8, estrofe 13, verso 2;erro;Pera o rompido Alumno mal sofrido,;Pera o rompido Alumno mal sofrido,
+Canto 8, estrofe 14, verso 2;real;"A corda ao colo, nu de seda &amp; pano,";"Acorda ao colo, nu de seda &amp; pano,"
+Canto 8, estrofe 14, verso 5;erro;"Fez com siso &amp; promessas leuantarse";"Fez com siso &amp; promessas leuantarse"
 Canto 9, estrofe 1, verso 1;erro;"TIuerão longamen-<lb break=""no""/> te na cidade";"TIuerão longamen-<lb break=""no""/>te na cidade"
 Canto 9, estrofe 1, verso 6;real;Era, deter ali os descubridores.;Era, deter ali os descubridores
 Canto 9, cabeço (VEsq293);real;CANTO NONO;CANTO NONO.
@@ -338,6 +983,126 @@ Canto 9, estrofe 5, verso 3;real;De longe os meios dâ conuenientes,;De longe os
 Canto 9, estrofe 5, verso 6;erro;De affeiçam em Monçaide, que guardado;De affeiçam em Monçaide, que guardado
 Canto 9, estrofe 5, verso 8;erro;E merecer por isso o Paraiso.;E merecer por isso o Paraiso.
 Canto 9, estrofe 6, verso 1;real;Este de quem se os Mouros não guardauão,;Este de quem se os Mouros nam guardauão,
+Canto 9, estrofe 6, verso 4;real;"A tençam lhe descobre torpe, &amp; fera:";"A tençam lhe descobre torpe &amp; fera:"
+Canto 9, estrofe 6, verso 7;erro;O dano, sem razão, que se lhe ordena,;O dano, sem razão, que se lhe ordena,
+Canto 9, estrofe 7, verso 1;erro;Informa o cauto Gama das armadas,;Informa o cauto Gama das armadas,
+Canto 9, estrofe 8, verso 2;real;O tempo, que pera a partida o chama;O tempo, que pera a partida o chama,
+Canto 9, estrofe 8, verso 3;real;E que despacho ja não esperaua;E que despacho ja nam esperaua
+Canto 9, estrofe 8, verso 6;erro;"Que se tornem aas naos: &amp; porque a fama";"Que se tornem aas naos: &amp; porque a fama"
+Canto 9, estrofe 8, verso 7;real;Desta subita vinda os não impida,;Desta subita vinda os nam impida,
+Canto 9, estrofe 9, verso 1;real;Porem não tardou muito, que voando;Porem nam tardou muito, que voando
+Canto 9, estrofe 9, verso 5;erro;Esta fama as orelhas penetrando;Esta fama as orelhas penetrando
+Canto 9, estrofe 9, verso 6;real;Do sabio capitão, com breuidade;Do sabio capitam, com breuidade
+Canto 9, estrofe 10, verso 5;erro;Mas ja nas naos os bõs trabalhadores,;Mas ja nas naos os bõs trabalhadores,
+Canto 9, estrofe 10, verso 7;real;Pelo trabalho, hũs puxão pela amarra,;Pelo trabalho, hũs puxam pela amarra,
+Canto 9, estrofe 10, verso 8;erro;Outros quebrão co peito duro a barra.;Outros quebram co peito duro a barra.
+Canto 9, estrofe 11, verso 1;real;"Outros pendem da verga, &amp; ja desatão";"Outros pendem da verga, &amp; ja desatam"
+Canto 9, estrofe 11, verso 2;erro;A vella, que com grita se soltaua,;A vella, que com grita se soltaua,
+Canto 9, estrofe 11, verso 3;real;Quando com maior grita ao Rei relatão;Quando com maior grita ao Rei relatam
+Canto 9, estrofe 11, verso 4;erro;A pressa, com que a armada se leuaua:;A pressa, com que a armada se leuaua:
+Canto 9, estrofe 11, verso 5;real;"As molheres &amp; filhos, que se matão";"As molheres &amp; filhos, que se matam"
+Canto 9, estrofe 12, verso 6;real;Recebe o Capitão de melhormente;Recebe o Capitam de melhormente
+Canto 9, estrofe 12, verso 8;erro;Algũs negros, se parte as vellas dando.;Algũs negros, se parte as vellas dando.
+Canto 9, estrofe 13, verso 1;erro;Partese costa abaxo, porque entende;Partese costa abaxo, porque entende
+Canto 9, estrofe 13, verso 3;erro;Em querer delle paz, a qual pretende;Em querer delle paz, a qual pretende
+Canto 9, estrofe 13, verso 6;erro;Pela Aurora, sabida ja deixaua,;Pela Aurora, sabida ja deixaua,
+Canto 9, estrofe 13, verso 8;erro;Certos sinais leuando do que achara.;Certos sinais leuando do que achara.
+Canto 9, estrofe 14, verso 1;erro;Leua algũs Malabares, que tomou;Leua algũs Malabares, que tomou
+Canto 9, estrofe 14, verso 2;real;Per força, dos que o Samorim mandâra,;Per força, dos que o Sàmorim mandàra,
+Canto 9, estrofe 14, verso 4;real;Leua pimenta ardente que compràra:;Leua pimenta ardente que comprára:
+Canto 9, estrofe 14, verso 5;real;A seca flor de Banda não ficou,;A seca flor de Banda nam ficou,
+Canto 9, estrofe 15, verso 1;real;Isto tudo lhe ouuera a deligencia;Isto tudo lhe ouuera a diligencia
+Canto 9, estrofe 16, verso 2;erro;As venturosas naos, leuando a proa;As venturosas naos, leuando a proa
+Canto 9, estrofe 16, verso 8;erro;"Do mar incerto, temidos &amp; ledos.";"Do mar incerto, temidos &amp; ledos."
+Canto 9, estrofe 17, verso 5;erro;Vir a lograr o premio, que ganhàra;Vir a lograr o premio, que ganhára
+Canto 9, estrofe 17, verso 6;erro;"Por tão longos trabalhos, &amp; accidentes,";"Por tam longos trabalhos, &amp; accidentes,"
+Canto 9, estrofe 17, verso 7;real;Cada hum, tem por gosto tam perfeito,;Cada hum, tem por gosto tom perfeito,
+Canto 9, estrofe 17, verso 8;erro;Que o coração para elle he vaso estreito.;Que o coração para elle he vaso estreito.
+Canto 9, estrofe 18, verso 6;real;Satisfação de bem sofridos danos,;Satisfaçam de bem sofridos danos,
+Canto 9, estrofe 19, verso 2;real;Na mente, o largo mar que nauegârão,;Na mente o largo mar que nauegàram,
+Canto 9, estrofe 19, verso 3;erro;Os trabalhos, que pelo Deos nascido,;Os trabalhos, que pelo Deos nascido,
+Canto 9, estrofe 19, verso 4;real;Nas Amphioneas Thebas, se causarão,;Nas Amphioneas Thebas, se causaram,
+Canto 9, estrofe 29, verso 2;real;Se não o que somente mal deseja,;Se nam o que somente mal deseja,
+Canto 9, estrofe 29, verso 3;erro;Não quer que tanto tempo se releue,;Nam quer que tanto tempo se releue,
+Canto 9, estrofe 29, verso 5;erro;Seus ministros ajunta, porque leue;Seus ministros ajunta, porque leue
+Canto 9, estrofe 29, verso 6;erro;Exercitos conformes aa peleja,;Exrrcitos conformes aa peleja,
+Canto 9, estrofe 31, verso 7;erro;A viua flama, o nunca morto lume,;A viua flama, o nunca morto lume,
 Canto 10, estrofe 1, verso 1;erro;"MAs ja o claro ama-<lb break=""no""/>dor da Larissea";"MAs ja o claro ama-<lb break=""no""/>dor de Larissea"
 Canto 10, estrofe 1, verso 4;real;Temistitão, nos fins Occidentais:;Temistitam, nos fins Occidentais:
 Canto 10, estrofe 2, verso 1;erro;Quando as fermosas Ninfas cos amantes;Quando as fermosas Ninfas cos amantes
+Canto 10, estrofe 2, verso 2;erro;"Pella mão ja conformes &amp; contentes,";"Pella mão ja conformes &amp; contentes,"
+Canto 10, estrofe 2, verso 6;erro;Mesas, daltos manjares, excelentes,;Mesas, daltos manjares, excelentes
+Canto 10, estrofe 3, verso 1;real;Ali em cɐdeiras ricas cristalinas,;Ali em cadeiras ricas cristalinas,
+Canto 10, estrofe 3, verso 2;real;"Se assentão, dous &amp; dous, amante &amp; dama,";"Se assentam dous &amp; dous, amante &amp; dama"
+Canto 10, estrofe 3, verso 7;erro;Se acumulão os pratos de fuluo ouro,;Se acumulão os pratos de fuluo ouro,
+Canto 10, estrofe 4, verso 2;real;Estão não so do Italico Falerno,;Estão nam so do Italico Falerno,
+Canto 10, estrofe 4, verso 3;erro;Mas da Ambrosia, que Ioue tanto estima,;Mas da Ambrosia, que Ioue tanto estima,
+Canto 10, estrofe 4, verso 7;real;Coração mouem subita alegria,;Coraçam mouem subita alegria,
+Canto 10, estrofe 5, verso 1;erro;Mil praticas alegres se tocauão,;Mil praticas alegres se tocauam
+Canto 10, estrofe 5, verso 2;erro;"Rîsos doces, sutis, &amp; argutos ditos,";"Rîsos doces, sutis, &amp; argutos ditos"
+Canto 10, estrofe 5, verso 3;real;"Que entre hũ &amp; outro mãjar se aleuantauão,";"Que entre hũ &amp; outro manjar se aleuãtauão"
+Canto 10, estrofe 5, verso 5;real;Musicos instrumentos não faltauão,;Musicos instrumentos nam faltauão,
+Canto 10, estrofe 5, verso 6;erro;Quais no profundo reyno, os nus espritos;Quais no profundo reyno, os nus espritos
+Canto 10, estrofe 5, verso 7;real;Fizerão descansar da eterna pena,;Fizeram descansar da eterna pena,
+Canto 10, estrofe 5, verso 8;erro;Cũa voz dhũa angelica Syrena.;Cũa voz dhũa angelica Syrena.
+Canto 10, estrofe 6, verso 1;real;"Cantaua a bella Ninfa, &amp; cos acentos";"Cantaua a bella Minfa, &amp; cos acentos"
+Canto 10, estrofe 6, verso 3;erro;Em consonancia ygoal, os instromentos;Em consonancia ygoal, os instromentos
+Canto 10, estrofe 6, verso 4;erro;Suaues vem a hum tempo conformando:;Suaues vem a hum tempo conformando:
+Canto 10, estrofe 6, verso 6;real;E faz hir docemente murmurando;E faz hir doçemente murmurando
+Canto 10, estrofe 6, verso 7;real;"As agoas, &amp; nas casas naturais";"As agoas &amp; nas casas naturais"
+Canto 10, estrofe 7, verso 1;real;Com doce voz estâ subindo ao ceo;Com doçe voz està subindo ao ceo
+Canto 10, estrofe 7, verso 2;real;Altos varões, que estão por vir ao mundo,;Altos varões, que estam por vir ao mundo,
+Canto 10, estrofe 7, verso 5;erro;Que Iupiter em dom lho concedeo;Que Iupiter em dom lho concedeo
+Canto 10, estrofe 8, verso 1;real;"Materia he de Coturno, &amp; não de Soco";"Materia he de Coturno, &amp; nam de Soco"
+Canto 10, estrofe 8, verso 2;erro;A que a Nimpha aprendeo no immenso lago:;A que a Nimpha aprendeo no immenso lago
+Canto 10, estrofe 8, verso 3;real;Qual Yopas não soube, ou Demodoco,;Qual Yopas nam soube, ou Demodoco,
+Canto 10, estrofe 8, verso 7;erro;"Me tornes, do q̃ escreuo, &amp; em vão pretendo,";"Me tornes do q̃ escreuo, &amp; em vão pretendo,"
+Canto 10, estrofe 9, verso 1;erro;"Vão os annos decendo, &amp; ja do Estio";"Vão os annos decendo, &amp; ja do Estio"
+Canto 10, estrofe 9, verso 7;erro;Mas tu me dâ que cumpra, ò grão Rainha;Mas tu me dà que cumpra, ò gram Rainha
+Canto 10, estrofe 9, verso 8;real;Das Musas, cô que quero aa nação minha.;Das Musas, co que quero aa naçam minha.
+Canto 10, estrofe 10, verso 1;real;Cantaua a bella Deosa, que virião;Cantando a bella Deosa, que viriam
+Canto 10, estrofe 10, verso 2;erro;Do Tejo, pello mar que o Gama abrîra,;Do Tejo, pello mar que Gama abrira,
+Canto 10, estrofe 10, verso 3;real;Armadas que as ribeiras vencerião,;Armadas que as ribeiras venceriam,
+Canto 10, estrofe 10, verso 5;real;E que os Gentios Reis, que não dariāo;E que os Gentios Reis, que nam dariam
+Canto 10, estrofe 10, verso 7;real;"Prouarião do braço duro &amp; forte,";"Prouariam do braço duro &amp; forte,"
+Canto 10, estrofe 10, verso 8;erro;Ate renderse a elle, ou logo aa morte.;Ate renderse a elle, ou logo aa morte.
+Canto 10, estrofe 11, verso 1;erro;Cantaua dhum que tem nos Malabares;Cantaua dhum que tem nos Malabares
+Canto 10, estrofe 11, verso 3;real;Que so por não quebrar cos singulares;Que so por nam quebrar cos singulares 
+Canto 10, estrofe 11, verso 4;real;Baroẽs, os nos que dera damizade,;Barões, os nos que dera damizade,
+Canto 10, estrofe 11, verso 5;real;"Sofrerâ suas cidades &amp; lugares,";"Sofrerà suas cidades &amp; lugares,"
+Canto 10, estrofe 11, verso 8;real;Que tais odios terâ coa noua gente.;Que tais odios terà coa noua gente.
+Canto 10, estrofe 12, verso 4;erro;O grão Pacheco, Achiles Lusitano:;O gram Pacheco, Achiles Lusitano:
+Canto 10, estrofe 12, verso 5;real;O peso sentirão, quando entraria,;O peso sentirão, quando entraria
+Canto 10, estrofe 12, verso 6;erro;"O curuo lenho, &amp; o feruido Oceano,";"O curuo lenho, &amp; o feruido Oceano,"
+Canto 10, estrofe 12, verso 7;erro;Quando mais nagoa os troncos, que gemerem,;Quando mais nagoa os troncos, que gemerem
+Canto 10, estrofe 12, verso 8;erro;Contra sua natureza se meterem.;Contra sua natureza se meterem.
+Canto 10, estrofe 13, verso 2;erro;E deixado em ajuda do gentio;E deixado em ajuda do gentio
+Canto 10, estrofe 13, verso 5;real;Desbaratarâ os Naires infernais;Desbaratarà os Naires infernais
+Canto 10, estrofe 13, verso 8;real;Que verâ tanto obrar tão pouca gente.;Que verà tanto obrar tam pouca gente.
+Canto 10, reclamo (VEsq328);real;Chamarâ;Chamará
+Canto 10, estrofe 14, verso 1;real;Chãmarâ o Samorim mais gente noua:;Chamarà o Samorim mais gente noua:
+Canto 10, estrofe 14, verso 2;real;"Virão Reis Bipur, &amp; de Tânôr,";"Virão Reis Bipur, &amp; de Tànor,"
+Canto 10, estrofe 14, verso 4;real;Estarão prometendo a seu senhor:;Estaram prometendo a seu senhor:
+Canto 10, estrofe 14, verso 5;real;Faràque todo o Naire em fim se moua,;Fara que todo o Naire em fim se moua,
+Canto 10, estrofe 14, verso 6;real;"Que entre Calicû jaz, &amp; Cananor,";"Que entre Calecù jaz, &amp; Cananor,"
+Canto 10, estrofe 14, verso 8;real;Mouros por mar, Gentios polla terra.;Mouros por mar, Gentios pola terra.
+Canto 10, estrofe 15, verso 2;real;"Por terra, &amp; mar, o grão Pacheco ousado,";"Por terra &amp; mar, o gram Pacheco ousado,"
+Canto 10, estrofe 15, verso 3;real;A grande multidão que yrâ matando,;A grande multidam que yrá matando,
+Canto 10, estrofe 15, verso 4;real;A todo o Malabar terâ admirado:;A todo o Malabar terà admirado:
+Canto 10, estrofe 15, verso 5;real;Cometerâ outra vez não dilatando;Cometerà outra vez nam dilatando
+Canto 10, estrofe 15, verso 8;real;"Em vão aos Deoses vãos, surdos, &amp; immotos";"Em vão aos Deoses vãos, surdos &amp; immotos"
+Canto 10, estrofe 16, verso 1;real;Ia não defenderâ somente os passos,;Ia nam defenderá somente os passos,
+Canto 10, estrofe 16, verso 2;real;Mas queimar lhe ha lugares, templos, casas:;Mas queimarlhe ha lugares, templos, casas,
+Canto 10, estrofe 16, verso 3;real;Aceso de yra o Cão, não vendo lassos;Aceso de yra o Cão, nam vendo lassos
+Canto 10, estrofe 16, verso 5;real;Farà que os seus de vida pouco escassos,;Fará que os seus de vida pouco escassos
+Canto 10, estrofe 16, verso 8;erro;Dhum noutro, tudo yrá desbaratando.;Dhum noutro, tudo yra desbaratando.
+Canto 10, reclamo (VEsq329);real;Virâ;Vira
+Canto 10, estrofe 17, verso 1;erro;Virâ ali o Samorim, porque em pessoa;Virà ali o Samorim, porque em pessoa
+Canto 10, estrofe 17, verso 2;real;"Veja a batalha, &amp; os seus esforce, &amp; anime,";"Veja a batalha &amp; os seus esforce &amp; anime,"
+Canto 10, estrofe 17, verso 4;real;De sangue o tingirâ no andor sublime:;De sangue o tingirá no andar sublime:
+Canto 10, estrofe 17, verso 5;real;Ia não verâ remedio, ou manha boa,;Ia nam vera remedio, ou manha boa,
+Canto 10, estrofe 17, verso 7;erro;"Inuentara traições, &amp; vãos venenos,";"Inuentara traições, &amp; vãos venenos,"
+Canto 10, estrofe 18, verso 1;real;Que tornarâ a vez septima, cantaua,;Que tornarà a vez septima cantaua,
+Canto 10, estrofe 18, verso 2;erro;"Pellejar co inuicto &amp; forte Luso,";"Pellejar co inuicto &amp; forte Luso,"
+Canto 10, estrofe 18, verso 3;real;"A quem nenhum trabalho pesa, &amp; agraua,";"A quem nenhum trabalho pesa &amp; agraua,"
+Canto 10, estrofe 18, verso 4;erro;Mas com tudo este so o fara confuso:;Mas com tudo este so o fara confuso:

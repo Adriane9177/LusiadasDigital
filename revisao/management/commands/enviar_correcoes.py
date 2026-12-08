@@ -12,6 +12,7 @@ import io
 import json
 import os
 import subprocess
+import sys
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -20,12 +21,17 @@ from pathlib import Path
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 
-from revisao.models import Diferenca
+from revisao.dicionario import exportar
+from revisao.models import Diferenca, Tarefa
 from revisao.sincronizar import sincronizar
 from revisao.versos import ErroDeLeitura, ler_trechos_de, substituir
 
 ARQUIVOS = {"a": "LusiadasTextos/LusiadasEsquerda.xml", "b": "LusiadasTextos/LusiadasDireita.xml"}
 REGISTRO = "LusiadasTextos/revisao_decisoes.csv"
+DICIONARIO = "LusiadasTextos/dicionario"
+# arquivos refeitos ao aplicar as decisões do dicionário
+GERADOS_DICIONARIO = ["LusiadasTextos/dicionarioPeixotoPinto.xml", "LusiadasTextos/LusiadasModernizado.xml",
+                      f"{DICIONARIO}/revisao_citacoes.csv", f"{DICIONARIO}/revisao_vinculos.csv"]
 AUTOR, EMAIL = "Revisao Lusiadas Digital", "revisao@lusiadasdigital.invalid"
 MAX_LINHAS = 200
 S = Diferenca.Situacao
@@ -101,11 +107,15 @@ class Command(BaseCommand):
         if decididas:
             self._registrar(repo, decididas)
             git("add", "--", *ARQUIVOS.values(), REGISTRO)
+        dicionario = self._dicionario(repo)
         if git("diff", "--cached", "--quiet", ok=(0, 1)).returncode == 0:
             self._dizer("Nada novo a enviar.")
             return
 
         titulo = f"Revisão das transcrições: {len(mudancas)} correção(ões)"
+        if dicionario:
+            titulo = (f"Revisão: {len(mudancas)} correção(ões) de transcrição; dicionário: "
+                      f"{dicionario['citacao']} citação(ões), {dicionario['homografo']} homógrafo(s)")
         igual = existe and git("write-tree").stdout.strip() == git(
             "rev-parse", f"{remota}^{{tree}}").stdout.strip()
         if not igual:
@@ -114,7 +124,36 @@ class Command(BaseCommand):
             anterior = git("rev-parse", remota).stdout.strip() if existe else ""
             git("push", "-q", f"--force-with-lease={branch}:{anterior}", "origin", f"HEAD:refs/heads/{branch}")
             git("fetch", "origin")
-        self._pull_request(titulo, self._corpo(mudancas, decididas))
+        corpo = self._corpo(mudancas, decididas)
+        if dicionario:
+            corpo += ("\n\n"
+                      f"Dicionário de Peixoto e Pinto: {dicionario['citacao']} decisão(ões) de citação e "
+                      f"{dicionario['homografo']} de homógrafo, registradas em `{DICIONARIO}/correcoes_*.csv` "
+                      "e aplicadas ao dicionário e aos vínculos da edição modernizada.")
+        self._pull_request(titulo, corpo)
+
+    def _dicionario(self, repo):
+        """Exporta as decisões do dicionário e as aplica no clone. Devolve as
+        contagens, ou None se não houver o que enviar (ou se a base ainda não
+        tiver o dicionário)."""
+        pasta = repo / DICIONARIO
+        if not (pasta / "correcoes.py").exists():
+            return None
+        if not Tarefa.objects.filter(situacao=Tarefa.Situacao.FEITA).exists():
+            return None
+        conta = exportar(pasta)
+        registros = [f"{DICIONARIO}/{nome}" for nome in
+                     ("correcoes_citacoes.csv", "correcoes_homografos.csv", "correcoes_verbetes.csv")
+                     if (pasta / nome).exists()]
+        if not git("status", "--porcelain", "--", *registros).stdout.strip():
+            return None  # tudo já estava na base
+        for script in ("correcoes.py", "vincular.py"):
+            r = subprocess.run([sys.executable, "-I", str(pasta / script)], cwd=repo,
+                               capture_output=True, text=True, encoding="utf-8", errors="replace")
+            if r.returncode:
+                raise CommandError(f"{script} falhou: {(r.stderr or r.stdout).strip()[-500:]}")
+        git("add", "--", *registros, *GERADOS_DICIONARIO)
+        return conta
 
     def _dizer(self, texto):
         self.stdout.write(texto)

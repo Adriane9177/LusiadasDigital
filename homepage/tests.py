@@ -1,3 +1,5 @@
+import re
+
 from django.test import TestCase
 from django.urls import reverse
 
@@ -82,6 +84,33 @@ class DiferencasTests(TestCase):
     def test_sem_comparacao_html_e_igual_ao_de_antes(self):
         xml = tei((1, ["um dois"]))
         self.assertEqual(tei_para_html(xml), tei_para_html_comparado(xml, xml)[0])
+
+
+class EdicaoTokenizadaTests(TestCase):
+    """Edição modernizada com <w>/<pc> e vínculos ao Dicionário de Peixoto e Pinto."""
+
+    VERSO = (
+        '<w lemma="o" lemmaRef="dicionarioPeixotoPinto.xml#o" cert="high">As</w> '
+        '<w lemma="arma" lemmaRef="dicionarioPeixotoPinto.xml#arma">armas</w> '
+        '<w lemmaRef="dicionarioPeixotoPinto.xml#e dicionarioPeixotoPinto.xml#e-2">e</w>'
+        '<pc>,</pc> <persName ref="autoridades.xml#marte"><w>Marte</w></persName>'
+    )
+
+    def test_espacos_entre_palavras_sao_mantidos(self):
+        html = tei_para_html(tei((1, [self.VERSO])))
+        texto = re.sub(r"<[^>]+>", "", html)
+        self.assertIn("As armas e, Marte", texto)
+
+    def test_palavra_leva_os_verbetes(self):
+        html = tei_para_html(tei((1, [self.VERSO])))
+        self.assertIn('<span class="palavra" data-verbete="arma" data-lema="arma">armas</span>', html)
+        self.assertIn('data-verbete="e e-2"', html)
+        self.assertNotIn("lemmaRef", html)
+
+    def test_indentacao_entre_estrofes_nao_vira_texto(self):
+        xml = '<div type="canto" n="1">\n  <lg n="1">\n    <l><w>As</w> <w>armas</w></l>\n  </lg>\n</div>'
+        html = tei_para_html(xml)
+        self.assertNotIn("\n", html)
 
 
 class LeituraViewTests(TestCase):

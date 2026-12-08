@@ -2,9 +2,37 @@ from lxml import etree
 
 from .diferencas import marcar_diferencas
 
+
+def remover_brancos_estruturais(root):
+    """Tira os espaços de indentação entre elementos estruturais, mas mantém
+    os de dentro de <l>.
+
+    Equivale a XMLParser(remove_blank_text=True), com uma diferença: na edição
+    modernizada tokenizada (<w>As</w> <w>armas</w>), o espaço entre duas
+    palavras é um texto só de brancos, que o remove_blank_text apagaria,
+    colando as palavras ("Asarmas"). Espera a árvore já sem namespace.
+    """
+    def dentro_de_verso(el):
+        while el is not None:
+            if el.tag == "l":
+                return True
+            el = el.getparent()
+        return False
+
+    for el in root.iter():
+        if not isinstance(el.tag, str):
+            continue
+        if el.text is not None and not el.text.strip() and len(el) and not dentro_de_verso(el):
+            el.text = None
+        pai = el.getparent()
+        if el.tail is not None and not el.tail.strip() and (pai is None or not dentro_de_verso(pai)):
+            el.tail = None
+    return root
+
+
 def _carregar(tei_xml):
     """Lê o TEI e devolve (raiz, None); em caso de erro, (None, html_do_aviso)."""
-    parser = etree.XMLParser(remove_blank_text=True)
+    parser = etree.XMLParser()
 
     try:
         root = etree.fromstring(tei_xml.encode(), parser=parser)
@@ -18,6 +46,7 @@ def _carregar(tei_xml):
         if isinstance(elem.tag, str):
             elem.tag = etree.QName(elem).localname
     etree.cleanup_namespaces(root)
+    remover_brancos_estruturais(root)
 
     # pegar apenas o corpo do texto
     body = root.find(".//body")
@@ -55,6 +84,24 @@ def _converter(root):
     for lb in root.findall(".//lb"):
         lb.tag = "br"
         lb.attrib.clear()
+
+    # edição modernizada tokenizada: <w> -> <span class="palavra"> com os
+    # verbetes do Dicionário de Peixoto e Pinto em data-verbete (ids separados
+    # por espaço; mais de um quando o vínculo ainda é ambíguo); <pc> -> <span>
+    for w in root.iter("w"):
+        verbetes = " ".join(ref.split("#", 1)[-1] for ref in (w.get("lemmaRef") or "").split())
+        lema = w.get("lemma")
+        w.tag = "span"
+        w.attrib.clear()
+        w.attrib["class"] = "palavra"
+        if verbetes:
+            w.attrib["data-verbete"] = verbetes
+        if lema:
+            w.attrib["data-lema"] = lema
+    for pc in root.iter("pc"):
+        pc.tag = "span"
+        pc.attrib.clear()
+        pc.attrib["class"] = "pontuacao"
 
     # <head> -> <h3>
     for head in root.findall(".//head"):
